@@ -18,11 +18,11 @@
     --fs-eyebrow: 0.75rem; /* 12, maiuscolo spaziato */
     --fs-button: 0.875rem; /* 14 */
     /* Il logotipo nell'intestazione (SiteHeader.svelte): fuori dalla scala dei titoli, è un marchio */
-    --fs-logo: 1.25rem; /* 20: «A. Stradella», l'elemento principale */
+    --fs-logo: 1.25rem; /* 20: «Stradella», l'elemento principale */
     --lh-logo: 1.1;
     --font-logo-first: "Cormorant SC", var(--font-display); /* maiuscoletto vero, solo per «Filarmonica» nel logotipo */
     --fs-logo-first: 0.64em; /* «Filarmonica», a circa due terzi del nome */
-    --tracking-logo-first: 0.1689em; /* misurata su Cormorant SC e Garamond 600: «Filarmonica» largo quanto «A. Stradella» */
+    --tracking-logo-first: 0; /* misurata su Cormorant SC e Garamond 600: a due terzi della misura «Filarmonica» è già largo quanto «Stradella» (dal 14/11/2026; con «A. Stradella» era 0,1689 em) */
     --logo-gap: 0.15em; /* tra le due righe */
 
     --lh-display: 1;

@@ -22,8 +22,8 @@
 <header>
     <a href="/">
         <span aria-hidden="true">{@html logo}</span>
-        <!-- «Alessandro» abbreviato (dal 7/11/2026): il nome intero resta nel titolo dell'abbreviazione -->
-        <span><span>Filarmonica</span> <span><abbr title="Alessandro">A.</abbr> Stradella</span></span>
+        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella», con «Alessandro» nel titolo dell'abbreviazione) -->
+        <span><span>Filarmonica</span> <span>Stradella</span></span>
     </a>
 
     <!-- Il nome del pulsante è la parola visibile, "Menu" o "Chiudi"; le tre corde sono solo il segno -->
@@ -111,8 +111,8 @@
     }
 
     /*
-     * «A. Stradella» è l'elemento principale e decide la larghezza, in Cormorant Garamond 600; sopra «Filarmonica» in
-     * maiuscoletto più piccolo, spaziato fino alla stessa larghezza, come il frontespizio di un libro (dal 7/11/2026).
+     * «Stradella» è l'elemento principale e decide la larghezza, in Cormorant Garamond 600; sopra «Filarmonica» in
+     * maiuscoletto più piccolo, alla stessa larghezza, come il frontespizio di un libro (dal 7/11/2026; senza «A.» dal 14/11/2026).
      */
     header > a > span:last-child {
         display: flex;
