@@ -22,8 +22,8 @@
 <header>
     <a href="/">
         <span aria-hidden="true">{@html logo}</span>
-        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella», con «Alessandro» nel titolo dell'abbreviazione) -->
-        <span><span>Filarmonica</span> <span>Stradella</span></span>
+        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella»). Nel testo tutto maiuscolo; il CSS lo mostra in maiuscoletto -->
+        <span><span>FILARMONICA</span> <span>STRADELLA</span></span>
     </a>
 
     <!-- Il nome del pulsante è la parola visibile, "Menu" o "Chiudi"; le tre corde sono solo il segno -->
@@ -111,30 +111,34 @@
     }
 
     /*
-     * «Stradella» è l'elemento principale e decide la larghezza, nel maiuscoletto vero del Garamond (Cormorant SC 600); sopra
-     * «FILARMONICA» in maiuscolo semplice, più piccolo e spaziato fino alla stessa larghezza, come il frontespizio di un libro
-     * (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella»).
+     * Tutte e due le parole nel maiuscoletto vero del Garamond (Cormorant SC 600), con l'iniziale maiuscola: nel testo sono in
+     * maiuscolo, il CSS le porta in minuscolo (che in Cormorant SC è il maiuscoletto) e rialza la prima lettera. «Stradella» è
+     * l'elemento principale e decide la larghezza; sopra «Filarmonica», più piccolo, spaziato fino alla stessa larghezza, come il
+     * frontespizio di un libro (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella» in Garamond).
      */
     header > a > span:last-child {
         display: flex;
         flex-direction: column;
-        align-items: center;
         color: var(--text);
-        font-family: var(--font-logo-name);
+        font-family: var(--font-logo);
         font-size: clamp(0.9375rem, 4vw, var(--fs-logo));
         font-weight: var(--fw-heading);
         line-height: var(--lh-logo);
         white-space: nowrap;
     }
 
-    /* La spaziatura dopo l'ultima lettera si toglie col margine, altrimenti la parola non resta centrata */
+    header > a > span:last-child > span {
+        text-transform: lowercase;
+    }
+
+    header > a > span:last-child > span::first-letter {
+        text-transform: uppercase;
+    }
+
     header > a > span:last-child > span:first-child {
         margin-block-end: var(--logo-gap);
-        margin-inline-end: calc(var(--tracking-logo-first) * -1);
-        font-family: var(--font-display);
         font-size: var(--fs-logo-first);
         letter-spacing: var(--tracking-logo-first);
-        text-transform: uppercase;
     }
 
     /*
