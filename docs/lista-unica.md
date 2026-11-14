@@ -6,7 +6,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 
 **Tipo.** **D** = serve una tua decisione. **F** = la soluzione è chiara, basta farla.
 
-**Fonti.** R = revisione (R3.6 è la parte 3, punto 6); PA, PB, PC = proposte di design, parti A, B, C (PAc = correzioni, PAm = miglioramenti, PAi = idee); N = riprogettazione; T = `TODO.md`; S = emerso in sessione; BR, BA, FE, MC = siti di altre bande presi a modello il 9/11/2026: Rovato (`bandadirovato.it`), Bagnone (`filarmonicabagnone.it`), Felina (`bandafelina.it`), Musica Cittadina Pontremoli (`musicacittadina.it`), Accademia Nazionale di Santa Cecilia (`santacecilia.it`, SC), Wiener Philharmoniker (`wienerphilharmoniker.at`, WP), Berliner Philharmoniker (`berliner-philharmoniker.de`, BP), Philharmonia Orchestra (`philharmonia.co.uk`, PO), Conservatorio Puccini della Spezia (`conssp.it`, CS), Conservatorio Boccherini di Lucca (`boccherini.it`, LB), Lunigiana International Music Festival (`lunigianamusicfestival.com`, LIMF), Accademia Arti Musicali Sarzana (`accademiadelleartimusicali.it`, AS), Accademia Musicale Andrea Bianchi di Sarzana (`accademiabianchi.it`, AB), SuoniAMO, Domodossola (`associazionesuoniamo.it`, SU); Accademia de' Dissonanti, Montréal (`accademiadedissonanti.com`, AD, 13/11/2026: stessa tavolozza e stessi titoli in Cormorant, ensemble di musica antica).
+**Fonti.** R = revisione (R3.6 è la parte 3, punto 6); PA, PB, PC = proposte di design, parti A, B, C (PAc = correzioni, PAm = miglioramenti, PAi = idee); N = riprogettazione; T = `TODO.md`; S = emerso in sessione; BR, BA, FE, MC = siti di altre bande presi a modello il 9/11/2026: Rovato (`bandadirovato.it`), Bagnone (`filarmonicabagnone.it`), Felina (`bandafelina.it`), Musica Cittadina Pontremoli (`musicacittadina.it`), Accademia Nazionale di Santa Cecilia (`santacecilia.it`, SC), Wiener Philharmoniker (`wienerphilharmoniker.at`, WP), Berliner Philharmoniker (`berliner-philharmoniker.de`, BP), Philharmonia Orchestra (`philharmonia.co.uk`, PO), Conservatorio Puccini della Spezia (`conssp.it`, CS), Conservatorio Boccherini di Lucca (`boccherini.it`, LB), Lunigiana International Music Festival (`lunigianamusicfestival.com`, LIMF), Accademia Arti Musicali Sarzana (`accademiadelleartimusicali.it`, AS), Accademia Musicale Andrea Bianchi di Sarzana (`accademiabianchi.it`, AB), SuoniAMO, Domodossola (`associazionesuoniamo.it`, SU); Accademia de' Dissonanti, Montréal (`accademiadedissonanti.com`, AD, 13/11/2026: stessa tavolozza e stessi titoli in Cormorant, ensemble di musica antica); Tornanti d'Appennino, Pontremoli (`tornantiappennino.it`, TA, 14/11/2026: associazione di comunità in Lunigiana, animazioni tutte in CSS).
 
 **Stato delle voci.** Ho tolto quelle che i report e i commit danno per risolte, e ho ricontrollato sul codice, con ricerche mirate, soprattutto i testi. Non è una verifica riga per riga: se una voce risulta già fatta, si toglie. La modifica ancora aperta a `layout.css` è indicata in 3.1.
 
@@ -42,6 +42,8 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 2.10 **F** — Documenti dell'associazione: visualizzazione unica in Markdown, tranne lo statuto. (T, AGENTS)
 - [ ] 2.11 **F** — Pagine future (interviste, riconoscimenti): nascono come articoli, con le fonti. (T, S)
 - [ ] 2.12 **D** — Stampa: oggi si stampano intestazione, menu e corde. Serve un `@media print`? (PAm8)
+- [ ] 2.13 **F** — «Stasera» o «Domani» sulla scheda e sulla pagina di un evento, con un controllo minimo della data in JS (il sito si ricostruisce ogni 3 ore, la data va vista nel browser); senza JS resta la data. (TA: «È oggi!» sul giorno della festa)
+- [ ] 2.14 **D** — Pagina di un evento più pratica: la locandina con «Ingrandisci» (da decidere come arriva da Google Calendar: allegato o convenzione nella descrizione), «Come arrivare» e, se c'è, il programma della serata a orari. (TA)
 
 ## 3. Design: ritocchi al sistema attuale
 
@@ -50,7 +52,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 3.3 **D** — Una sola foto attuale, usata in hero e in Stradella Facendo: servono foto vere o un trattamento che regga le deboli (retino a un inchiostro). (PB2, N)
 - [ ] 3.4 **D** — Lo stesso scheletro su tutte le pagine (titolo a sinistra, testo a destra), ripetuto quattro volte in home. (PB1, PAi6, N)
 - [ ] 3.5 **D** — Home: unire «Chi siamo» e «Momenti in musica»; cosa si vede senza galleria. (R4.13, PB3, T)
-- [ ] 3.6 **D** — Prima schermata: aprire con il prossimo concerto invece che con il nome ripetuto. (N, PAm5; AD: in home, dopo la presentazione, il prossimo concerto con data, luogo e link)
+- [ ] 3.6 **D** — Prima schermata: aprire con il prossimo concerto invece che con il nome ripetuto. (N, PAm5; AD: in home, dopo la presentazione, il prossimo concerto con data, luogo e link; TA: un riquadro a cartello accanto al titolo, con data e ora grandi, sta bene anche senza foto)
 - [ ] 3.7 **D** — Bordeaux quasi assente in molte pagine: un elemento forte per pagina. (PB, PAi2, N)
 - [ ] 3.8 **D** — Maiuscolo spaziato ovunque, freccia su ogni rimando (26 punti), punto a metà: dove tenerli. (PAm5, PB6, PAc9, N)
 - [ ] 3.9 **D** — Parola singola in corsivo nel titolo: tenerla, darle un significato (PAi1) o toglierla. (PB, N)
@@ -86,6 +88,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 3.41 **D** — Contatti: la sezione «Recapiti» ripete telefono, email e PEC del piè di pagina; tenerli in un posto solo. (A8; con 3.11)
 - [ ] 3.42 **D** — Prima schermata: sotto il titolo una riga in Cormorant corsivo bordeaux che dice cosa siamo (o il motto), come «Historical performance & creative research». (AD; con 3.9)
 - [ ] 3.43 **D** — Un'incisione antica schiarita, a un solo inchiostro, di lato nella prima schermata: dà carattere senza dipendere dalle foto. (AD; con 3.3)
+- [ ] 3.44 **D** — Alla prima apertura della home le corde della lira nel simbolo si tendono, come tracciati SVG che si disegnano (`stroke-dashoffset`), una volta sola e in poco più di un secondo; con `prefers-reduced-motion` il simbolo è già intero. Serve 4.16. (TA: il tornante del logo si disegna in 2,4 s)
 
 ## 4. Il documento DESIGN.md
 
@@ -103,6 +106,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 4.11 **D** — Sezioni nuove: contrasti e tema scuro, accessibilità e stati. (PAm3, PAm4)
 - [ ] 4.12 **D** — Sezioni nuove: anteprime social, grafici, email, ottone. (PAm7, PAm9, PAm10, PAm11)
 - [ ] 4.13 **F** — Ripiego metrico per Cormorant. (PAm12)
+- [ ] 4.16 **D** — Movimento: ammettere il tracciato che si disegna (`stroke-dashoffset`) e la rivelazione con `clip-path`, solo per corde e simbolo e solo alla prima apertura; resta il divieto di animazioni continue e di strisce che scorrono. (TA; con 4.8 e 3.44)
 
 ## 5. Testi
 
@@ -135,6 +139,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 5.28 **F** — Controllo antislop dei testi con `antislop-copywriting`, da installare nel progetto: non è mai stato fatto. La skill è pensata per l'inglese, quindi per l'italiano vale come seconda lente dopo `scrittura-italiana`. Comprende i testi scritti dopo la revisione (`alt` e didascalia della lapide). (S)
 - [ ] 5.30 **D** — Nomi delle pagine contro menu e rimandi (4/11/2026): titolo «L'associazione» e «Le nostre formazioni» contro le voci «Associazione» e «Formazioni»; i rimandi delle formazioni dicono «Le nostre formazioni»; i tre ringraziamenti dopo i moduli dicono «Torna alla pagina principale» invece del nome della pagina del modulo. (S)
 - [ ] 5.29 **D** — La lineetta `—` nei titoli di tutte le pagine: antislop la vieta. Tenerla o sostituirla? (S)
+- [ ] 5.31 **D** — Una riga personale in chiusura del piè di pagina, con la nostra voce, come «Fatto in Lunigiana. Con qualche curva.» di Tornanti. (TA)
 
 ## 6. SEO e dati strutturati
 
