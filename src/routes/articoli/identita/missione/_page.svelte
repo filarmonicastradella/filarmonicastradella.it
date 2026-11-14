@@ -64,8 +64,8 @@
     <p>
         Per noi conta il percorso più del palco. Il cuore della Filarmonica sono le prove: è lì che si studia, si migliora e si cresce insieme,
         una settimana dopo l'altra, e i concerti vengono da sé quando il lavoro è fatto con impegno. Suoniamo volentieri per chi ci chiama, alle
-        feste, alle cerimonie e agli eventi, ma non siamo un servizio da vendere e i nostri soci non sono utenti: è a chi suona che la Filarmonica
-        risponde, e la misura del nostro lavoro è che continui a venire.
+        feste, alle cerimonie e agli eventi, ma non siamo un servizio a disposizione di chi ci ingaggia: lavoriamo per chi suona, e la misura del
+        nostro lavoro è che continui a venire.
     </p>
     <p>
         Preferiamo far suonare cinquanta ragazzi del territorio che portare un grande nome da fuori. Un'iniziativa per noi è riuscita quando arriva

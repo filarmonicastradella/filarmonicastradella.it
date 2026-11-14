@@ -140,7 +140,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 5.30 **D** — Nomi delle pagine contro menu e rimandi (4/11/2026): titolo «L'associazione» e «Le nostre formazioni» contro le voci «Associazione» e «Formazioni»; i rimandi delle formazioni dicono «Le nostre formazioni»; i tre ringraziamenti dopo i moduli dicono «Torna alla pagina principale» invece del nome della pagina del modulo. (S)
 - [ ] 5.29 **D** — La lineetta `—` nei titoli di tutte le pagine: antislop la vieta. Tenerla o sostituirla? (S)
 - [ ] 5.31 **D** — Una riga personale in chiusura del piè di pagina, con la nostra voce, come «Fatto in Lunigiana. Con qualche curva.» di Tornanti. (TA)
-- [ ] 5.32 **D** — Missione (in bozza dal commit 3adf51d): aggiunto il 14/11/2026 in «In cosa crediamo» il paragrafo sul percorso prima del palco (le prove come cuore, i concerti che vengono da sé, i soci non utenti e chi ci chiama a suonare non al centro), dalla filosofia del presidente (`~/Documents/Filosofia politica/filosofia.html`: «a chi rende conto», soci trasformati in utenti). Da rileggere prima di pubblicare la missione, insieme alla nota della filosofia sulla nomina dei direttori («su indicazione dei componenti»). (S)
+- [ ] 5.32 **D** — Missione (in bozza dal commit 3adf51d): aggiunto il 14/11/2026 in «In cosa crediamo» il paragrafo sul percorso prima del palco (le prove come cuore, i concerti che vengono da sé, chi ci chiama a suonare non al centro), dalla filosofia del presidente (`~/Documents/Filosofia politica/filosofia.html`: «a chi rende conto»). Da rileggere prima di pubblicare la missione, insieme alla nota della filosofia sulla nomina dei direttori («su indicazione dei componenti»). (S)
 
 ## 6. SEO e dati strutturati
 
