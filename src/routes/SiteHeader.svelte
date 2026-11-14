@@ -22,8 +22,8 @@
 <header>
     <a href="/">
         <span aria-hidden="true">{@html logo}</span>
-        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella»). In maiuscolo, con le maiuscole di Cormorant SC -->
-        <span><span>FILARMONICA</span> <span>STRADELLA</span></span>
+        <!-- «Alessandro» abbreviato (dal 7/11/2026): il nome intero resta nel titolo dell'abbreviazione -->
+        <span><span>Filarmonica</span> <span><abbr title="Alessandro">A.</abbr> Stradella</span></span>
     </a>
 
     <!-- Il nome del pulsante è la parola visibile, "Menu" o "Chiudi"; le tre corde sono solo il segno -->
@@ -111,15 +111,14 @@
     }
 
     /*
-     * Tutte e due le parole in maiuscolo, con le maiuscole di Cormorant SC 600. «STRADELLA» è l'elemento principale e decide la
-     * larghezza; sopra «FILARMONICA», più piccolo, spaziato fino alla stessa larghezza, come il frontespizio di un libro
-     * (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella» in Garamond).
+     * «A. Stradella» è l'elemento principale e decide la larghezza, in Cormorant Garamond 600; sopra «Filarmonica» in
+     * maiuscoletto più piccolo, spaziato fino alla stessa larghezza, come il frontespizio di un libro (dal 7/11/2026).
      */
     header > a > span:last-child {
         display: flex;
         flex-direction: column;
         color: var(--text);
-        font-family: var(--font-logo);
+        font-family: var(--font-display);
         font-size: clamp(0.9375rem, 4vw, var(--fs-logo));
         font-weight: var(--fw-heading);
         line-height: var(--lh-logo);
@@ -128,6 +127,7 @@
 
     header > a > span:last-child > span:first-child {
         margin-block-end: var(--logo-gap);
+        font-family: var(--font-logo-first);
         font-size: var(--fs-logo-first);
         letter-spacing: var(--tracking-logo-first);
     }
