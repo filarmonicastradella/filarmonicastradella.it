@@ -62,6 +62,12 @@
         Filarmonica è al servizio di chi suona, e il concerto è il frutto di un percorso fatto insieme.
     </p>
     <p>
+        Per noi conta il percorso più del palco. Il cuore della Filarmonica sono le prove: è lì che si studia, si migliora e si cresce insieme,
+        una settimana dopo l'altra, e i concerti vengono da sé quando il lavoro è fatto con impegno. Suoniamo volentieri per chi ci chiama, alle
+        feste, alle cerimonie e agli eventi, ma non siamo un servizio da vendere e i nostri soci non sono utenti: è a chi suona che la Filarmonica
+        risponde, e la misura del nostro lavoro è che continui a venire.
+    </p>
+    <p>
         Preferiamo far suonare cinquanta ragazzi del territorio che portare un grande nome da fuori. Un'iniziativa per noi è riuscita quando arriva
         chi di solito non arriva, e quando lascia le persone più capaci di fare da sé. Per lo stesso motivo la cosa peggiore che ci possa capitare è
         perdere un musicista: una prova andata male si recupera la settimana dopo, una persona che se ne va spesso non torna.
