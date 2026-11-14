@@ -111,25 +111,30 @@
     }
 
     /*
-     * «Stradella» è l'elemento principale e decide la larghezza, in Cormorant Garamond 600; sopra «Filarmonica» in
-     * maiuscoletto più piccolo, alla stessa larghezza, come il frontespizio di un libro (dal 7/11/2026; senza «A.» dal 14/11/2026).
+     * «Stradella» è l'elemento principale e decide la larghezza, nel maiuscoletto vero del Garamond (Cormorant SC 600); sopra
+     * «FILARMONICA» in maiuscolo semplice, più piccolo e spaziato, un poco meno largo e centrato, come il frontespizio di un libro
+     * (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella»).
      */
     header > a > span:last-child {
         display: flex;
         flex-direction: column;
+        align-items: center;
         color: var(--text);
-        font-family: var(--font-display);
+        font-family: var(--font-logo-name);
         font-size: clamp(0.9375rem, 4vw, var(--fs-logo));
         font-weight: var(--fw-heading);
         line-height: var(--lh-logo);
         white-space: nowrap;
     }
 
+    /* La spaziatura dopo l'ultima lettera si toglie col margine, altrimenti la parola non resta centrata */
     header > a > span:last-child > span:first-child {
         margin-block-end: var(--logo-gap);
-        font-family: var(--font-logo-first);
+        margin-inline-end: calc(var(--tracking-logo-first) * -1);
+        font-family: var(--font-display);
         font-size: var(--fs-logo-first);
         letter-spacing: var(--tracking-logo-first);
+        text-transform: uppercase;
     }
 
     /*
