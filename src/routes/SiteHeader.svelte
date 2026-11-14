@@ -22,7 +22,7 @@
 <header>
     <a href="/">
         <span aria-hidden="true">{@html logo}</span>
-        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella»). Nel testo tutto maiuscolo; il CSS lo mostra in maiuscoletto -->
+        <!-- Solo «Stradella», senza l'iniziale del nome (dal 14/11/2026; dal 7/11 «A. Stradella»). In maiuscolo, con le maiuscole di Cormorant SC -->
         <span><span>FILARMONICA</span> <span>STRADELLA</span></span>
     </a>
 
@@ -111,10 +111,9 @@
     }
 
     /*
-     * Tutte e due le parole nel maiuscoletto vero del Garamond (Cormorant SC 600), con l'iniziale maiuscola: nel testo sono in
-     * maiuscolo, il CSS le porta in minuscolo (che in Cormorant SC è il maiuscoletto) e rialza la prima lettera. «Stradella» è
-     * l'elemento principale e decide la larghezza; sopra «Filarmonica», più piccolo, spaziato fino alla stessa larghezza, come il
-     * frontespizio di un libro (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella» in Garamond).
+     * Tutte e due le parole in maiuscolo, con le maiuscole di Cormorant SC 600. «STRADELLA» è l'elemento principale e decide la
+     * larghezza; sopra «FILARMONICA», più piccolo, spaziato fino alla stessa larghezza, come il frontespizio di un libro
+     * (dal 14/11/2026; dal 7/11 «Filarmonica» in maiuscoletto sopra «A. Stradella» in Garamond).
      */
     header > a > span:last-child {
         display: flex;
@@ -125,14 +124,6 @@
         font-weight: var(--fw-heading);
         line-height: var(--lh-logo);
         white-space: nowrap;
-    }
-
-    header > a > span:last-child > span {
-        text-transform: lowercase;
-    }
-
-    header > a > span:last-child > span::first-letter {
-        text-transform: uppercase;
     }
 
     header > a > span:last-child > span:first-child {
