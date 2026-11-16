@@ -113,6 +113,7 @@ Elenco aggiornato man mano che vengono richieste nuove indicazioni. Testi dell'i
 
 ### Contenuti
 - Strumenti: la Filarmonica ne presta alcuni, non tutti (certi costano troppo); le parti e la sala prove le mette sempre. Mai scrivere che fornisce lo strumento a tutti. *(Dal 3/11/2026.)*
+- Corsi di strumento: la Filarmonica non li organizza; li organizza il Circolo Culturale Giovanni Fantoni di Serricciolo (Accademia Stradella), associazione amica. I soci della Filarmonica possono usare lo strumento avuto in dotazione dalla Filarmonica anche per frequentare quelle lezioni. Mai presentare i corsi come nostri (niente «il nostro vivaio sono i corsi»). *(Dal 16/11/2026.)*
 - «Banda» mai riferito alla Filarmonica o alle sue formazioni; si può usare per gli altri enti («le bande e le realtà musicali amiche della Lunigiana», «le bande di paese»). *(Dal 1/11/2026: precisa il divieto generale di `docs/DESIGN.md`.)*
 - L'associazione non dà rilievo a una figura di direttore: i direttori sono più di uno e sono considerati alla pari degli altri musicisti. Niente pagine, titoli o sezioni dedicati a un direttore; eventuali nomi compaiono nelle schede delle formazioni insieme agli altri componenti.
 - Ipertestualità: meglio pagine brevi e collegate tra loro (collegamenti nel testo, rimandi a pagine correlate) che pagine lunghe con tutto insieme. Quando una pagina cresce troppo si divide in pagine più piccole con un indice e con la navigazione tra una e l'altra.
