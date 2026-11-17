@@ -298,10 +298,9 @@ main > header:has(> picture)::after {
 }
 
 /*
- * Trattamento (docs/DESIGN.md, Fotografia): tutte le immagini, foto nuove e d'archivio, dipinti e documenti,
- * quasi desaturate e con un velo dal bordeaux notte all'inchiostro. Sotto la foto c'è la sua anteprima sfocata,
+ * Le foto restano ai loro colori naturali, senza filtri né velo (docs/DESIGN.md, Fotografia). Sotto la foto c'è la sua anteprima sfocata,
  * incorporata nella pagina e indicata dalla pagina stessa in --cover-placeholder: compare subito, e la foto
- * vera ci si posa sopra quando è arrivata. Il trattamento sta sul <picture>, così vale per tutte e due.
+ * vera ci si posa sopra quando è arrivata.
  */
 main > header > picture {
     position: absolute;
@@ -311,13 +310,11 @@ main > header > picture {
     /* È posizionata: il margine tra gli elementi dell'intestazione la sposterebbe */
     margin: 0;
     background: var(--cover-placeholder) var(--cover-position, center) / cover;
-    filter: grayscale(0.6);
 }
 
 /*
  * La foto sta "dietro" la pagina: la carta, sopra e sotto, le proietta un'ombra morbida, come una finestra
- * incassata. Ombra ferma, nessun movimento (docs/DESIGN.md, Movimento: niente parallasse). Sopra il velo
- * del duotone.
+ * incassata. Ombra ferma, nessun movimento (docs/DESIGN.md, Movimento: niente parallasse).
  */
 main > header:has(> picture) {
     /* Ombra corta e leggera, come di un foglio vicino: più scura sul bordo, svanita in poco spazio */
@@ -333,8 +330,7 @@ main > header > picture::after {
     inset: 0;
     background:
         linear-gradient(var(--cover-shade-stops)),
-        linear-gradient(to top, var(--cover-shade-stops)),
-        var(--cover-veil);
+        linear-gradient(to top, var(--cover-shade-stops));
 }
 
 /* Il testo alternativo resta per chi usa uno screen reader, ma non si vede scritto mentre la foto si carica */

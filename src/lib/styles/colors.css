@@ -39,11 +39,6 @@
     --corde-color: var(--color-bordeaux);
     /* Il velo dietro le finestre (Foto e video): inchiostro quasi pieno, neutro, uguale nei due temi (il fondo inverso del tema scuro è bordeaux) */
     --backdrop: color-mix(in srgb, var(--color-inchiostro) 90%, transparent);
-    /* Il velo sulle foto delle copertine (layout.css): leggero sulla carta, più scuro nel tema scuro */
-    --cover-veil: linear-gradient(
-        color-mix(in srgb, var(--color-bordeaux-notte) 20%, transparent),
-        color-mix(in srgb, var(--color-inchiostro) 28%, transparent)
-    );
 }
 
 @media (prefers-color-scheme: dark) {
@@ -62,10 +57,6 @@
         --border-strong: var(--color-carta);
         --focus-ring: var(--color-rosa-velluto);
         --corde-color: var(--color-rosa-velluto);
-        --cover-veil: linear-gradient(
-            color-mix(in srgb, var(--color-bordeaux-notte) 45%, transparent),
-            color-mix(in srgb, var(--color-inchiostro) 55%, transparent)
-        );
     }
 }
 
