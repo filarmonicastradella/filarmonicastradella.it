@@ -4,6 +4,11 @@ summary: "La street band della Filarmonica: musica in movimento, tra l'energia d
 genre: ["Street band"]
 founded: 2026
 order: 2
+# SEGNAPOSTO: l'autore della foto è da verificare
+cover:
+    alt: "Musicisti della Streetella Band in posa davanti a una parete gialla, con il cappello di Babbo Natale: trombe, corno, clarinetto e flauto"
+    credit: Filarmonica Alessandro Stradella
+    position: center 40%
 lineup:
     - name: Legni
       instruments:

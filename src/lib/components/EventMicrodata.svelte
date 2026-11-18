@@ -14,9 +14,11 @@
     // L'immagine: la copertina della prima formazione che suona, nell'ordine della pagina Le nostre formazioni; senza, quella del sito.
     // In 16:9, 4:3 e 1:1, le proporzioni che Google consiglia (dal 13/11/2026), più la foto intera
     const cover = $derived(ensembles.find(({ slug, coverImage }) => coverImage && event.ensembles.some((ensemble) => ensemble.slug === slug))?.coverImage);
-    const images = $derived(
-        (cover ? [cover.picture.img.src, ...cover.crops] : ["/anteprima.jpg", ...imageCrops("/static/anteprima.jpg")]).map((src) => organization.url + src)
-    );
+    // Senza doppioni: da una copertina stretta un ritaglio può venire uguale alla foto intera (Streetella Band, 18/11/2026), e due
+    // chiavi uguali nell'#each fanno fallire l'idratazione, che svuota la pagina
+    const images = $derived([
+        ...new Set((cover ? [cover.picture.img.src, ...cover.crops] : ["/anteprima.jpg", ...imageCrops("/static/anteprima.jpg")]).map((src) => organization.url + src))
+    ]);
     // Lo stato, dal titolo (src/lib/server/calendar.ts)
     const status = $derived({ scheduled: "EventScheduled", cancelled: "EventCancelled", postponed: "EventPostponed" }[event.status]);
 </script>
