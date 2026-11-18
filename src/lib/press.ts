@@ -96,7 +96,6 @@ export const press: PressItem[] = [
         ensembles: ["orchestrainfieri"],
         href: "https://www.cittadellaspezia.com/2026/01/08/ultimo-appuntamento-col-requiem-di-natale-a-licciana-634913/"
     },
-    // SEGNAPOSTO: la data dell'annuncio è da verificare (la pagina non la dice; il concerto è del 10 gennaio 2026)
     {
         title: "Rassegna corale",
         date: "2026-01-08",
