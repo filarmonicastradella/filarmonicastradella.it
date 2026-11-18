@@ -86,5 +86,23 @@ export const press: PressItem[] = [
         excerpt: "L'annuncio del concerto «A tempo di vita» di sabato 10 ottobre nel salone del Museo d'Arte Sacra di San Giovanni.",
         ensembles: ["stradellafacendo"],
         href: "https://www.ilcorriereapuano.it/evento/concerto-autunnale-a-fivizzano-della-filarmonica-alessandro-stradella/"
+    },
+    {
+        title: "Ultimo appuntamento col Requiem di Natale a Licciana",
+        date: "2026-01-08",
+        publisher: "Città della Spezia",
+        author: "Mel. Sebastiani",
+        excerpt: "Alla Pieve di Monti, sabato 10 gennaio, il debutto dell'Orchestra Infieri con la Corale Val Taverone, il Coro Lunigiana e il Coro San Matìo.",
+        ensembles: ["orchestrainfieri"],
+        href: "https://www.cittadellaspezia.com/2026/01/08/ultimo-appuntamento-col-requiem-di-natale-a-licciana-634913/"
+    },
+    // SEGNAPOSTO: la data dell'annuncio è da verificare (la pagina non la dice; il concerto è del 10 gennaio 2026)
+    {
+        title: "Rassegna corale",
+        date: "2026-01-08",
+        publisher: "Il Corriere Apuano",
+        excerpt: "L'annuncio della rassegna corale del 10 gennaio alla Pieve di Monti, chiusa dall'introito del Requiem di Mozart a cori uniti con l'Orchestra Infieri.",
+        ensembles: ["orchestrainfieri"],
+        href: "https://www.ilcorriereapuano.it/evento/rassegna-corale/"
     }
 ].sort((a, b) => b.date.localeCompare(a.date));
