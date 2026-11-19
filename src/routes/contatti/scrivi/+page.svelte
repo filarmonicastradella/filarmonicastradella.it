@@ -739,6 +739,10 @@
             </p>
         </details>
         <details>
+            <summary>Avrò una copia digitale?</summary>
+            <p>Sì, in regalo: ti mandiamo le scansioni di quello che ci hai portato, all'email o al numero che scrivi nel modulo.</p>
+        </details>
+        <details>
             <summary>Posso mandare un filmato?</summary>
             <p>Un file video è troppo grande per il modulo: porta la videocassetta o la pellicola a un punto di raccolta, la riversiamo noi.</p>
         </details>
