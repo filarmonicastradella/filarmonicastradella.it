@@ -14,6 +14,14 @@ export interface PressItem {
 }
 
 export const press: PressItem[] = [
+    {
+        title: "La Filarmonica Alessandro Stradella suona ad Aulla alla vigilia di Santa Cecilia",
+        date: "2026-11-19",
+        publisher: "La Gazzetta di Massa e Carrara",
+        excerpt: "Nel racconto della serata anche la lettera che un marchese di Pallerone scrisse nel 1782 all'Accademia dei Filarmonici Dissonanti di Fivizzano.",
+        ensembles: ["stradellafacendo"],
+        href: "https://www.lagazzettadimassaecarrara.net/lunigiana/la-filarmonica-alessandro-stradella-suona-adaulla-alla-vigilia-di-santa-cecilia"
+    },
     // SEGNAPOSTO: la data del post è da verificare (dopo il primo concerto, «A tempo di vita», del 10 ottobre 2026)
     {
         title: "Buona la prima!",
