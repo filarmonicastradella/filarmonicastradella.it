@@ -25,6 +25,9 @@
     const previous = $derived(post.slides[data.index - 1]);
     const next = $derived(post.slides[data.index + 1]);
     const url = $derived(organization.url + slidePath(slide));
+    // «2 di 6» nel titolo e nella descrizione per i motori di ricerca, nei post con più foto: senza, le pagine dello stesso post
+    // avevano titolo e descrizione uguali e Google le trattava come doppioni (audit SEO del 20/11/2026). In pagina non si mostra.
+    const position = $derived(post.slides.length > 1 ? `${data.index + 1} di ${post.slides.length}` : "");
 
     /*
      * «Condividi la foto»: sul telefono il menu del dispositivo con la foto stessa, convertita in JPEG (il WebP del sito non tutte le
@@ -79,8 +82,8 @@
 <svelte:window onkeydown={keydown} />
 
 <svelte:head>
-    <title>{video ? "Video" : "Foto"} del {date}{titleSuffix}</title>
-    <meta name="description" content={slide.alt} />
+    <title>{video ? "Video" : "Foto"} del {date}{position ? `, ${position}` : ""}{titleSuffix}</title>
+    <meta name="description" content={position ? `${video ? "Video" : "Foto"} ${position}: ${slide.alt}` : slide.alt} />
 </svelte:head>
 
 <header itemscope itemtype="https://schema.org/SocialMediaPosting">
