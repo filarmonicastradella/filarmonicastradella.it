@@ -8,7 +8,7 @@ export const categories = [
     { slug: "identita", name: "Identità", description: "Chi siamo e da dove veniamo: la nostra missione, Fivizzano città della musica, i traguardi raggiunti e i progetti per arrivarci." },
     { slug: "notizie", name: "Notizie", description: "Avvisi dell'associazione, iscrizioni e appuntamenti." },
     // Gli articoli dei giornali (press.ts), con il link alla testata: fino al 1/11/2026 erano la Rassegna stampa in /associazione/press
-    { slug: "stampa", name: "Stampa", description: "Gli articoli dei giornali sulla Filarmonica, con il link alla testata." }
+    { slug: "stampa", name: "Stampa", description: "Gli articoli di giornali, radio e siti che hanno parlato della Filarmonica Alessandro Stradella e delle sue formazioni, con il link all'originale." }
 ] as const;
 
 export type CategorySlug = (typeof categories)[number]["slug"];

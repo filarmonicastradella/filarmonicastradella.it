@@ -33,7 +33,7 @@
 
 <svelte:head>
     <title>Amministrazione trasparente — Filarmonica Alessandro Stradella</title>
-    <meta name="description" content="Dati dell'ente, organi e documenti che la Filarmonica Alessandro Stradella APS pubblica per trasparenza." />
+    <meta name="description" content="Dati dell'ente, statuto, consiglio direttivo e contributi pubblici ricevuti: i documenti che la Filarmonica Alessandro Stradella APS pubblica." />
 </svelte:head>
 
 <header>

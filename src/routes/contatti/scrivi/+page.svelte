@@ -135,7 +135,7 @@
 
 <svelte:head>
     <title>Scrivici — Filarmonica Alessandro Stradella</title>
-    <meta name="description" content="Scrivi alla Filarmonica Alessandro Stradella APS di Fivizzano, in Lunigiana: informazioni, ingaggi per eventi, iscrizioni, donazioni, materiale storico, foto e video." />
+    <meta name="description" content="Scrivi alla Filarmonica Alessandro Stradella APS: informazioni, ingaggi per eventi, iscrizioni, donazioni, ricevute, materiale storico, foto e video." />
 </svelte:head>
 
 <!-- Chi scrive (o, per il materiale, chi consegna): in un punto diverso del modulo a seconda del motivo -->

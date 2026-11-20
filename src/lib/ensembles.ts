@@ -4,6 +4,8 @@ import type { Picture } from "vite-imagetools";
 interface EnsembleMetadata {
     title: string;
     summary: string;
+    /** La descrizione per i motori di ricerca, se il riassunto è troppo corto (110-160 caratteri); senza, il riassunto */
+    description?: string;
     order: number;
     /** L'anno in cui la formazione è nata (foundingDate di MusicGroup) */
     founded?: number;

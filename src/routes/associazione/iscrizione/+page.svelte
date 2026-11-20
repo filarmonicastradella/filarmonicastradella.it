@@ -60,7 +60,7 @@
 
 <svelte:head>
     <title>Iscrizione — Filarmonica Alessandro Stradella</title>
-    <meta name="description" content="Domanda di iscrizione come socio della Filarmonica Alessandro Stradella APS di Fivizzano, quota annuale di 12 €, anche per i minorenni con un genitore; per chi è già socio, variazione dei dati e dei consensi." />
+    <meta name="description" content="Come diventare socio della Filarmonica Alessandro Stradella APS: la domanda online, la quota annuale di 12 €, i minorenni con un genitore, le variazioni." />
 </svelte:head>
 
 {#snippet identityFields(prefix: string, section: string, bindsBirthDate: boolean)}

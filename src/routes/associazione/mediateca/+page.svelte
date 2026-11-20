@@ -8,7 +8,7 @@
 
 <svelte:head>
     <title>Foto e video — Filarmonica Alessandro Stradella</title>
-    <meta name="description" content="Le foto e i video dei concerti e delle attività della Filarmonica Alessandro Stradella APS." />
+    <meta name="description" content="Le foto e i video dei concerti e delle attività della Filarmonica Alessandro Stradella di Fivizzano e delle sue formazioni, dal più recente." />
 </svelte:head>
 
 <header>

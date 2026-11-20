@@ -29,7 +29,7 @@
 
 <svelte:head>
     <title>{ensemble.title} — Filarmonica Alessandro Stradella</title>
-    <meta name="description" content={ensemble.summary} />
+    <meta name="description" content={ensemble.description ?? ensemble.summary} />
 </svelte:head>
 
 <header
