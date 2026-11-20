@@ -5,7 +5,7 @@
     import PostalAddress from "$lib/components/PostalAddress.svelte";
     import { share } from "$lib/share";
     import { isIos } from "$lib/device";
-    import { eventAddress, eventDate, eventPlace, eventTime, eventWhen, googleCalendarHref, hasNotEnded } from "$lib/events";
+    import { eventAddress, eventDate, eventPlace, eventTime, eventWhen, googleCalendarHref, hasNotEnded, postalAddress } from "$lib/events";
     import { faq } from "$lib/faq";
     import { organization, titleSuffix } from "$lib/organization";
     import type { PageProps } from "./$types";
@@ -14,14 +14,20 @@
     const event = $derived(data.event);
 
     const date = $derived(eventDate(event));
-    const place = $derived(eventPlace(event));
+    const address = $derived(eventAddress(event));
+    /*
+     * Il comune, dall'indirizzo del calendario: chi cerca «eventi aulla» o «concerti sarzana» deve trovarlo nel titolo e nella
+     * descrizione, non solo il nome della sala (dal 20/11/2026, lista unica 6.10). Non si ripete se c'è già.
+     */
+    const town = $derived(postalAddress(address)?.addressLocality);
+    const placeName = $derived(eventPlace(event));
+    const place = $derived(town && !placeName.includes(town) ? `${placeName}, ${town}` : placeName);
     // Per i motori di ricerca: nome, data, ora e luogo, poi l'inizio della descrizione, entro 160 caratteri
     const metaDescription = $derived.by(() => {
         const when = [date, eventTime(event)].filter(Boolean).join(", ");
         const text = `${event.summary}: ${when}${place ? `, ${place}` : ""}.${event.description ? ` ${event.description.replace(/\s+/g, " ")}` : ""}`;
         return text.length > 160 ? `${text.slice(0, 159).replace(/\s+\S*$/, "")}…` : text;
     });
-    const address = $derived(eventAddress(event));
     // Le domande e «Aggiungi al tuo calendario» servono a chi ci deve ancora andare: per gli eventi passati non si mostrano.
     // La build sa quali erano già conclusi; nel browser si ricontrolla dopo il montaggio, per quelli finiti dopo la build.
     let now = $state<Date>();
@@ -50,8 +56,10 @@
             setTimeout(() => (copied = false), 3000);
         }
     }
-    // Titoli lunghi senza il nome della Filarmonica, così il titolo resta entro i 70 caratteri che i motori mostrano
-    const pageTitle = $derived(event.summary.length + titleSuffix.length > 70 ? event.summary : event.summary + titleSuffix);
+    // Il titolo con il comune («… ad Aulla»), se il nome dell'evento non lo dice già; i titoli lunghi senza il nome della
+    // Filarmonica, così il titolo resta entro i 70 caratteri che i motori mostrano
+    const titleWithTown = $derived(town && !event.summary.includes(town) ? `${event.summary} ${/^[aeiou]/i.test(town) ? "ad" : "a"} ${town}` : event.summary);
+    const pageTitle = $derived(titleWithTown.length + titleSuffix.length > 70 ? titleWithTown : titleWithTown + titleSuffix);
 </script>
 
 <svelte:head>
@@ -102,7 +110,7 @@
         {#if event.location}
             <dt>Dove</dt>
             <dd itemprop="location" itemscope itemtype="https://schema.org/Place">
-                <span itemprop="name">{place}</span>
+                <span itemprop="name">{placeName}</span>
                 {#if address}
                     <br />
                     <!-- Il microdato sul testo, non sul link: su un <a> il valore sarebbe l'indirizzo di Google Maps -->
