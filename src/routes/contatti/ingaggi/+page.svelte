@@ -13,11 +13,12 @@
         "@type": "Service",
         name: "La Filarmonica al tuo evento",
         serviceType: "Musica dal vivo per eventi",
-        description: "Concerti, cerimonie civili, feste in piazza, convegni e feste private in Lunigiana, con la formazione adatta all'occasione.",
+        description: "Matrimoni, feste in piazza, cerimonie civili, convegni e concerti in Lunigiana e nelle province vicine, con la formazione adatta all'occasione.",
         provider: { "@id": `${organization.url}/#ente` },
-        // Soprattutto in Lunigiana, ma andiamo ovunque se ne vale la pena
+        // Soprattutto in Lunigiana e nelle province vicine (dal 20/11/2026, lista unica 6.12), ma andiamo ovunque se ne vale la pena
         areaServed: [
             { "@type": "Place", name: "Lunigiana" },
+            ...["Massa-Carrara", "La Spezia", "Lucca", "Parma", "Reggio Emilia"].map((name) => ({ "@type": "AdministrativeArea", name: `Provincia di ${name}` })),
             { "@type": "Country", name: "Italia" }
         ],
         url: `${organization.url}/contatti/ingaggi`,
@@ -43,7 +44,7 @@
     <title>La Filarmonica al tuo evento — Filarmonica Alessandro Stradella</title>
     <meta
         name="description"
-        content="Musica dal vivo per il tuo evento in Lunigiana: concerti, cerimonie civili, feste in piazza, convegni e matrimoni, con la formazione della Filarmonica adatta all'occasione."
+        content="Musica dal vivo per matrimoni, feste in piazza, cerimonie civili, convegni e concerti, in Lunigiana e nelle province vicine, con la formazione adatta."
     />
     {@html structuredDataScript}
 </svelte:head>
@@ -51,8 +52,8 @@
 <header>
     <h1>La Filarmonica al tuo evento</h1>
     <p>
-        Concerti, cerimonie civili, feste in piazza, convegni, matrimoni: la Filarmonica suona in tutta la Lunigiana, con la formazione adatta
-        all'occasione.
+        Concerti, cerimonie civili, feste in piazza, convegni, matrimoni: la Filarmonica suona in tutta la Lunigiana e nelle province vicine, da La
+        Spezia a Lucca, da Parma a Reggio Emilia, con la formazione adatta all'occasione.
     </p>
     <p><a href={form}>Chiedi un ingaggio</a></p>
 </header>

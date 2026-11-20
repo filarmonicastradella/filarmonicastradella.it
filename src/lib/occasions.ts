@@ -7,7 +7,8 @@ export const occasions = [
     "Cerimonia o ricorrenza civile",
     "Festa in piazza, sagra o corteo",
     "Rievocazione storica",
-    "Festa privata o matrimonio",
+    "Matrimonio",
+    "Festa privata",
     "Ospedale, RSA o iniziativa sociale",
     "Altro"
 ];
