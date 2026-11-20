@@ -11,6 +11,9 @@
     import { organization } from "$lib/organization";
     import type { PageProps } from "./$types";
 
+    // Al massimo due appuntamenti e due articoli, come in home: gli altri sono nel Calendario e in Articoli
+    const MAX_ITEMS = 2;
+
     let { data }: PageProps = $props();
     const ensemble = $derived(data.ensemble);
     // La sede dove prova (per i microdati): quella indicata nel Markdown, di base Fivizzano
@@ -106,10 +109,13 @@
     <section>
         <h2>Prossimi appuntamenti</h2>
         <ol>
-            {#each events as event (event.id)}
+            {#each events.slice(0, MAX_ITEMS) as event (event.id)}
                 <li><EventCard {event} /></li>
             {/each}
         </ol>
+        {#if events.length > MAX_ITEMS}
+            <p class="rimando"><a href="/calendario">Calendario</a></p>
+        {/if}
     </section>
 {/if}
 
@@ -117,10 +123,13 @@
     <section>
         <h2>Se ne parla</h2>
         <ol>
-            {#each related as article (articleKey(article))}
+            {#each related.slice(0, MAX_ITEMS) as article (articleKey(article))}
                 <li><ArticleCard {article} /></li>
             {/each}
         </ol>
+        {#if related.length > MAX_ITEMS}
+            <p class="rimando"><a href="/articoli">Articoli</a></p>
+        {/if}
     </section>
 {/if}
 
