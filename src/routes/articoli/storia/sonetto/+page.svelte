@@ -46,6 +46,10 @@
         Non era la prima festa della patrona. Già il <time datetime="1788-01-13">13 gennaio 1788</time> gli accademici l'avevano celebrata con musica vocale e
         strumentale<sup><a href="#fonte-6" role="doc-noteref" id="rimando-6a" aria-label="Fonte 6">6</a></sup>, e nelle sere di festa offrivano al paese «superbe Sinfonie»<sup><a href="#fonte-7" role="doc-noteref" id="rimando-7a" aria-label="Fonte 7">7</a></sup>.
     </p>
+    <p>
+        Il calendario della Chiesa ricorda Santa Cecilia il <time datetime="--11-22">22 novembre</time>, e intorno a quella data le società musicali
+        festeggiano ancora oggi la loro patrona. I Dissonanti, in quegli anni, la festeggiarono in altri mesi: a gennaio nel 1788, a maggio nel 1789.
+    </p>
 </section>
 
 <section>
