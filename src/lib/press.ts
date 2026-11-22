@@ -15,6 +15,15 @@ export interface PressItem {
 
 export const press: PressItem[] = [
     {
+        title: "Torna a splendere la Filarmonica di Fivizzano. Concerto e festa per i 250 anni dalla nascita",
+        date: "2026-11-21",
+        publisher: "La Nazione",
+        author: "Roberto Oligeri",
+        excerpt: "Stasera al Cenacolo artistico Micheloni con musiche di Sousa, Sostakovic, Piovani e Offenbach. Le origini, il rilancio e i prossimi progetti con una grande mostra di foto.",
+        ensembles: ["stradellafacendo"],
+        href: "https://www.lanazione.it/massa-carrara/cronaca/torna-a-splendere-la-filarmonica-8afaff00"
+    },
+    {
         title: "La Filarmonica Alessandro Stradella suona ad Aulla alla vigilia di Santa Cecilia",
         date: "2026-11-19",
         publisher: "La Gazzetta di Massa e Carrara",
