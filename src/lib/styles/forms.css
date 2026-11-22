@@ -123,6 +123,8 @@ button[type="button"][title="Copia"] {
     color: var(--text-brand);
     font: inherit;
     text-align: start;
+    /* Gli indirizzi lunghi (la citazione degli articoli) vanno a capo: senza, il pulsante sporge e il telefono rimpicciolisce la pagina */
+    overflow-wrap: anywhere;
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
