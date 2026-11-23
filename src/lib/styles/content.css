@@ -108,6 +108,17 @@ sup > a {
     text-decoration: none;
 }
 
+/*
+ * Numeri delle note e ritorni al testo: piccoli, difficili da toccare col dito. Un margine invisibile allarga l'area di
+ * tocco senza spostare niente: in un elemento in linea l'imbottitura in verticale non cambia l'interlinea, e quella in
+ * orizzontale la annulla il margine negativo.
+ */
+[role="doc-noteref"],
+[role="doc-backlink"] {
+    padding: var(--space-3) var(--space-2);
+    margin-inline: calc(var(--space-2) * -1);
+}
+
 li:target {
     color: var(--text-brand);
 }
