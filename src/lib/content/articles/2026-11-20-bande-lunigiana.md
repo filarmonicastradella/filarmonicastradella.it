@@ -10,6 +10,9 @@ category: storia
 # (F, E e livello), che qui restano per i controlli.
 # «Banda» è detto delle altre bande e della banda del Comune, mai della Filarmonica (AGENTS.md, Contenuti).
 # Persone vive: dopo il 1945 nessun nome, solo i ruoli (il campo consenso della ricerca è vuoto).
+# Le bande senza un sito con la loro storia (Gassano, Moncigoli, Pallerone, Olivola, Casola, Licciana) hanno una sezione intera
+# con il nome nel titolo, per chi le cerca; quelle che l'hanno già (Pontremoli, Bagnone, Albiano, Filattiera, Villafranca) solo
+# il link. Pallerone, Olivola, Casola e Licciana aspettano i fatti dalla sessione storica (richiesta del 27/11/2026).
 draft: true
 ---
 
@@ -42,7 +45,7 @@ In paese, accanto alla Società Filarmonica, suonava anche una formazione del Co
 
 Nell'ottobre 1883 il Consiglio comunale discute se sopprimere la Scuola di musica, e un corrispondente propone di fondere «in una sola le due Società musicali ora esistenti».[9] Durante il colera, nell'agosto 1884, «la banda dell'8 febbraio 1880 e quella Comunale» vanno incontro al prefetto, che le ringrazia ma non vuole assembramenti.[10] Quando Giosuè Carducci arriva, ospite della contessa Fantoni, la sera del 3 settembre 1887 «la banda municipale» suona un concerto in suo onore.[11]
 
-## Gassano
+## La banda di Gassano
 
 ### Le origini
 
@@ -70,7 +73,7 @@ Per il centenario la festa si sposta da gennaio a settembre 1980. Il 6 settembre
 
 Il calendario del Comune per il 2001 segna a Gassano un «Tradizionale Concerto» ad agosto e il «Tradizionale Concerto della Filarmonica» il 22 dicembre.[20] Nel 2007 la Filarmonica «G. Verdi» cura uno stand alla mostra-mercato «Sapori»[20], e nell'agosto 2009 organizza con l'Associazione Cacciatori la sagra del paese.[21] Lo stesso anno i «musicisti della banda» firmano un messaggio in ricordo del compaesano che organizzava la Festa della Befana per i bambini di Gassano e della Valle del Lucido.[22]
 
-## Moncigoli
+## La banda di Moncigoli
 
 Secondo il cartello incorniciato che ne racconta la storia, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[23] Due anni dopo è già tra le abbonate alla SIAE.[5]
 
@@ -80,13 +83,17 @@ Nel 1972 il «Risveglio bandistico», la rivista dell'ANBIMA, racconta una festa
 
 Moncigoli suona ancora. Nel giugno 2023 il suo corteo apre «Sapori di Fivizzano», nel maggio 2026 inaugura la stessa festa in piazza Medicea[30][31], e nell'agosto 2026 accompagna il raduno degli alpini al Cerreto.[32]
 
-## Soliera, Ceserano e Vinca
+## Le bande di Soliera, Ceserano e Vinca
 
 Di queste tre restano poche righe. Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[33] Soliera e Vinca compaiono vent'anni dopo nell'elenco della SIAE.[6][5] Vinca torna nel 1972, tra le bande lunigianesi nominate dal «Risveglio bandistico»[27], e nel 1980 sfila a Gassano per il centenario.[18]
 
 ## Concorsi e raduni
 
 Il primo Concorso bandistico «Città di Fivizzano» si tiene il 19 luglio 1970 e, secondo la «Cronaca», lo vince la banda di Pontremoli.[34] Del «Raduno bandistico» che Fivizzano ospita nel 1981 resta una targa ricordo, del tipo consegnato alle bande partecipanti.[35]
+
+## Le altre bande della Lunigiana
+
+Diverse bande della Lunigiana raccontano la propria storia sui loro siti, e conviene leggerla lì: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php). A Villafranca in Lunigiana suona la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php).
 
 ## Quello che manca
 
