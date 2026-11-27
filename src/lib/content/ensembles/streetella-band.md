@@ -2,7 +2,7 @@
 title: Streetella Band
 summary: "La street band della Filarmonica: musica in movimento, tra l'energia della festa e l'impatto sonoro di una formazione itinerante."
 genre: ["Street band"]
-occasions: ["Festa in piazza, sagra o corteo", "Matrimonio", "Festa privata"]
+occasions: ["Festa in piazza, sagra o corteo", "Matrimonio", "Festa privata", "Ospedale, RSA o iniziativa sociale"]
 founded: 2026
 order: 2
 # SEGNAPOSTO: l'autore della foto è da verificare
