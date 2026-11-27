@@ -41,7 +41,7 @@
 </script>
 
 <svelte:head>
-    <title>La Filarmonica al tuo evento — Filarmonica Alessandro Stradella</title>
+    <title>Musica per il tuo evento in Lunigiana — Filarmonica Stradella</title>
     <meta
         name="description"
         content="Musica dal vivo per matrimoni, feste in piazza, cerimonie civili, convegni e concerti, in Lunigiana e nelle province vicine, con la formazione adatta."

@@ -85,7 +85,7 @@
 </script>
 
 <svelte:head>
-    <title>Filarmonica Alessandro Stradella APS — Fivizzano dal 1777</title>
+    <title>Filarmonica Alessandro Stradella — Fivizzano, Lunigiana</title>
     <meta name="description" content="La Filarmonica Alessandro Stradella fa musica a Fivizzano, in Lunigiana, dal 1777: quattro formazioni, concerti a ingresso libero e posto per chi vuole suonare." />
     <link rel="preload" href={cormorantItalicFont} as="font" type="font/woff2" crossorigin="anonymous" />
     {@html structuredDataScript}
