@@ -248,6 +248,10 @@
         <p>
             Ai funerali di Umberto I, a Roma nell'<time datetime="1900-08">agosto 1900</time>, tra le associazioni di Fivizzano c'era una sola società musicale: la «Società filarmonica "I Risonanti [cioè Dissonanti] ed 8 febbraio 1880"»<sup><a href="#fonte-55" role="doc-noteref" id="rimando-55a" aria-label="Fonte 55">55</a></sup>. L'avvocato Ginesi morì il <time datetime="1901-04-18">18 aprile 1901</time>; il suo necrologio ricordava, tra le istituzioni che aveva servito, la «Filarmonica»<sup><a href="#fonte-56" role="doc-noteref" id="rimando-56a" aria-label="Fonte 56">56</a></sup>.
         </p>
+        <p>
+            Negli stessi anni nascevano bande anche nei paesi intorno, da Gassano a Licciana: le racconta l'articolo
+            <a href="/articoli/storia/bande">Tradizione bandistica in Lunigiana</a>.
+        </p>
     </section>
 </section>
 

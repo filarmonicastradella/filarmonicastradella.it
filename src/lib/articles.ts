@@ -54,6 +54,7 @@ const pageArticles: (ArticleMetadata & { slug: string })[] = [
     {
         slug: "bande",
         category: "storia",
+        author: "Leonardo Orietti Del Duca",
         title: "Tradizione bandistica in Lunigiana",
         date: "2026-11-27",
         excerpt:
