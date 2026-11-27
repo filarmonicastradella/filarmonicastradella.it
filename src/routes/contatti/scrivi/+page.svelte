@@ -24,7 +24,7 @@
     // la licenza d'uso, il credito e le persone riconoscibili.
     const PHOTOS = "Foto e video";
 
-    // A chi arriva il messaggio, secondo il motivo. Senza JS l'indirizzo resta quello del primo motivo, info@.
+    // Tutti i messaggi arrivano a info@ (dal 27/11/2026), con il motivo nell'oggetto.
     // Otto motivi (dal 9/11/2026): uno generico per tutto ciò che è solo un messaggio (domande, iscrizioni, donazioni, collaborazioni,
     // sponsor, stampa), e uno per ogni richiesta che ha campi o avvisi suoi: gli ingaggi, il materiale storico, le foto e i video, le ricevute, le
     // segnalazioni sul sito, la privacy, la tutela dei minori. La chiave sceglie il motivo da un link
@@ -33,19 +33,17 @@
         {
             key: "informazioni",
             aliases: ["altro", "iscrizione", "donazioni", "collaborazioni", "stampa", "sponsor", "enti"],
-            name: "Informazioni",
-            mailbox: "info"
+            name: "Informazioni"
         },
-        { key: "ingaggio", name: BOOKING, mailbox: "info" },
-        { key: "storia", name: MATERIAL, mailbox: "info" },
-        { key: "foto", aliases: ["video"], name: PHOTOS, mailbox: "redazione" },
-        { key: "ricevuta", name: RECEIPT, mailbox: "tesoreria" },
+        { key: "ingaggio", name: BOOKING },
+        { key: "storia", name: MATERIAL },
+        { key: "foto", aliases: ["video"], name: PHOTOS },
+        { key: "ricevuta", name: RECEIPT },
         // Problemi, errori e aggiunte in qualsiasi pagina, articoli compresi, con il gruppo «La pagina»: l'indirizzo (dal link del piè di
-        // pagina, &pagina=, o da quello in fondo a ogni articolo, &articolo=) e il dispositivo, ricavato dal browser. A webmaster@, o
-        // alla redazione se la pagina è un articolo (pageMailbox, sotto)
-        { key: "sito", aliases: ["articoli"], name: "Segnalazioni sul sito", mailbox: "webmaster" },
-        { key: "privacy", name: "Privacy e dati personali", mailbox: "privacy" },
-        { key: "minori", name: "Tutela dei minori", mailbox: "safeguarding" }
+        // pagina, &pagina=, o da quello in fondo a ogni articolo, &articolo=) e il dispositivo, ricavato dal browser
+        { key: "sito", aliases: ["articoli"], name: "Segnalazioni sul sito" },
+        { key: "privacy", name: "Privacy e dati personali" },
+        { key: "minori", name: "Tutela dei minori" }
     ];
 
     // Il motivo scelto dal link (chiave, alias o nome intero), aggiornato anche se si arriva da un altro link della stessa pagina;
@@ -55,7 +53,6 @@
         topics.find(({ key, aliases, name }) => requested !== null && (key === requested || aliases?.includes(requested) || name === requested))?.name ??
             topics[0].name
     );
-    const topicMailbox = $derived(topics.find(({ name }) => name === topic)?.mailbox ?? "info");
     const isBooking = $derived(topic === BOOKING);
 
     // Da un link che dice di che cosa si scrive (&riguardo=Prestito di uno strumento, o la prenotazione per un evento) il messaggio
@@ -79,8 +76,6 @@
     // Le foto si allegano, i video (troppo grandi per il modulo) si mandano con un link: le foto sono obbligatorie solo senza il link
     let videoLink = $state("");
     const isSite = $derived(topics.find(({ name }) => name === topic)?.key === "sito");
-    // Le segnalazioni su un articolo vanno alla redazione, le altre a chi aggiorna il sito
-    const mailbox = $derived(isSite && pageAddress.includes("/articoli/") ? "redazione" : topicMailbox);
     const isSafeguarding = $derived(topics.find(({ name }) => name === topic)?.key === "minori");
     const isPrivacy = $derived(topics.find(({ name }) => name === topic)?.key === "privacy");
     // I diritti del GDPR, detti come li direbbe chi scrive (artt. 15, 16, 17, 7.3, 21, 20)
@@ -169,19 +164,11 @@
 
 <section>
     <h2>Compila il modulo</h2>
-    <form action="https://formsubmit.co/{mailbox}@filarmonicastradella.it" method="POST" enctype="multipart/form-data">
+    <form action="https://formsubmit.co/info@filarmonicastradella.it" method="POST" enctype="multipart/form-data">
         <input
             type="hidden"
             name="_subject"
-            value={isBooking
-                ? "Richiesta per un evento – Filarmonica Stradella"
-                : isReceipt
-                  ? "Richiesta di ricevuta – Filarmonica Stradella"
-                  : isMaterial
-                    ? "Materiale storico – Filarmonica Stradella"
-                    : isPhotos
-                      ? "Foto e video – Filarmonica Stradella"
-                      : "Nuovo messaggio dal sito – Filarmonica Stradella"}
+            value="{topic} – Filarmonica Stradella"
         />
         <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_next" value="https://filarmonicastradella.it/contatti/grazie{isMaterial ? '/materiale' : ''}" />

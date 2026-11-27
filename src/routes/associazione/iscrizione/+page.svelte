@@ -135,7 +135,7 @@
 
 <section>
     <h2>Compila la domanda</h2>
-    <form action="https://formsubmit.co/segreteria@filarmonicastradella.it" method="POST" enctype="multipart/form-data">
+    <form action="https://formsubmit.co/info@filarmonicastradella.it" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value={isChange ? "Variazione dei dati di un socio – Filarmonica Stradella" : "Nuova domanda di iscrizione – Filarmonica Stradella"} />
         <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_next" value="https://filarmonicastradella.it/associazione/iscrizione/grazie" />
