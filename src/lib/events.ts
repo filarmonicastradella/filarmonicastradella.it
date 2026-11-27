@@ -46,13 +46,20 @@ const hour = (date: Date) => {
     return m === "00" ? h : `${h}.${m}`;
 };
 
-/** Ora di inizio, "ore 21" o "ore 20.30"; vuota per gli eventi senza orario. */
+// Un evento di un giorno solo senza orario è una data messa in calendario appena certa, con l'ora ancora da decidere (dal 27/11/2026,
+// come fa Luni Tunes); quelli su più giorni senza orario (una mostra) durano davvero le giornate intere. Solo finché l'evento non è passato:
+// nell'archivio l'ora non si conferma più
+const UNCONFIRMED = "orario da confermare";
+const isUnconfirmed = (event: EventItem) => dayKey(new Date(event.start)) === dayKey(lastDay(event)) && dayKey(lastDay(event)) >= dayKey(new Date());
+
+/** Ora di inizio, "ore 21" o "ore 20.30"; per un giorno solo senza orario "orario da confermare", vuota per più giorni senza orario. */
 export function eventTime(event: EventItem): string {
-    return isAllDay(event) ? "" : `ore ${hour(new Date(event.start))}`;
+    if (isAllDay(event)) return isUnconfirmed(event) ? UNCONFIRMED : "";
+    return `ore ${hour(new Date(event.start))}`;
 }
 
 /**
- * Quando, per esteso, nella pagina dell'evento: "sabato 21 novembre 2026, dalle 21 alle 23",
+ * Quando, per esteso, nella pagina dell'evento: "sabato 21 novembre 2026, dalle 21 alle 23", "sabato 12 dicembre 2026, orario da confermare",
  * "da domenica 6 a martedì 8 dicembre 2026", "da domenica 6 dicembre, ore 10, a martedì 8 dicembre 2026, ore 18".
  */
 export function eventWhen(event: EventItem): string {
@@ -64,7 +71,8 @@ export function eventWhen(event: EventItem): string {
     const sameMonth = dayKey(start).slice(0, 7) === dayKey(last).slice(0, 7);
 
     if (isAllDay(event)) {
-        return sameDay ? day(start) : `da ${day(start, { month: sameMonth ? undefined : "long", year: undefined })} a ${day(last)}`;
+        if (sameDay) return isUnconfirmed(event) ? `${day(start)}, ${UNCONFIRMED}` : day(start);
+        return `da ${day(start, { month: sameMonth ? undefined : "long", year: undefined })} a ${day(last)}`;
     }
     if (!event.end) return `${day(start)}, ore ${hour(start)}`;
     if (sameDay) return `${day(start)}, dalle ${hour(start)} alle ${hour(last)}`;
