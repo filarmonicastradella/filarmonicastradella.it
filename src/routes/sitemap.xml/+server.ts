@@ -16,6 +16,8 @@ const pageFiles = new Map(
     Object.keys(import.meta.glob("/src/routes/**/+page.svelte"))
         .map((file) => [file.replace("/src/routes", "").replace(/\/\([^/]+\)/g, "").replace(/\/?\+page\.svelte$/, "") || "/", file.slice(1)] as const)
         .filter(([path]) => !EXCLUDED.test(path))
+        // Gli articoli con una pagina propria ci sono solo se pubblicati: una bozza ha il file ma non è tra gli articoli
+        .filter(([path]) => !/^\/articoli\/[^/]+\/[^/]+$/.test(path) || articles.some(({ href }) => href === path))
 );
 
 /*

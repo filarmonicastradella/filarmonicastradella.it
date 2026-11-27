@@ -52,6 +52,15 @@ const markdownArticles = Object.entries(modules).map(([path, module]) => ({
 // Le pagine in bozza hanno draft: true qui e il file della pagina rinominato in _page.svelte (SvelteKit lo ignora)
 const pageArticles: (ArticleMetadata & { slug: string })[] = [
     {
+        slug: "bande",
+        category: "storia",
+        draft: true,
+        title: "La tradizione bandistica in Lunigiana",
+        date: "2026-11-27",
+        excerpt:
+            "Le bande dei paesi della Lunigiana nei documenti, dall'Ottocento a oggi: le prime società, le rivalità, le guerre, i raduni, e le storie di Aulla, Casola, Gassano, Licciana, Moncigoli, Olivola e Pallerone."
+    },
+    {
         slug: "missione",
         category: "identita",
         draft: true,
@@ -122,10 +131,10 @@ export const activeCategories = categories.filter(({ slug }) => articles.some(({
 
 export const categoryName = (slug: CategorySlug) => categories.find((category) => category.slug === slug)!.name;
 
-// Nel server di sviluppo (npm run dev) anche le bozze in Markdown si aprono dal loro indirizzo, per l'anteprima;
+// Nel server di sviluppo (npm run dev) anche le bozze, in Markdown o con una pagina propria, si aprono dal loro indirizzo, per l'anteprima;
 // non compaiono negli elenchi e la build non le genera
-const draftPreviews = import.meta.env.DEV
-    ? markdownArticles.filter(({ draft }) => draft).map((article) => ({ ...article, href: `/articoli/${article.category}/${article.slug}` }))
+const draftPreviews: Article[] = import.meta.env.DEV
+    ? [...markdownArticles, ...pageArticles].filter(({ draft }) => draft).map((article) => ({ ...article, href: `/articoli/${article.category}/${article.slug}` }))
     : [];
 
 export const findArticle = (category: string, slug: string) =>
