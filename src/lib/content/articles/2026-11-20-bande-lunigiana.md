@@ -1,7 +1,7 @@
 ---
 title: La tradizione bandistica in Lunigiana
 date: 2026-11-20
-excerpt: "Le bande dei paesi della Lunigiana nei documenti, dall'Ottocento a oggi: da Aulla, Bagnone e Pontremoli a Gassano e Moncigoli."
+excerpt: "Le bande dei paesi della Lunigiana nei documenti, dall'Ottocento a oggi: le prime società, le rivalità, le guerre, i raduni, e le storie di Aulla, Casola, Gassano, Licciana, Moncigoli, Olivola e Pallerone."
 category: storia
 # BOZZA (lista unica 6.18). Testo della sessione storica (~/Filarmonica/Ricerca, «note/Bozza articolo sito - bande della
 # Lunigiana (27 nov. 2026).md», commit 40ea1f93), con una revisione solo di forma (27/11/2026): i fatti, le date, le citazioni e
@@ -30,112 +30,163 @@ Da verificare (fuori dal testo, dalla sessione storica):
 Domande aperte: Ceserano (pista A754), Soliera dopo il 1929 (A766), Vinca (A753). La nota 35 non ha ancora un codice E.
 -->
 
-Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive Mauro Lombardi, presidente della banda, in una storia battuta a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
+Nel settembre 1847 il comandante della provincia, a Sarzana, chiede che gli amici di Pontremoli e di Fivizzano non arrivino alla festa per le riforme «con bande musicali».[1] Il 12 settembre, a Fivizzano, «suonava la banda civica».[2]
 
-Gassano non era un caso isolato. Tra Ottocento e Novecento le fonti nominano bande in molti paesi della Lunigiana, da Pontremoli e Bagnone ad Aulla, Albiano e Fosdinovo; nel solo comune di Fivizzano, oltre a Gassano, a Moncigoli, Soliera, Ceserano e Vinca. Ne sappiamo poco, e non di tutte allo stesso modo: qualche riga di giornale, un elenco della SIAE, un diploma, alcune fotografie e, per Gassano, quel dattiloscritto. Qui raccogliamo quello che i documenti dicono, e quello che ancora manca.
+È una delle notizie più antiche sulle bande della Lunigiana, e non è la sola. Dall'Ottocento a oggi le fonti le trovano in una ventina di paesi, da Pontremoli a Casola, da Bagnone a Fosdinovo. Alcune suonano ancora e raccontano da sé la propria storia; di molte restano poche righe in un giornale, un elenco, una fotografia. Qui le rimettiamo insieme: prima la storia che le accomuna, poi le bande paese per paese, cominciando da quelle che non hanno un sito dove raccontarsi.
 
-## Un territorio di bande
+## La storia
 
-In provincia di Massa le bande nascono presto. La statistica ufficiale del 1871-72 registra una fanfara ad Aulla dal 1864 e una scuola o società musicale a Bagnone dal 1866.[2] A Pontremoli la Società Filarmonica festeggia i venticinque anni il 2 ottobre 1909, e il settimanale socialista «La Terra» racconta la sua rivalità con la banda cattolica «Giuseppe Verdi».[3] Le due bande pontremolesi si fondono nell'ottobre 1919 nell'«Unione Musicale Gioacchino Rossini», e nel 1926 nasce una «Banda Municipale» sotto la sorveglianza del Comune, «onde evitare per l'avvenire le lotte e le discordie»: lo racconta la «Cronaca di un secolo in Lunigiana», d'ora in poi la «Cronaca».[4]
+### Le prime bande
 
-Il quadro più ampio viene da un elenco amministrativo. Alla fine del 1929, in provincia di Massa Carrara, sono abbonate alla SIAE anche le bande di Gassano, Moncigoli, Vinca, Soliera, Filetto, Licciana, Fosdinovo, Aulla e Pontremoli, oltre a una banda con sede a Fivizzano di cui l'elenco non dà il nome.[5][6]
+Nel 1832, a Bagnone, la «Società Filarmonica de' dilettanti del paese», diretta dal dottor Luigi Bicchierai, esegue alla festa di Sant'Antonio una messa e un vespro di Luigi Finali di Treschietto.[3] Un prospetto delle bande compilato nel 1839 dice che quella di Bagnone esiste «da lungo tempo», con un regolamento del 1831 e il permesso del Buon Governo del 1833. Quella di Pontremoli, nata nel 1832, è invece ancora «priva di titolo o concessione legale» e cerca «un Regolamento proprio, ed una esistenza legale».[4] Già nel 1837 la «Gazzetta di Firenze» scrive degli «Accademici Filarmonici emuli dei Componenti la Civica Banda» di Pontremoli.[5]
 
-## A Fivizzano: la fanfara del Comune
+La statistica ufficiale del 1871-72 aggiunge una fanfara ad Aulla, attiva dal 1864, e una scuola o società musicale a Bagnone dal 1866.[6] A Fivizzano, accanto alla Società Filarmonica, c'è una formazione del Comune: alle esequie per Vittorio Emanuele II, il 31 gennaio 1878, la Società sfila nel corteo e durante la messa suona «la fanfara del Comune».[7] Nell'agosto 1884, durante il colera, vanno incontro al prefetto «la banda dell'8 febbraio 1880 e quella Comunale»;[8] e nel settembre 1887, quando Giosuè Carducci arriva ospite della contessa Fantoni, è «la banda municipale» a suonargli un concerto.[9] La storia di quegli anni a Fivizzano è nella [Storia della Filarmonica](/articoli/storia/filarmonica).
 
-In paese, accanto alla Società Filarmonica, suonava anche una formazione del Comune. Alle esequie comunali per Vittorio Emanuele II, il 31 gennaio 1878, la Società filarmonica sfila nel corteo e durante la messa suona «la fanfara del Comune».[7] A giugno, alla festa dello Statuto, la fanfara accompagna la premiazione delle scuole; la «Nazione» scrive che «fra non molto dovrà fondersi con la Banda della Società Filarmonica» e loda «il maestro Nesti e gli allievi della Fanfara e della Scuola di musica».[8]
+Verso la fine del secolo nascono altre bande nei paesi. A Gassano i primi strumenti arrivano il 29 gennaio 1880;[10] ad Albiano Magra la Filarmonica è fondata nel 1893, secondo la «Cronaca di un secolo in Lunigiana» (d'ora in poi la «Cronaca»);[11] a Licciana il Corpo musicale nasce intorno al 1898.[12]
 
-Nell'ottobre 1883 il Consiglio comunale discute se sopprimere la Scuola di musica, e un corrispondente propone di fondere «in una sola le due Società musicali ora esistenti».[9] Durante il colera, nell'agosto 1884, «la banda dell'8 febbraio 1880 e quella Comunale» vanno incontro al prefetto, che le ringrazia ma non vuole assembramenti.[10] Quando Giosuè Carducci arriva, ospite della contessa Fantoni, la sera del 3 settembre 1887 «la banda municipale» suona un concerto in suo onore.[11]
+### Rosse e nere
 
-## La banda di Gassano
+Nel primo Novecento alcune bande hanno anche un colore politico. A Pontremoli il settimanale socialista «La Terra» racconta la rivalità tra la Società Filarmonica, che nel 1909 compie venticinque anni, e la banda cattolica «Giuseppe Verdi».[13] Il 4 giugno 1906, a Monzone, il corteo per il vessillo della Lega dei cavatori è aperto dal «concerto musicale socialista di Fosdinovo» e dal «concerto musicale di Gassano», al suono dell'Inno dei Lavoratori;[14] l'anno dopo «la musica di Aulla» suona l'inno del Primo Maggio a un veglione.[13] A Gassano, secondo la storia scritta da Mauro Lombardi, presidente della banda dopo il 1980, dal 1897 al 1911 le bande del paese sono due, i «Neri» e i «Bianchi».[15]
 
-### Le origini
+A volte le divisioni si ricompongono. Gassano riunisce i suoi suonatori nel 1911 nell'«Unione Musicale di Gassano».[15] Secondo la «Cronaca», le due bande di Pontremoli si fondono nell'ottobre 1919 nell'«Unione Musicale Gioacchino Rossini»[11]; secondo il sito della Musica Cittadina si dividono di nuovo nel 1922 sul gagliardetto fascista.[16] Nel 1926, racconta ancora la «Cronaca», nasce a Pontremoli una «Banda Municipale» sotto la sorveglianza del Comune, «onde evitare per l'avvenire le lotte e le discordie».[11]
 
-Sulla data di nascita le fonti non concordano. Secondo la «Cronaca», il 22 settembre 1963 la Società musicale di Gassano celebra il novantesimo anniversario: la fondazione cadrebbe quindi nel 1873.[12] Il dattiloscritto e il gagliardetto del centenario indicano invece il 1880, e il gagliardetto porta la scritta «Soc. Filarmonica G. Verdi / 1880 / 1980 / Gassano».[1][13]
+### Emigrazione e guerre
 
-Delle origini parla solo il dattiloscritto. La musica arriva in paese nel 1870 con Giuseppina Casini, venuta da Firenze, che suonava un piccolo armonio; un giovane di famiglia benestante, Quintilio Martelli, studia musica in collegio e poi la insegna ai compaesani.[1]
+Le bande seguono anche chi parte. Il 23 giugno 1916 lo Stato dell'Illinois registra a Chicago la «Societa Filarmonica Banda Gassano» («Gassano Band Philharmonic Society»).[17] Mauro Lombardi ricorda che alcuni gassanesi emigrati in America vi costituirono una banda detta «Gassano Band», e che altri suonatori del paese passarono alla banda della Marina militare della Spezia.[15]
 
-### I Neri e i Bianchi
+Le guerre le fermano. A Casola, secondo la storia della società scritta da Roberto Casotti, il 18 febbraio 1915 gli strumenti vengono inventariati e ceduti al Comune, e la società riparte solo nel 1922; nella seconda guerra l'attività si interrompe dal 1° gennaio 1941 al 30 giugno 1945.[18] A Gassano i tedeschi requisiscono molti strumenti, e la popolazione ne paga di nuovi.[19]
 
-Dal 1897 al 1911, sempre secondo il dattiloscritto, a Gassano le bande sono due. «I Neri» fanno capo a Martelli; «I Bianchi» nascono nel 1897 per opera della famiglia di Leone Agnini. All'inizio la gara spinge a suonare meglio, poi diventa tensione, e molti smettono di andare a suonare. Nel 1911, con i suonatori ridotti, i due gruppi si uniscono nell'«Unione Musicale di Gassano».[14] Alcuni suonatori di Martelli, aggiunge il testo, passarono alla banda della Marina militare della Spezia, e un gassanese ne fu direttore con il grado di sottotenente.[14]
+### Gli anni del fascismo
 
-È di quegli anni la notizia di giornale più antica. A Monzone, il 4 giugno 1906, il corteo per l'inaugurazione del vessillo della Lega Cavatori è preceduto dal «concerto musicale socialista di Fosdinovo» e dal «concerto musicale di Gassano», al suono dell'Inno dei Lavoratori.[15] Il giornale non dice se fossero i Neri o i Bianchi.
+Negli anni del fascismo alcune bande entrano nelle organizzazioni del regime. A Pontremoli, secondo la storia della banda scritta da Alfredo Chiodi, nel 1924 la Filarmonica espelle per ordine del prefetto i soci ritenuti antifascisti.[20] Nel 1928 il direttore della banda di Licciana scrive di aver comprato strumenti nuovi «per aderire all'Opera Nazionale Dopolavoro, partecipando ai relativi concorsi, secondo i precisi incitamenti del Governo».[12] Negli anni Trenta, scrive Casotti, anche la società di Casola fa parte del Dopolavoro.[18]
 
-### Gassano a Chicago
+Alla fine del 1929 l'elenco delle bande abbonate alla SIAE conta in Lunigiana quindici sedi: Aulla, Caprigliola, Casola in Lunigiana, Filetto, Fivizzano, Fosdinovo, Gassano, Licciana, Moncigoli, Pallerone, Pontremoli, Soliera, Tendola, Villafranca e Vinca.[21] È il quadro più ampio che abbiamo delle bande della zona in quegli anni.
 
-Il 23 giugno 1916 lo Stato dell'Illinois registra a Chicago la «Societa Filarmonica Banda Gassano» («Gassano Band Philharmonic Society»).[16] Il dattiloscritto ricorda che alcuni gassanesi emigrati in America vi costituirono una banda detta «Gassano Band».[14] Sul rapporto tra le due notizie le fonti non dicono altro.
+### Concorsi e raduni
 
-### Dall'unione al centenario
+Dopo la guerra si riparte. A Casola, con un nuovo statuto, nel 1954 la società «à ripreso la sua normale attività»;[22] a Gassano, nel 1956, gli strumenti vengono rinnovati tutti.[19] Sono gli anni dei concorsi e dei raduni. Al Concorso musicale di Fivizzano del 31 luglio 1955, organizzato per le onoranze al poeta Giovanni Fantoni, la banda di Moncigoli riceve un diploma di merito.[23] Il primo Concorso bandistico «Città di Fivizzano», il 19 luglio 1970, lo vince secondo la «Cronaca» la banda di Pontremoli.[24] Nel 1972 il «Risveglio bandistico», la rivista dell'ANBIMA, nomina tra le bande lunigianesi Pontremoli, Moncigoli, Vinca, Albiano Magra, Aulla e Bagnone.[25]
 
-Dopo l'unione dirige Primo Finocchietti e, dal 1919, Ezio Crocetti; dal 1945 si succedono altri direttori e presidenti, che il dattiloscritto elenca per nome.[17] Durante la guerra i tedeschi requisiscono molti strumenti, e la popolazione ne paga di nuovi. Nel 1956 vengono rinnovati tutti, dal «vecchio corista» al «nuovo corista».[17]
+Il 7 settembre 1980, racconta Mauro Lombardi, sfilano a Gassano per il centenario della banda del paese le bande di Caprigliola, Casola in Lunigiana, Pallerone, Vinca e altre.[26][27] Nel 1981 Fivizzano ospita un «Raduno bandistico», di cui resta una targa ricordo.[28] Nel 1998, per i 150 anni della banda di Pontremoli, la «Cronaca» annuncia le formazioni di Albiano, Filattiera, Fivizzano, Moncigoli e Olivola.[29]
 
-Per il centenario la festa si sposta da gennaio a settembre 1980. Il 6 settembre c'è il concerto nel «Campetto», e il pezzo più applaudito è la marcia «La Corriera»; il 7 sfilano per il paese le bande di Caprigliola, Casola in Lunigiana, Pallerone, Vinca, Gassano e altre, e papa Giovanni Paolo II manda un telegramma ai «membri complesso musicale parrocchia di Gassano».[18][12] Una foto di quei giorni è nel libro di R. Casotti sulla banda di Casola.[19] Dopo il 1980 la società si chiama Società filarmonica «Giuseppe Verdi»: venticinque suonatori, con clarini, trombe, saxofoni, cassa, piatti e basso, e un maestro che insegna musica gratuitamente.[18]
+### Oggi
 
-### Gli anni Duemila
+La Musica Cittadina di Pontremoli, la Filarmonica «Santa Cecilia» di Bagnone, la Società Filarmonica Albianese e la Banda Musicale Filattierese raccontano la propria storia sui loro siti, a cui rimandiamo in fondo. La Società musicale «Giacomo Puccini» di Moncigoli, che non ha un sito, suona ancora. Per molte altre l'ultima notizia è di anni, o di decenni, fa: sotto raccogliamo quello che i documenti dicono.
 
-Il calendario del Comune per il 2001 segna a Gassano un «Tradizionale Concerto» ad agosto e il «Tradizionale Concerto della Filarmonica» il 22 dicembre.[20] Nel 2007 la Filarmonica «G. Verdi» cura uno stand alla mostra-mercato «Sapori»[20], e nell'agosto 2009 organizza con l'Associazione Cacciatori la sagra del paese.[21] Lo stesso anno i «musicisti della banda» firmano un messaggio in ricordo del compaesano che organizzava la Festa della Befana per i bambini di Gassano e della Valle del Lucido.[22]
+## Le bande, paese per paese
 
-## La banda di Moncigoli
+Qui ci sono, in ordine alfabetico, le bande che non hanno un sito con la loro storia.
 
-Secondo la storia scritta dalla presidente Manuela Lombardi, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[23] Due anni dopo è già tra le abbonate alla SIAE.[5]
+### La banda di Aulla
 
-Al Concorso musicale di Fivizzano del 31 luglio 1955, organizzato per le onoranze al poeta Giovanni Fantoni (Labindo), la «Banda Musicale di Moncigoli» riceve un diploma di merito.[24] Due fotografie dell'8 dicembre 1963 la mostrano davanti al monumento ai caduti del paese: una quindicina di suonatori in divisa, con il berretto, grancassa, tromboni, flicorni e bassi, accanto al sindaco con la fascia. Uno di loro, nei commenti, scrive: «io ero nella Banda Musicale e suonavo il genis».[25] Il 2 dicembre 1968 suona all'inaugurazione del monumento ai caduti di Agnino.[26]
+La statistica del 1871-72 registra ad Aulla una fanfara attiva dal 1864.[6] Nel 1907 «La Terra» nomina la Filarmonica «Risorgimento» e racconta che «la musica di Aulla» suona l'inno del Primo Maggio a un veglione.[13] Nel libro «In Aulla» Melania De Toffol Sebastiani ha raccolto due fotografie della banda: una del 1933, con otto suonatrici, e una del 1936, davanti al vecchio Comune.[30] La banda è tra le abbonate alla SIAE nel 1929[21] e tra le bande lunigianesi nominate dal «Risveglio bandistico» nel 1972.[25] Dopo, i nostri documenti non dicono altro.
 
-Nel 1972 il «Risveglio bandistico», la rivista dell'ANBIMA, racconta una festa che riunì Fivizzano e Moncigoli, «manifestazione di fratellanza e di amicizia», alla presenza del sindaco, e nomina Moncigoli tra le bande lunigianesi insieme a Pontremoli, Vinca, Albiano Magra, Aulla e Bagnone.[27] Nel 1998 è invitata ai 150 anni della banda di Pontremoli[28]; nel 2008, al raduno per il 160° della Musica Cittadina di Pontremoli, riceve una targa.[29]
+### La banda di Casola in Lunigiana
 
-Moncigoli suona ancora. Nel giugno 2023 il suo corteo apre «Sapori di Fivizzano», nel maggio 2026 inaugura la stessa festa in piazza Medicea[30][31], e nell'agosto 2026 accompagna il raduno degli alpini al Cerreto.[32]
+La banda di Casola nasce il 20 maggio 1908 come «Società Filarmonica Operaia di Casola», con un'insegna tricolore e due mani unite. La sua storia l'ha scritta Roberto Casotti, nel libro sui cento anni della società.[31] Tra i fondatori c'è il medico condotto Domenico Bongi, primo presidente fino al 1913 circa. Il primo maestro è Aristide Bocchi, sarto e clarinettista formato dai Salesiani della Spezia, che muore il 26 febbraio 1909, a 22 anni; gli succede Filippetti di Minucciano, che resta fino al 1922.[31]
 
-## Le bande di Soliera, Ceserano e Vinca
+Dopo la pausa della guerra la società riparte nel 1922 con quindici soci. Il 15 febbraio 1923 l'assemblea riunisce le vecchie norme in un solo statuto e prende il nome di «Società Filarmonica di Casola». Il 5 marzo, con un accordo con il sindaco, gli strumenti tornano alla società; la divisa è soltanto un berretto nero con visiera, filetto d'oro e stemma musicale. Tra il 1922 e il 1925 i suonatori passano da 13 a 25.[18] Presidente e maestro è Ezio Baccinelli, segretario comunale, che guida la banda fino al 1954.[31][22] Una foto del 1924 la mostra in piazza della Torre.[22]
 
-Di queste tre restano poche righe. Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[33] Soliera e Vinca compaiono vent'anni dopo nell'elenco della SIAE.[6][5] Vinca torna nel 1972, tra le bande lunigianesi nominate dal «Risveglio bandistico»[27], e nel 1980 sfila a Gassano per il centenario.[18]
+Nel 1924 nasce una Sezione di mutuo soccorso, attiva fino al 1942, che aiuta soprattutto nelle spese mediche; dal 13 gennaio 1929 la sede è nel Palazzo comunale.[18] Dal 1954 al 1999 la banda la dirige un maestro che a Casola ha passato 75 anni, da musicante a vicemaestro a maestro.[32][22] Nel 1975 entra nella banda la prima donna.[22] Nel 2000 arriva un nuovo maestro, e oggi la società si chiama Società Filarmonica «Santa Cecilia».[31] Di quello che fa dopo il centenario del 2008 i nostri documenti non dicono niente.
 
-## Concorsi e raduni
+### La banda di Gassano
 
-Il primo Concorso bandistico «Città di Fivizzano» si tiene il 19 luglio 1970 e, secondo la «Cronaca», lo vince la banda di Pontremoli.[34] Del «Raduno bandistico» che Fivizzano ospita nel 1981 resta una targa ricordo, del tipo consegnato alle bande partecipanti.[35]
+Sulla data di nascita le fonti non concordano. Secondo la «Cronaca», il 22 settembre 1963 la Società musicale di Gassano celebra il novantesimo anniversario, e la fondazione cadrebbe quindi nel 1873.[27] La storia scritta da Mauro Lombardi e il gagliardetto del centenario indicano invece il 1880: il gagliardetto porta la scritta «Soc. Filarmonica G. Verdi / 1880 / 1980 / Gassano».[10][33]
 
-## Le altre bande della Lunigiana
+Il racconto di Lombardi comincia nel 1870, con Giuseppina Casini, venuta da Firenze, che suonava un piccolo armonio. Un giovane di famiglia benestante, Quintilio Martelli, studia musica in collegio e poi la insegna ai compaesani. Il 29 gennaio 1880 arrivano i primi strumenti, e quel giorno «sicuramente fu gran festa»; lo statuto del 1946 festeggiava ogni anno quella data con un veglione.[10]
 
-Diverse bande della Lunigiana raccontano la propria storia sui loro siti, e conviene leggerla lì: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php). A Villafranca in Lunigiana suona la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php).
+Dal 1897 al 1911 le bande sono due. «I Neri» fanno capo a Martelli; «I Bianchi» nascono nel 1897 per opera della famiglia di Leone Agnini. All'inizio la gara spinge a suonare meglio, poi diventa tensione, e molti smettono di andare a suonare. Nel 1911, con i suonatori ridotti, i due gruppi si uniscono nell'«Unione Musicale di Gassano».[15] Dopo l'unione dirige Primo Finocchietti e, dal 1919, Ezio Crocetti.[19] Nel 1929 la banda è tra le abbonate alla SIAE.[21] La notizia di giornale più antica è del 1906, quando «il concerto musicale di Gassano» suona a Monzone per la Lega dei cavatori; il giornale non dice se fossero i Neri o i Bianchi.[14]
+
+Il centenario si festeggia nel settembre 1980. Il 6 c'è il concerto nel «Campetto», e il pezzo più applaudito è la marcia «La Corriera»; il 7 sfilano per il paese le bande ospiti, e papa Giovanni Paolo II manda un telegramma ai «membri complesso musicale parrocchia di Gassano».[26][27] Una foto di quei giorni è nel libro di Casotti sulla banda di Casola.[34] La società si chiama allora Società filarmonica «Giuseppe Verdi»: venticinque suonatori, con clarini, trombe, saxofoni, cassa, piatti e basso, e un maestro che insegna musica gratuitamente.[26] Nel 1990 il repertorio «La musica in Toscana» la registra come Banda musicale «G. Verdi».[35]
+
+Le ultime notizie sono degli anni Duemila. Il calendario del Comune per il 2001 segna a Gassano un «Tradizionale Concerto» ad agosto e il «Tradizionale Concerto della Filarmonica» il 22 dicembre;[36] nel 2007 la Filarmonica «G. Verdi» cura uno stand alla mostra-mercato «Sapori»,[36] e nell'agosto 2009 organizza con l'Associazione Cacciatori la sagra del paese.[37] Lo stesso anno i «musicisti della banda» firmano un messaggio in ricordo del compaesano che organizzava la Festa della Befana per i bambini di Gassano e della Valle del Lucido.[38]
+
+### La banda di Licciana
+
+Il Corpo musicale di Licciana, chiamato anche Società filarmonica, nasce intorno al 1898: lo scrive il suo direttore in una lettera del 7 luglio 1928, dove la banda ha «30 anni di vita».[12] Nel 1909 i suoi bandisti vanno a suonare a Comano.[13] Il 2 ottobre 1910 arrivano da Cosenza a Licciana le ossa di Anacarsi Nardi, fucilato nel 1844 con i fratelli Bandiera, e secondo il «Giornale storico della Lunigiana» il corteo è guidato dalla «filarmonica di Licciana».[39]
+
+Nel 1923 l'«Annuario musicale italiano» registra la filarmonica di Licciana,[40] e alla fine del 1929 la banda è abbonata alla SIAE.[21] La lettera del 1928 racconta anche come si pagavano gli strumenti: metà della spesa l'ha coperta il Comune, e per il resto il direttore chiede offerte da versare al podestà. È firmata da un «[A…] Marianelli», con il nome leggibile solo in parte.[12] Dopo il 1929 i nostri documenti non dicono più niente.
+
+### La banda di Moncigoli
+
+Secondo la storia scritta dalla presidente Manuela Lombardi, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[41] Due anni dopo è già tra le abbonate alla SIAE.[21]
+
+Dopo il diploma di merito del 1955,[23] due fotografie dell'8 dicembre 1963 la mostrano davanti al monumento ai caduti del paese: una quindicina di suonatori in divisa, con il berretto, grancassa, tromboni, flicorni e bassi, accanto al sindaco con la fascia. Uno di loro, nei commenti, scrive: «io ero nella Banda Musicale e suonavo il genis».[42] Il 2 dicembre 1968 la banda suona all'inaugurazione del monumento ai caduti di Agnino.[43] Nel 1972 il «Risveglio bandistico» racconta una festa che riunì Fivizzano e Moncigoli, «manifestazione di fratellanza e di amicizia».[25] Nel 1998 la banda è invitata ai 150 anni di quella di Pontremoli,[29] e nel 2008, al raduno per il 160° della Musica Cittadina, riceve una targa.[44]
+
+Moncigoli suona ancora. Secondo i giornali locali, nel giugno 2023 il suo corteo apre «Sapori di Fivizzano», nel maggio 2026 inaugura la stessa festa in piazza Medicea,[45][46] e nell'agosto 2026 accompagna il raduno degli alpini al Cerreto.[47]
+
+### La banda di Olivola
+
+Di Olivola, frazione di Aulla,[48] i documenti dicono poco. Nel 1990 il repertorio «La musica in Toscana» registra in paese la Banda musicale «S. Michele».[35] Nel 1998, secondo la «Cronaca», tra le formazioni annunciate per i 150 anni della banda di Pontremoli ci sono quelle «di Albiano, di Filattiera, di Fivizzano, di Moncigoli e di Olivola».[29] Il libro di Fabio Rosi «Musicisti di strada» (2022) ha un capitolo sulle bande della Lunigiana, con foto di Olivola.[49]
+
+### La banda di Pallerone
+
+A Pallerone, frazione di Aulla,[48] la banda c'è già negli anni Venti: due fotografie di quegli anni sono nel libro «In Aulla» di Melania De Toffol Sebastiani.[30] Alla fine del 1929 è tra le abbonate alla SIAE.[21] Nello stesso libro c'è la «Filarmonica Santa Cecilia di Pallerone» al Cerreto, nell'estate del 1948, e un calzolaio violoncellista della banda nel 1951; il suo violoncello è al Music Bar di Pallerone.[30] Il 7 settembre 1980 la banda sfila a Gassano per il centenario della banda del paese.[26][27]
+
+Quando sia nata e chi l'abbia diretta, i documenti non lo dicono.
+
+### Le altre, in poche righe
+
+A Caprigliola nel 1907 si inaugura una bandiera con «la musica di Albiano»,[13] e nel 1980 la banda del paese sfila a Gassano.[26] Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[50] Filetto, Soliera, Tendola e Vinca sono tra le abbonate alla SIAE nel 1929, come Fosdinovo, che nel 1906 aveva mandato a Monzone il suo concerto socialista.[21][14] Vinca torna nel 1972 tra le bande nominate dal «Risveglio bandistico»[25] e nel 1980 sfila a Gassano.[26]
+
+## Le bande che raccontano la propria storia
+
+Le bande che hanno un sito raccontano la loro storia meglio di come potremmo farlo noi: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php); a Villafranca in Lunigiana c'è la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php). In libreria ci sono la storia della banda di Pontremoli di Alfredo Chiodi (1997),[20] quella della banda di Casola di Roberto Casotti[31] e il capitolo sulle bande nel libro di Fabio Rosi.[49]
 
 ## Quello che manca
 
-Di Gassano l'ultima notizia scritta che conosciamo è del 2009.[21][22] Di Vinca, Soliera e Ceserano, dopo il 1980, non ne abbiamo nessuna. Della banda di Ceserano non sappiamo chi la fondò, chi la diresse né quando smise di suonare; di Soliera ci mancano le notizie dopo il 1929, di Vinca l'anno di fondazione e i nomi dei maestri.
+Per molte bande restano domande aperte. Di Pallerone e Olivola non sappiamo quando nacquero né chi le diresse; di Licciana non sappiamo niente dopo il 1929, di Aulla dopo il 1972, di Ceserano, Soliera, Filetto e Tendola quasi tutto. Di Gassano l'ultima notizia scritta è del 2009, di Casola del 2008.
 
 Chi conserva foto, programmi o ricordi delle bande dei paesi può mandarcene le scansioni dal [modulo per il materiale storico](/contatti/scrivi?motivo=storia).
 
 ## Fonti
 
-1. F1068, «Storia della banda musicale di Gassano», dattiloscritto s.d. (dopo il 1980) di Mauro Lombardi, allora presidente della banda (autore indicato da Leonardo il 27/11/2026, F1154) [E1365, C]
-2. F0056, «Istituti e società musicali in Italia. Statistica», Roma 1873, provincia di Massa, pp. 216-217 [E0219, A]
-3. F1042, «La Terra», settimanale socialista, Pontremoli, 1905-1909 [E1338, A]
-4. F0124, lunigiana.net, «Cento anni di Lunigiana» / «Cronaca di un secolo in Lunigiana» [E0191, C]
-5. F0244, Bollettino della SIAE 1930, «Elenco delle bande musicali abbonate fino al 31 dicembre 1929», pp. 329, 374-375 [E0337, A]
-6. F0244, idem, provincia di Massa Carrara [E1411, A]
-7. F0282, «La Nazione», corrispondenza da Fivizzano, 31 gen. 1878 [E0385, A]
-8. F0282, «La Nazione», festa dello Statuto, giu. 1878 [E0697, B]
-9. F0282, «La Nazione», 30 ott. 1883 [E0586, A]
-10. F0282, «La Nazione», 8 ago. 1884 [E0587, A]
-11. F0282, «La Nazione», 5 set. 1887 [E0592, A]
-12. F0124, «Cronaca di un secolo in Lunigiana», 1963 e 1980 [E0189, C]
-13. F1070, fotografia del gagliardetto del centenario [E1370, A]
-14. F1068, dattiloscritto, p. 1 [E1366, C]
-15. F1042, «La Terra», 1906 [E1404, A]
-16. F0180, Biennial Report of the Secretary of State of Illinois, 1916, p. 117 [E0227, A]
-17. F1068, dattiloscritto, p. 2 [E1367, C]
-18. F1068, dattiloscritto, pp. 2-3 [E1368, C]
-19. F0549, R. Casotti, «La Società Filarmonica Santa Cecilia di Casola» [E0733, C]
-20. F1004, sito del Comune di Fivizzano, «Gli Eventi» 2001; mostra «Sapori», copia Wayback del 18 set. 2007 [E1405, A]
-21. F0245, calendario della Pro Loco 2009 sul sito del Comune [E0342, A]
-22. F0315, messaggio dei «musicisti della banda» in ricordo di un compaesano, 2009 [E0415, C]
-23. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dalla presidente Manuela Lombardi (autrice indicata da Leonardo il 27/11/2026, F1154; fotografia) [E0912, C]
-24. F0670, diploma di merito, Fivizzano, 31 lug. 1955 [E0913, A]
-25. F0327, due foto «Moncigoli 8 dicembre 1963» e commenti, gruppo Facebook [E0422, B]
-26. F0201, R. Barbieri, «Il paese dai 18 campanili» (Agnino) [E0261, C]
-27. F0244, «Risveglio bandistico» (ANBIMA), 1972 [E0339, A]
-28. F0124, «Cronaca di un secolo in Lunigiana», 1998 [E1403, C]
-29. F0670, targa del raduno di Pontremoli, 30 ago. 2008 [E0914, A]
-30. F0344, «La Nazione», ed. Massa-Carrara, 3 giu. 2023 [E0446, C]
-31. F0667, «Diari toscani», 29 mag. 2026 [E0908, C]
-32. F0823, «La Nazione», ed. Massa-Carrara, 5 ago. 2026, raduno degli alpini al Cerreto [fatto non ancora registrato, C]
-33. F0124, «Cronaca di un secolo in Lunigiana», 1909 [E0188, C]
-34. F0124, «Cronaca di un secolo in Lunigiana», 1970 [E0107, C]
-35. F1069, fotografia della targa «Raduno bandistico / Fivizzano 1981» [E1369, A]
+1. F1045, «L'Italia», Pisa, settembre 1847 [E1340, B]
+2. F0406, «L'Alba», Firenze, settembre 1847 [E0612, A]
+3. F0237, «Giornale privilegiato di Lucca», 19 ottobre 1832, citato nel «Giornale storico della Lunigiana» [E0324, B]
+4. F0143, prospetto delle bande del 1839, Archivio di Stato di Massa, sezione di Pontremoli, trascritto da Marco Angella [E0192, B]
+5. F0131, «Gazzetta di Firenze», 1837 [E0216, A]
+6. F0056, «Istituti e società musicali in Italia. Statistica», Roma, 1873, provincia di Massa, pp. 216-217 [E0219, A]
+7. F0282, «La Nazione», corrispondenza da Fivizzano, 31 gennaio 1878 [E0385, A]
+8. F0282, «La Nazione», 8 agosto 1884 [E0587, A]
+9. F0282, «La Nazione», 5 settembre 1887 [E0592, A]
+10. F1068, «Storia della banda musicale di Gassano», dattiloscritto s.d. (dopo il 1980) di Mauro Lombardi, allora presidente della banda (autore: F1154) [E1365, C]
+11. F0124, «Cronaca di un secolo in Lunigiana», lunigiana.net [E0191, C]
+12. F0497, lettera del direttore del Corpo musicale di Licciana, 7 luglio 1928 (fotografia) [E0702, A]
+13. F1042, «La Terra», settimanale socialista, Pontremoli, 1905-1909 [E1338, A]
+14. F1042, «La Terra», 1906 [E1404, A]
+15. F1068, dattiloscritto di Mauro Lombardi, p. 1 [E1366, C]
+16. F0551, Musica Cittadina Pontremoli, «La nostra storia», sito della banda [E0737, C]
+17. F0180, «Biennial Report of the Secretary of State of the State of Illinois», 1916, p. 117 [E0227, A]
+18. F0549, Roberto Casotti, «La Società Filarmonica Santa Cecilia di Casola», pp. 10-11 [E0735, C]
+19. F1068, dattiloscritto di Mauro Lombardi, p. 2 [E1367, C]
+20. F0550, Alfredo Chiodi, «La meravigliosa e complessa storia della Banda musicale della città di Pontremoli», 1997 [E0736, C]
+21. F0244, «Bollettino della Società italiana degli autori ed editori», 1930, «Elenco delle bande musicali abbonate fino al 31 dicembre 1929», provincia di Massa Carrara, pp. 374-375 [E1438, A]
+22. F0549, Casotti [E0734, C]
+23. F0670, diploma di merito alla Banda musicale di Moncigoli, Fivizzano, 31 luglio 1955 (fotografia) [E0913, A]
+24. F0124, «Cronaca di un secolo in Lunigiana», 1970 [E0107, C]
+25. F0244, «Risveglio bandistico» (ANBIMA), 1972 [E0339, A]
+26. F1068, dattiloscritto di Mauro Lombardi, pp. 2-3 [E1368, C]
+27. F0124, «Cronaca di un secolo in Lunigiana», 1963 e 1980 [E0189, C]
+28. F1069, fotografia della targa «Raduno bandistico / Fivizzano 1981» [E1369, A]
+29. F0124, «Cronaca di un secolo in Lunigiana», 1998 [E1403, C]
+30. F0642, Melania De Toffol Sebastiani, «In Aulla», Documenta, 2015, fotografie con didascalie [E1439, B]
+31. F0549, Roberto Casotti, «La Società Filarmonica Santa Cecilia di Casola», La Spezia, 2008-2009 [E0729, C]
+32. F0549, Casotti [E0730, C]
+33. F1070, fotografia del gagliardetto del centenario della banda di Gassano [E1370, A]
+34. F0549, Casotti, foto «1980 - Gassano» [E0733, C]
+35. F0137, «La musica in Toscana», CIDIM, 1990, p. 518 [E1440, B]
+36. F1004, sito del Comune di Fivizzano, «Gli Eventi» 2001; mostra «Sapori», copia della Wayback Machine del 18 settembre 2007 [E1405, A]
+37. F0245, calendario della Pro Loco 2009 sul sito del Comune di Fivizzano [E0342, A]
+38. F0315, messaggio dei «musicisti della banda» di Gassano in ricordo di un compaesano, 2009 [E0415, C]
+39. F0171, «Giornale storico della Lunigiana», 1910 [E0209, C]
+40. F1026, «Annuario musicale italiano», 1923 [E1325, A]
+41. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dalla presidente Manuela Lombardi (autrice: F1154; fotografia) [E0912, C]
+42. F0327, due fotografie «Moncigoli 8 dicembre 1963» e commenti, gruppo Facebook [E0422, B]
+43. F0201, Rino Barbieri, «Il paese dai 18 campanili» [E0261, C]
+44. F0670, targa del raduno di Pontremoli, 30 agosto 2008 (fotografia) [E0914, A]
+45. F0344, «La Nazione», edizione di Massa-Carrara, 3 giugno 2023 [E0446, C]
+46. F0667, «Diari toscani», 29 maggio 2026 [E0908, C]
+47. F0823, «La Nazione», edizione di Massa-Carrara, 5 agosto 2026, raduno degli alpini al Cerreto [fatto non ancora registrato, C]
+48. F1155, amministrazionicomunali.it, scheda del Comune di Aulla, consultata il 27 novembre 2026 [C]
+49. F0856, Fabio Rosi, «Musicisti di strada. Protagonisti e luoghi della musica popolare in Lunigiana», Sigem, 2022 [E1213, C]
+50. F0124, «Cronaca di un secolo in Lunigiana», 1909 [E0188, C]
