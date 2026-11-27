@@ -9,7 +9,8 @@ category: storia
 # di pubblicare l'articolo diventa una pagina Svelte con le note vere, e dall'elenco delle fonti spariscono i codici interni
 # (F, E e livello), che qui restano per i controlli.
 # «Banda» è detto delle altre bande e della banda del Comune, mai della Filarmonica (AGENTS.md, Contenuti).
-# Persone vive: dopo il 1945 nessun nome, solo i ruoli (il campo consenso della ricerca è vuoto).
+# Persone vive: dopo il 1945 nessun nome, solo i ruoli (il campo consenso della ricerca è vuoto). Eccezione: i presidenti delle bande,
+# figure pubbliche, si nominano (Leonardo, 27/11/2026): Mauro Lombardi (Gassano) e Manuela Lombardi (Moncigoli).
 # Le bande senza un sito con la loro storia (Gassano, Moncigoli, Pallerone, Olivola, Casola, Licciana) hanno una sezione intera
 # con il nome nel titolo, per chi le cerca; quelle che l'hanno già (Pontremoli, Bagnone, Albiano, Filattiera, Villafranca) solo
 # il link. Pallerone, Olivola, Casola e Licciana aspettano i fatti dalla sessione storica (richiesta del 27/11/2026).
@@ -29,7 +30,7 @@ Da verificare (fuori dal testo, dalla sessione storica):
 Domande aperte: Ceserano (pista A754), Soliera dopo il 1929 (A766), Vinca (A753). La nota 35 non ha ancora un codice E.
 -->
 
-Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive un ex presidente della banda in una storia battuta a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
+Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive Mauro Lombardi, presidente della banda, in una storia battuta a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
 
 Gassano non era un caso isolato. Tra Ottocento e Novecento le fonti nominano almeno cinque bande nelle frazioni del comune di Fivizzano: oltre a Gassano, Moncigoli, Soliera, Ceserano e Vinca. Ne sappiamo poco, e non di tutte allo stesso modo: qualche riga di giornale, un elenco della SIAE, un diploma, alcune fotografie e, per Gassano, quel dattiloscritto. Qui raccogliamo quello che i documenti dicono, e quello che ancora manca.
 
@@ -75,7 +76,7 @@ Il calendario del Comune per il 2001 segna a Gassano un «Tradizionale Concerto�
 
 ## La banda di Moncigoli
 
-Secondo la storia scritta dall'attuale presidente, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[23] Due anni dopo è già tra le abbonate alla SIAE.[5]
+Secondo la storia scritta dalla presidente Manuela Lombardi, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[23] Due anni dopo è già tra le abbonate alla SIAE.[5]
 
 Al Concorso musicale di Fivizzano del 31 luglio 1955, organizzato per le onoranze al poeta Giovanni Fantoni (Labindo), la «Banda Musicale di Moncigoli» riceve un diploma di merito.[24] Due fotografie dell'8 dicembre 1963 la mostrano davanti al monumento ai caduti del paese: una quindicina di suonatori in divisa, con il berretto, grancassa, tromboni, flicorni e bassi, accanto al sindaco con la fascia. Uno di loro, nei commenti, scrive: «io ero nella Banda Musicale e suonavo il genis».[25] Il 2 dicembre 1968 suona all'inaugurazione del monumento ai caduti di Agnino.[26]
 
@@ -103,7 +104,7 @@ Chi conserva foto, programmi o ricordi delle bande dei paesi può mandarcene le 
 
 ## Fonti
 
-1. F1068, «Storia della banda musicale di Gassano», dattiloscritto s.d. (dopo il 1980) di un ex presidente della banda (autore indicato da Leonardo il 27/11/2026, da registrare nella ricerca) [E1365, C]
+1. F1068, «Storia della banda musicale di Gassano», dattiloscritto s.d. (dopo il 1980) di Mauro Lombardi, allora presidente della banda (autore indicato da Leonardo il 27/11/2026, F1154) [E1365, C]
 2. F0056, «Istituti e società musicali in Italia. Statistica», Roma 1873, provincia di Massa, pp. 216-217 [E0219, A]
 3. F1042, «La Terra», settimanale socialista, Pontremoli, 1905-1909 [E1338, A]
 4. F0124, lunigiana.net, «Cento anni di Lunigiana» / «Cronaca di un secolo in Lunigiana» [E0191, C]
@@ -125,7 +126,7 @@ Chi conserva foto, programmi o ricordi delle bande dei paesi può mandarcene le 
 20. F1004, sito del Comune di Fivizzano, «Gli Eventi» 2001; mostra «Sapori», copia Wayback del 18 set. 2007 [E1405, A]
 21. F0245, calendario della Pro Loco 2009 sul sito del Comune [E0342, A]
 22. F0315, messaggio dei «musicisti della banda» in ricordo di un compaesano, 2009 [E0415, C]
-23. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dall'attuale presidente (autrice indicata da Leonardo il 27/11/2026, da registrare nella ricerca; fotografia) [E0912, C]
+23. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dalla presidente Manuela Lombardi (autrice indicata da Leonardo il 27/11/2026, F1154; fotografia) [E0912, C]
 24. F0670, diploma di merito, Fivizzano, 31 lug. 1955 [E0913, A]
 25. F0327, due foto «Moncigoli 8 dicembre 1963» e commenti, gruppo Facebook [E0422, B]
 26. F0201, R. Barbieri, «Il paese dai 18 campanili» (Agnino) [E0261, C]
