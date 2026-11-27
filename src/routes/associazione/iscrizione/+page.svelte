@@ -129,8 +129,11 @@
     <h1>Iscrizione</h1>
     <p>
         Per iscriverti come socio o, se lo sei già, per aggiornare i tuoi dati e i consensi. Il consiglio direttivo esamina le nuove domande e ti comunica
-        l'esito per email. Vuoi prima conoscerci? <a href="/contatti/scrivi?motivo=suonare">Scrivici di te</a>.
+        l'esito per email.
     </p>
+    <!-- Chi vuole prima conoscerci si presenta con il motivo «Suonare con noi» (dal 27/11/2026): a contorno (forms.css), l'azione della
+         pagina è la domanda qui sotto -->
+    <p><a href="/contatti/scrivi?motivo=suonare">Scrivici di te</a></p>
 </header>
 
 <section>
