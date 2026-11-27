@@ -99,7 +99,9 @@
     <h2>Chi siamo</h2>
     <p>
         Dal 1777 la Filarmonica fa musica a Fivizzano, in Lunigiana: una storia lunga quasi due secoli e mezzo. Oggi riunisce
-        <a href="/formazioni">quattro formazioni</a> e porta il suo repertorio nelle sale e nelle piazze del territorio.
+        <a href="/formazioni">quattro formazioni</a>,
+        {#each ensembles as { slug, title }, i (slug)}<a href="/formazioni/{slug}">{title}</a>{i < ensembles.length - 2 ? ", " : i === ensembles.length - 2 ? " e " : ""}{/each},
+        e porta il suo repertorio nelle sale e nelle piazze del territorio.
     </p>
     <p class="rimando"><a href="/associazione">Associazione</a></p>
 </section>

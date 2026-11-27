@@ -8,7 +8,7 @@
     import { articleKey, articles } from "$lib/articles";
     import { hasNotEnded } from "$lib/events";
     import { operationalSeats } from "$lib/locations";
-    import { organization } from "$lib/organization";
+    import { organization, titleSuffix } from "$lib/organization";
     import type { PageProps } from "./$types";
 
     // Al massimo due appuntamenti e due articoli, come in home: gli altri sono nel Calendario e in Articoli
@@ -31,7 +31,8 @@
 </script>
 
 <svelte:head>
-    <title>{ensemble.title} — Filarmonica Stradella</title>
+    <!-- Su Google conta che cosa suona e dove: il genere e la Lunigiana al posto del nome della Filarmonica (dal 27/11/2026, lista unica 6.26) -->
+    <title>{ensemble.tagline ? `${ensemble.title}, ${ensemble.tagline} in Lunigiana` : `${ensemble.title}${titleSuffix}`}</title>
     <meta name="description" content={ensemble.description ?? ensemble.summary} />
 </svelte:head>
 
@@ -95,6 +96,16 @@
     </ul>
 </section>
 -->
+
+<!-- Come in fondo al Calendario: chi guarda una formazione spesso la cerca per il suo evento; il pulsante nell'intestazione porta al
+     modulo, qui la pagina che spiega occasioni e formazioni (dal 27/11/2026, lista unica 6.26) -->
+<section>
+    <h2>Al tuo evento</h2>
+    <p>
+        Un matrimonio, una festa di paese, una ricorrenza? {ensemble.title} può suonare anche per te:
+        <a href="/contatti/ingaggi">ecco come chiederci un ingaggio</a>.
+    </p>
+</section>
 
 <section>
     <h2>Suona con noi</h2>

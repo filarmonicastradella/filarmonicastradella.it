@@ -4,6 +4,8 @@ import type { Picture } from "vite-imagetools";
 interface EnsembleMetadata {
     title: string;
     summary: string;
+    /** In due parole che cosa suona, per il titolo della pagina su Google: «Stradella Facendo, orchestra di fiati in Lunigiana» */
+    tagline?: string;
     /** La descrizione per i motori di ricerca, se il riassunto è troppo corto (110-160 caratteri); senza, il riassunto */
     description?: string;
     order: number;
