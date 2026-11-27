@@ -3,7 +3,7 @@
     import { ensembles } from "$lib/ensembles";
     import { bookingFaq } from "$lib/faq";
     import { occasions } from "$lib/occasions";
-    import { organization } from "$lib/organization";
+    import { organization, whatsappBooking } from "$lib/organization";
 
     // La pagina per chi cerca musica per un evento (dal 3/11/2026): spiega occasioni e formazioni e porta al modulo Scrivici
     // (/contatti/scrivi), che resta l'unico modulo. I dati strutturati descrivono il servizio offerto dall'ente in Lunigiana.
@@ -92,6 +92,7 @@
         Compila la <a href={form}>richiesta di ingaggio</a>: dicci l'occasione, la data e il luogo, e ti rispondiamo con la disponibilità e una
         proposta.
     </p>
+    <p>Preferisci un messaggio veloce? <a href={whatsappBooking} target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>: il testo è già pronto.</p>
 </section>
 
 <section>

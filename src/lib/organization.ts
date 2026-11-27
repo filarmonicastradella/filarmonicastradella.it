@@ -40,3 +40,7 @@ export const organization = {
     // La chat WhatsApp con il numero dell'associazione: un contatto, non un profilo, quindi non va tra i "sameAs"
     whatsappChat: "https://wa.me/393505363110"
 };
+
+// La stessa chat con il messaggio per un ingaggio già scritto (dal 27/11/2026, lista unica 9.76): nella pagina degli ingaggi e nel modulo,
+// per chi preferisce un messaggio veloce al modulo
+export const whatsappBooking = `${organization.whatsappChat}?text=${encodeURIComponent("Buongiorno, vorrei chiedere alla Filarmonica di suonare a un evento.")}`;
