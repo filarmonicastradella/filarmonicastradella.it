@@ -2,6 +2,7 @@
 title: Filarmonici Dissonanti
 summary: "Un viaggio nel tempo attraverso la musica medievale, rinascimentale e barocca, secondo i criteri dell'interpretazione storicamente informata."
 genre: ["Musica antica", "Musica medievale", "Musica rinascimentale", "Musica barocca"]
+occasions: ["Rievocazione storica", "Concerto, rassegna o festival", "Convegno o conferenza", "Matrimonio"]
 founded: 2026
 order: 4
 cover:

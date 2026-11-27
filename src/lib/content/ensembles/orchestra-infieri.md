@@ -3,6 +3,7 @@ title: Orchestra Infieri
 summary: "L'orchestra mista della Filarmonica, dove archi e fiati suonano insieme."
 description: "L'orchestra mista della Filarmonica Alessandro Stradella, dove archi e fiati suonano insieme: nata tra Fivizzano e Aulla, ha debuttato nel 2026."
 genre: ["Musica classica", "Musica sinfonica"]
+occasions: ["Concerto, rassegna o festival"]
 founded: 2026
 seat: sede-serricciolo
 order: 3

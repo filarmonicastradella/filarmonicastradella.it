@@ -3,6 +3,7 @@ title: Stradella Facendo
 summary: "L'orchestra di fiati della Filarmonica, dedicata al repertorio da concerto e alla cura del dettaglio sonoro."
 description: "L'orchestra di fiati della Filarmonica Alessandro Stradella, a Fivizzano: repertorio da concerto, cura del dettaglio sonoro e il debutto nel 2026."
 genre: ["Musica per orchestra di fiati", "Concert band"]
+occasions: ["Concerto, rassegna o festival", "Cerimonia o ricorrenza civile", "Convegno o conferenza", "Ospedale, RSA o iniziativa sociale"]
 founded: 2026
 order: 1
 cover:

@@ -71,15 +71,19 @@
 <section>
     <h2>Le formazioni</h2>
     <ul>
-        {#each ensembles as { slug, title, summary } (slug)}
+        {#each ensembles as { slug, title, summary, occasions: suited } (slug)}
             <li>
                 <a href="/formazioni/{slug}">
                     <h3>{title}</h3>
                     <p>{summary}</p>
+                    {#if suited?.length}
+                        <p>Adatta a: {suited.map((occasion) => occasion[0].toLowerCase() + occasion.slice(1)).join("; ")}.</p>
+                    {/if}
                 </a>
             </li>
         {/each}
     </ul>
+    <p>La formazione la scegliamo insieme a te, secondo l'occasione e il luogo.</p>
 </section>
 
 <section>

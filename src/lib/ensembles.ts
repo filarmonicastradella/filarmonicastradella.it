@@ -13,6 +13,8 @@ interface EnsembleMetadata {
     seat?: string;
     /** I generi, per i motori di ricerca (genre di MusicGroup) */
     genre?: string[];
+    /** Le occasioni a cui è adatta, scritte come in occasions.ts (pagina degli ingaggi; scelte dal presidente il 27/11/2026) */
+    occasions?: string[];
     /** L'organico: gli strumenti divisi per sezione (legni, ottoni, archi...) */
     lineup: { name: string; instruments: string[] }[];
     /** La foto di copertina (il file è in src/lib/assets/imgs/ensembles/, con lo slug come nome) */
