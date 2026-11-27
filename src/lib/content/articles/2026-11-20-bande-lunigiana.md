@@ -1,5 +1,5 @@
 ---
-title: Bande della Lunigiana, da Fivizzano alle frazioni
+title: La tradizione bandistica in Lunigiana
 date: 2026-11-20
 excerpt: "Gassano, Moncigoli, Soliera, Ceserano e Vinca: le bande delle frazioni di Fivizzano nei documenti, dal 1880 a oggi."
 category: storia
