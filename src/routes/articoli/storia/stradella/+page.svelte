@@ -16,7 +16,7 @@
     <title>Alessandro Stradella (1643-1682), compositore — Filarmonica Stradella</title>
     <meta
         name="description"
-        content="Alessandro Stradella, compositore del Seicento: nato a Bologna nel 1643, ucciso a Genova nel 1682, autore del San Giovanni Battista. E la sua famiglia di Fivizzano."
+        content="Alessandro Stradella, compositore del Seicento: nato a Bologna nel 1643, ucciso a Genova nel 1682, autore del San Giovanni Battista; la famiglia di Fivizzano."
     />
 </svelte:head>
 
