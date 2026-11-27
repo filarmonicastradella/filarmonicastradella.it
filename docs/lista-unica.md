@@ -174,6 +174,7 @@ Ricerche delle persone (19/11/2026, dai suggerimenti di Google mentre si scrive,
     - **Link da altri siti**: ANBIMA (aderiamo) e gli elenchi delle bande toscane, dove compariamo come associazione aderente.
 - [ ] 6.19 **D** — **Gli eventi sulle agende delle altre zone**: per ogni concerto fuori Fivizzano, le agende e i giornali di quella zona (per Aulla e Sarzana anche quelli spezzini, per la Garfagnana quelli lucchesi), con il link al sito; i concerti anche come «Eventi» nella scheda di Google Maps. Da preparare un elenco provincia per provincia. Va con 1. (S)
 - [ ] 6.20 **F** — **Search Console, ogni mese**: esportare le query (Rendimento › Query, filtrate per pagina) e lavorare su quelle con molte comparse e pochi clic in posizione 5-20. (S)
+- [ ] 6.22 **F** — **Pagine delle singole foto di Foto e video troppo povere**: Search Console ne segna due come «Soft 404» (44 e 64 parole, 27/11/2026). Dare a ogni pagina qualche riga utile, solo con dati che ci sono già: di quale post fa parte, la didascalia, l'evento o la formazione quando si sa. (S)
 
 ## 7. Da verificare a mano
 
