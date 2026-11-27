@@ -3,7 +3,7 @@
     import { goto } from "$app/navigation";
     import { page } from "$app/state";
     import { legalSeat, operationalSeats } from "$lib/locations";
-    import { organization } from "$lib/organization";
+    import { organization, whatsappMessage } from "$lib/organization";
 
     // Le sedi in Contatti: la legale e le due operative, Via Radda 7 a Fivizzano e il Circolo Fantoni a Serricciolo (Aulla)
     const seats = [legalSeat, ...operationalSeats];
@@ -27,13 +27,18 @@
     <p><a href="/contatti/scrivi">Scrivi un messaggio</a></p>
 </header>
 
+<!-- WhatsApp in una sezione sua, in cima (dal 27/11/2026, prima una riga dei recapiti): molti preferiscono un messaggio veloce. La chat ha
+     il messaggio già scritto, come in Scrivici -->
+<section>
+    <h2>WhatsApp</h2>
+    <p>Per un messaggio veloce <a href={whatsappMessage} target="_blank" rel="noopener noreferrer">scrivici su WhatsApp</a>, allo stesso numero del telefono.</p>
+</section>
+
 <section>
     <h2>Recapiti</h2>
     <dl>
         <dt>Telefono</dt>
         <dd><a href="tel:+393505363110">+39&nbsp;350&nbsp;536&nbsp;3110</a></dd>
-        <dt>WhatsApp</dt>
-        <dd><a href={organization.whatsappChat} target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a></dd>
         <dt>Email</dt>
         <dd><a href="mailto:info@filarmonicastradella.it?subject=Informazioni">info@filarmonicastradella.it</a></dd>
         <dt>PEC</dt>
