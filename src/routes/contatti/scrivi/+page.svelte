@@ -23,18 +23,22 @@
     // Instagram, e da lì arrivano sul sito (Foto e video). Non è il materiale storico: niente originali né archivio, ma l'autore,
     // la licenza d'uso, il credito e le persone riconoscibili.
     const PHOTOS = "Foto e video";
+    // Chi vuole suonare con noi (dal 27/11/2026, lista unica 9.75, dall'esempio di Luni Tunes): un primo contatto leggero, con lo strumento
+    // e il livello; la domanda di iscrizione completa viene dopo, quando ci si è conosciuti
+    const JOIN = "Suonare con noi";
 
     // Tutti i messaggi arrivano a info@ (dal 27/11/2026), con il motivo nell'oggetto.
-    // Otto motivi (dal 9/11/2026): uno generico per tutto ciò che è solo un messaggio (domande, iscrizioni, donazioni, collaborazioni,
-    // sponsor, stampa), e uno per ogni richiesta che ha campi o avvisi suoi: gli ingaggi, il materiale storico, le foto e i video, le ricevute, le
+    // Nove motivi (dal 27/11/2026): uno generico per tutto ciò che è solo un messaggio (domande, donazioni, collaborazioni,
+    // sponsor, stampa), e uno per ogni richiesta che ha campi o avvisi suoi: chi vuole suonare con noi, gli ingaggi, il materiale storico, le foto e i video, le ricevute, le
     // segnalazioni sul sito, la privacy, la tutela dei minori. La chiave sceglie il motivo da un link
     // (/contatti/scrivi?motivo=ingaggio); le chiavi dei motivi accorpati restano valide come alias, perché ci sono link e QR che le usano.
     const topics = [
         {
             key: "informazioni",
-            aliases: ["altro", "iscrizione", "donazioni", "collaborazioni", "stampa", "sponsor", "enti"],
+            aliases: ["altro", "donazioni", "collaborazioni", "stampa", "sponsor", "enti"],
             name: "Informazioni"
         },
+        { key: "suonare", aliases: ["iscrizione", "suona"], name: JOIN },
         { key: "ingaggio", name: BOOKING },
         { key: "storia", name: MATERIAL },
         { key: "foto", aliases: ["video"], name: PHOTOS },
@@ -73,6 +77,9 @@
     const isMaterial = $derived(topic === MATERIAL);
     const isReceipt = $derived(topic === RECEIPT);
     const isPhotos = $derived(topic === PHOTOS);
+    const isJoin = $derived(topic === JOIN);
+    // Chi vuole suonare: suona già uno strumento, o vorrebbe cominciare (allora lo strumento è facoltativo e il livello non serve)
+    let playsAlready = $state("sì");
     // Le foto si allegano, i video (troppo grandi per il modulo) si mandano con un link: le foto sono obbligatorie solo senza il link
     let videoLink = $state("");
     const isSite = $derived(topics.find(({ name }) => name === topic)?.key === "sito");
@@ -213,13 +220,58 @@
 
             <p>
                 <label for="contatto-messaggio">Messaggio</label>
-                <textarea id="contatto-messaggio" name="messaggio" rows="6" required={!isReceipt && !isPhotos} minlength="10" maxlength="2000" value={about ? `${about}\n\n` : ""}></textarea>
+                <textarea id="contatto-messaggio" name="messaggio" rows="6" required={!isReceipt && !isPhotos && !isJoin} minlength="10" maxlength="2000" value={about ? `${about}\n\n` : ""}></textarea>
             </p>
 
         </fieldset>
 
         <!-- Chi scrive sempre subito dopo il messaggio, con ogni motivo; per il materiale storico si chiama «Chi consegna» -->
         {@render sender()}
+
+        <!-- Suonare con noi: lo strumento, il livello e la formazione che interessa (dal link della sua pagina, &formazione=) -->
+        {#if isJoin}
+            <fieldset>
+                <legend>Lo strumento</legend>
+
+                <p>
+                    <input type="radio" id="suonare-gia" name="suona_gia" value="sì" bind:group={playsAlready} />
+                    <label for="suonare-gia">Suono già uno strumento</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="suonare-comincio" name="suona_gia" value="no" bind:group={playsAlready} />
+                    <label for="suonare-comincio">Vorrei cominciare</label>
+                </p>
+
+                <p>
+                    <label for="suonare-strumento">{playsAlready === "sì" ? "Strumento" : "Strumento che vorresti suonare"}</label>
+                    <input type="text" id="suonare-strumento" name="strumento" required={playsAlready === "sì"} maxlength="120" />
+                </p>
+
+                {#if playsAlready === "sì"}
+                    <p>
+                        <label for="suonare-livello">Livello</label>
+                        <select id="suonare-livello" name="livello" required>
+                            <option value="" disabled selected>Scegli il livello</option>
+                            <option>Principiante</option>
+                            <option>Intermedio</option>
+                            <option>Avanzato</option>
+                            <option>Professionista</option>
+                        </select>
+                    </p>
+                {/if}
+
+                <p>
+                    <label for="suonare-formazione">Formazione</label>
+                    <select id="suonare-formazione" name="formazione" bind:value={ensemble}>
+                        <option>{NO_PREFERENCE}</option>
+                        {#each ensembles as { slug, title } (slug)}
+                            <option>{title}</option>
+                        {/each}
+                    </select>
+                </p>
+            </fieldset>
+        {/if}
 
         <!-- Segnalazioni sul sito: la pagina (già compilata se si arriva dal piè di pagina o da un articolo, modificabile) e il dispositivo,
              ricavato dal browser, visibile ma non modificabile (readonly: un campo disabled non verrebbe inviato) -->

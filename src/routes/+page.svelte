@@ -108,7 +108,8 @@
     <h2>Suona con noi</h2>
     <p>
         Cerchiamo musicisti di ogni livello: si impara suonando insieme, nelle prove generali e in quelle di sezione. Le parti e la sala prove le mette
-        l'associazione, e alcuni strumenti si possono avere in prestito.
+        l'associazione, e alcuni strumenti si possono avere in prestito. Vuoi prima conoscerci?
+        <a href="/contatti/scrivi?motivo=suonare">Scrivici</a> che strumento suoni o vorresti suonare.
     </p>
     <p class="rimando"><a href="/associazione/iscrizione">Iscrizione</a></p>
 </section>

@@ -103,6 +103,7 @@
         12 €, poi la richiesta di entrare nella formazione. Le parti e la sala prove le mette l'associazione, e alcuni strumenti si possono avere in
         prestito.
     </p>
+    <p>Vuoi prima conoscerci? <a href="/contatti/scrivi?motivo=suonare&formazione={ensemble.slug}">Scrivici</a> che strumento suoni o vorresti suonare.</p>
 </section>
 
 {#if events.length > 0}
