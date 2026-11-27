@@ -108,37 +108,39 @@ Le ultime notizie sono degli anni Duemila. Il calendario del Comune per il 2001 
 
 ### La banda di Licciana Nardi
 
-Il Corpo musicale di Licciana, nel comune di Licciana Nardi, chiamato anche Società filarmonica, nasce intorno al 1898: lo scrive il suo direttore in una lettera del 7 luglio 1928, dove la banda ha «30 anni di vita».[21] Nel 1909 i suoi bandisti vanno a suonare a Comano.[22] Il 2 ottobre 1910 arrivano da Cosenza a Licciana le ossa di Anacarsi Nardi, fucilato nel 1844 con i fratelli Bandiera, e secondo il «Giornale storico della Lunigiana» il corteo è guidato dalla «filarmonica di Licciana».[50]
+A Licciana, nel comune di Licciana Nardi, un Corpo musicale nasce intorno al 1898: lo dice il suo direttore in una lettera del 7 luglio 1928, dove la banda «ha 30 anni di vita». Il timbro sulla lettera la chiama anche Società filarmonica.[21] Nel 1908 la «Filarmonica di Licciana» è tra le società che aderiscono al congresso di Livorno, da cui nasce la Federazione dei corpi filarmonici della Toscana.[50] Nel 1909 i suoi bandisti vanno a suonare a Comano.[22] Il 2 ottobre 1910 arrivano da Cosenza a Licciana le ossa di Anacarsi Nardi, fucilato nel 1844 con i fratelli Bandiera, e secondo il «Giornale storico della Lunigiana» il corteo è guidato dalla «filarmonica di Licciana».[51]
 
-Nel 1923 l'«Annuario musicale italiano» registra la filarmonica di Licciana,[51] e alla fine del 1929 la banda è abbonata alla SIAE.[30] La lettera del 1928 racconta anche come si pagavano gli strumenti: metà della spesa l'ha coperta il Comune, e per il resto il direttore chiede offerte da versare al podestà. È firmata da un «[A…] Marianelli», con il nome leggibile solo in parte.[21]
+Nel 1923 l'«Annuario musicale italiano» registra la filarmonica di Licciana tra quelle della provincia.[52] La lettera del 1928 racconta come si pagavano gli strumenti nuovi, comprati «per aderire all'Opera Nazionale Dopolavoro, partecipando ai relativi concorsi, secondo i precisi incitamenti del Governo»: metà della spesa l'ha coperta il Comune, e per il resto il direttore chiede offerte da versare al podestà. La firma è di un «[A…] Marianelli», con il nome leggibile solo in parte.[21] Alla fine del 1929 la banda è abbonata alla SIAE.[30]
+
+Poi le fonti tacciono per quasi novant'anni. Il 18 maggio 2017, alla fine di una marcia di studenti da Monti a Licciana, in piazza del Comune suona la «Banda Musicale "La Fenice" di Licciana Nardi», diretta da una maestra.[53] Le fonti non dicono se abbia un legame con il Corpo musicale di inizio Novecento. Ai raduni provinciali del 2019 e del 2022 una banda di Licciana non c'è.[54][39]
 
 ### La banda di Moncigoli
 
-Secondo la storia scritta dalla presidente Manuela Lombardi, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[52] Due anni dopo è già tra le abbonate alla SIAE.[30]
+Secondo la storia scritta dalla presidente Manuela Lombardi, conservata in un cartello incorniciato, la Società musicale «Giacomo Puccini» di Moncigoli «venne ideata nel 1926» e nacque ufficialmente il 21 aprile 1927: primo maestro Giuseppe Argilla, sarto del paese, presidente Amilcare Bruni, cassiere Gaspare Barbieri.[55] Due anni dopo è già tra le abbonate alla SIAE.[30]
 
-Dopo il diploma di merito del 1955,[32] due fotografie dell'8 dicembre 1963 la mostrano davanti al monumento ai caduti del paese: una quindicina di suonatori in divisa, con il berretto, grancassa, tromboni, flicorni e bassi, accanto al sindaco con la fascia. Uno di loro, nei commenti, scrive: «io ero nella Banda Musicale e suonavo il genis».[53] Il 2 dicembre 1968 la banda suona all'inaugurazione del monumento ai caduti di Agnino.[54] Nel 1972 il «Risveglio bandistico» racconta una festa che riunì Fivizzano e Moncigoli, «manifestazione di fratellanza e di amicizia».[34] Nel 1998 la banda è invitata ai 150 anni di quella di Pontremoli,[38] e nel 2008, al raduno per il 160° della Musica Cittadina, riceve una targa.[55]
+Dopo il diploma di merito del 1955,[32] due fotografie dell'8 dicembre 1963 la mostrano davanti al monumento ai caduti del paese: una quindicina di suonatori in divisa, con il berretto, grancassa, tromboni, flicorni e bassi, accanto al sindaco con la fascia. Uno di loro, nei commenti, scrive: «io ero nella Banda Musicale e suonavo il genis».[56] Il 2 dicembre 1968 la banda suona all'inaugurazione del monumento ai caduti di Agnino.[57] Nel 1972 il «Risveglio bandistico» racconta una festa che riunì Fivizzano e Moncigoli, «manifestazione di fratellanza e di amicizia».[34] Nel 1998 la banda è invitata ai 150 anni di quella di Pontremoli,[38] e nel 2008, al raduno per il 160° della Musica Cittadina, riceve una targa.[58]
 
-Moncigoli suona ancora. Secondo i giornali locali, nel giugno 2023 il suo corteo apre «Sapori di Fivizzano», nel maggio 2026 inaugura la stessa festa in piazza Medicea,[56][57] e nell'agosto 2026 accompagna il raduno degli alpini al Cerreto.[58]
+Moncigoli suona ancora. Secondo i giornali locali, nel giugno 2023 il suo corteo apre «Sapori di Fivizzano», nel maggio 2026 inaugura la stessa festa in piazza Medicea,[59][60] e nell'agosto 2026 accompagna il raduno degli alpini al Cerreto.[61]
 
 ### La banda di Olivola
 
-Di Olivola, frazione di Aulla,[59] i documenti dicono poco. Nel 1990 il repertorio «La musica in Toscana» registra in paese la Banda musicale «S. Michele».[46] Nel 1998, secondo la «Cronaca», tra le formazioni annunciate per i 150 anni della banda di Pontremoli ci sono quelle «di Albiano, di Filattiera, di Fivizzano, di Moncigoli e di Olivola».[38] Il libro di Fabio Rosi «Musicisti di strada» (2022) ha un capitolo sulle bande della Lunigiana, con foto di Olivola.[60]
+Di Olivola, frazione di Aulla,[62] i documenti dicono poco. Nel 1990 il repertorio «La musica in Toscana» registra in paese la Banda musicale «S. Michele».[46] Nel 1998, secondo la «Cronaca», tra le formazioni annunciate per i 150 anni della banda di Pontremoli ci sono quelle «di Albiano, di Filattiera, di Fivizzano, di Moncigoli e di Olivola».[38] Il libro di Fabio Rosi «Musicisti di strada» (2022) ha un capitolo sulle bande della Lunigiana, con foto di Olivola.[63]
 
 ### La banda di Pallerone
 
-A Pallerone, frazione di Aulla,[59] la banda c'è già negli anni Venti: due fotografie di quegli anni sono nel libro «In Aulla» di Melania De Toffol Sebastiani.[40] Alla fine del 1929 è tra le abbonate alla SIAE.[30] Nello stesso libro c'è la «Filarmonica Santa Cecilia di Pallerone» al Cerreto, nell'estate del 1948, e un calzolaio violoncellista della banda nel 1951; il suo violoncello è al Music Bar di Pallerone.[40] Il 7 settembre 1980 la banda sfila a Gassano per il centenario della banda del paese. Il 16 giugno 2019 Pallerone ospita il quarto raduno bandistico provinciale: le bande partono da punti diversi del borgo, si ritrovano in piazza Castello e suonano un breve concerto ciascuna, e alla fine i volontari della Filarmonica offrono la cena lungo le vie del paese.[61] Al raduno di Pontremoli del giugno 2022 è la Filarmonica di Pallerone a chiudere, «con una esuberante esibizione di clarini».[39][35][36]
+A Pallerone, frazione di Aulla,[62] la banda c'è già negli anni Venti: due fotografie di quegli anni sono nel libro «In Aulla» di Melania De Toffol Sebastiani.[40] Alla fine del 1929 è tra le abbonate alla SIAE.[30] Nello stesso libro c'è la «Filarmonica Santa Cecilia di Pallerone» al Cerreto, nell'estate del 1948, e un calzolaio violoncellista della banda nel 1951; il suo violoncello è al Music Bar di Pallerone.[40] Il 7 settembre 1980 la banda sfila a Gassano per il centenario della banda del paese. Il 16 giugno 2019 Pallerone ospita il quarto raduno bandistico provinciale: le bande partono da punti diversi del borgo, si ritrovano in piazza Castello e suonano un breve concerto ciascuna, e alla fine i volontari della Filarmonica offrono la cena lungo le vie del paese.[54] Al raduno di Pontremoli del giugno 2022 è la Filarmonica di Pallerone a chiudere, «con una esuberante esibizione di clarini».[39][35][36]
 
 ### Le altre, in poche righe
 
-A Caprigliola nel 1907 si inaugura una bandiera con «la musica di Albiano»,[22] e nel 1980 la banda del paese sfila a Gassano.[35] Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[62] Filetto, Soliera, Tendola e Vinca sono tra le abbonate alla SIAE nel 1929, come Fosdinovo, che nel 1906 aveva mandato a Monzone il suo concerto socialista.[30][23] A Villafranca, secondo l'«Album delle Apuane», la banda «ebbe celebri direttori come il Maestro Zerbino Cavalli e il Maestro Ermelindo Piola».[63] Vinca torna nel 1972 tra le bande nominate dal «Risveglio bandistico»[34] e nel 1980 sfila a Gassano.[35]
+A Caprigliola nel 1907 si inaugura una bandiera con «la musica di Albiano»,[22] e nel 1980 la banda del paese sfila a Gassano.[35] Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[64] Filetto, Soliera, Tendola e Vinca sono tra le abbonate alla SIAE nel 1929, come Fosdinovo, che nel 1906 aveva mandato a Monzone il suo concerto socialista.[30][23] A Villafranca, secondo l'«Album delle Apuane», la banda «ebbe celebri direttori come il Maestro Zerbino Cavalli e il Maestro Ermelindo Piola».[65] Vinca torna nel 1972 tra le bande nominate dal «Risveglio bandistico»[34] e nel 1980 sfila a Gassano.[35]
 
 ## Le bande che raccontano la propria storia
 
-La storia di alcune bande si legge sui loro siti: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php); a Villafranca in Lunigiana c'è la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php). In libreria ci sono la storia della banda di Pontremoli di Alfredo Chiodi (1997),[29] quella della banda di Casola di Roberto Casotti[41] e il capitolo sulle bande nel libro di Fabio Rosi.[60]
+La storia di alcune bande si legge sui loro siti: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php); a Villafranca in Lunigiana c'è la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php). In libreria ci sono la storia della banda di Pontremoli di Alfredo Chiodi (1997),[29] quella della banda di Casola di Roberto Casotti[41] e il capitolo sulle bande nel libro di Fabio Rosi.[63]
 
 ## Quello che manca
 
-Per molte bande restano domande aperte. Di Pallerone e Olivola non sappiamo quando nacquero né chi le diresse; di Licciana non sappiamo niente dopo il 1929, di Aulla dopo il 1972, di Ceserano, Soliera, Filetto e Tendola quasi tutto. Di Gassano l'ultima notizia scritta è del 2009, di Casola del 2008.
+Per molte bande restano domande aperte. Di Pallerone e Olivola non sappiamo quando nacquero né chi le diresse; di Licciana non sappiamo niente tra il 1930 e il 2017, di Aulla dopo il 1972, di Ceserano, Soliera, Filetto e Tendola quasi tutto. Di Gassano l'ultima notizia scritta è del 2009, di Casola del 2008.
 
 Chi conserva foto, programmi o ricordi delle bande dei paesi può mandarcene le scansioni dal [modulo per il materiale storico](/contatti/scrivi?motivo=storia).
 
@@ -193,17 +195,19 @@ Chi conserva foto, programmi o ricordi delle bande dei paesi può mandarcene le 
 47. F1004, sito del Comune di Fivizzano, «Gli Eventi» 2001; mostra «Sapori», copia della Wayback Machine del 18 settembre 2007 [E1405, A]
 48. F0245, calendario della Pro Loco 2009 sul sito del Comune di Fivizzano [E0342, A]
 49. F0315, messaggio dei «musicisti della banda» di Gassano in ricordo di un compaesano, 2009 [E0415, C]
-50. F0171, «Giornale storico della Lunigiana», 1910 [E0209, C]
-51. F1026, «Annuario musicale italiano», 1923 [E1325, A]
-52. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dalla presidente Manuela Lombardi (autrice: F1154; fotografia) [E0912, C]
-53. F0327, due fotografie «Moncigoli 8 dicembre 1963» e commenti, gruppo Facebook [E0422, B]
-54. F0201, Rino Barbieri, «Il paese dai 18 campanili» [E0261, C]
-55. F0670, targa del raduno di Pontremoli, 30 agosto 2008 (fotografia) [E0914, A]
-56. F0344, «La Nazione», edizione di Massa-Carrara, 3 giugno 2023 [E0446, C]
-57. F0667, «Diari toscani», 29 maggio 2026 [E0908, C]
-58. F0823, «La Nazione», edizione di Massa-Carrara, 5 agosto 2026, raduno degli alpini al Cerreto [fatto non ancora registrato, C]
-59. F1155, amministrazionicomunali.it, scheda del Comune di Aulla, consultata il 27 novembre 2026 [C]
-60. F0856, Fabio Rosi, «Musicisti di strada. Protagonisti e luoghi della musica popolare in Lunigiana», Sigem, 2022 [E1213, C]
-61. F1156, «Il Corriere Apuano», giugno 2019, «A Pallerone il 4° raduno bandistico provinciale» [E1443, C]
-62. F0124, «Cronaca di un secolo in Lunigiana», 1909 [E0188, C]
-63. F0855, «Album delle Apuane», La Nazione, 1991, p. 267 [E1215, C]
+50. F0282, «La Nazione», 31 maggio 1908, p. 2 [E1447, B]
+51. F0171, «Giornale storico della Lunigiana», 1910 [E0209, C]
+52. F1026, «Annuario musicale italiano», 1923 [E1325, A]
+53. F1160, I. Fornesi, «Il Corriere Apuano», 26 maggio 2017 [E1446, C]
+54. F1156, «Il Corriere Apuano», giugno 2019, «A Pallerone il 4° raduno bandistico provinciale» [E1443, C]
+55. F0670, cartello incorniciato con la storia della Società musicale «G. Puccini», scritta dalla presidente Manuela Lombardi (autrice: F1154; fotografia) [E0912, C]
+56. F0327, due fotografie «Moncigoli 8 dicembre 1963» e commenti, gruppo Facebook [E0422, B]
+57. F0201, Rino Barbieri, «Il paese dai 18 campanili» [E0261, C]
+58. F0670, targa del raduno di Pontremoli, 30 agosto 2008 (fotografia) [E0914, A]
+59. F0344, «La Nazione», edizione di Massa-Carrara, 3 giugno 2023 [E0446, C]
+60. F0667, «Diari toscani», 29 maggio 2026 [E0908, C]
+61. F0823, «La Nazione», edizione di Massa-Carrara, 5 agosto 2026, raduno degli alpini al Cerreto [fatto non ancora registrato, C]
+62. F1155, amministrazionicomunali.it, scheda del Comune di Aulla, consultata il 27 novembre 2026 [C]
+63. F0856, Fabio Rosi, «Musicisti di strada. Protagonisti e luoghi della musica popolare in Lunigiana», Sigem, 2022 [E1213, C]
+64. F0124, «Cronaca di un secolo in Lunigiana», 1909 [E0188, C]
+65. F0855, «Album delle Apuane», La Nazione, 1991, p. 267 [E1215, C]
