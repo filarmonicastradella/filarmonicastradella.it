@@ -13,10 +13,10 @@
 </script>
 
 <svelte:head>
-    <title>Alessandro Stradella — Filarmonica Alessandro Stradella</title>
+    <title>Alessandro Stradella (1643-1682), compositore — Filarmonica Stradella</title>
     <meta
         name="description"
-        content="Perché la Filarmonica porta il nome di Alessandro Stradella: la sua famiglia a Fivizzano dal Quattrocento, il vescovo Alessio, la casa e la lapide del 1997."
+        content="Alessandro Stradella, compositore del Seicento: nato a Bologna nel 1643, ucciso a Genova nel 1682, autore del San Giovanni Battista. E la sua famiglia di Fivizzano."
     />
 </svelte:head>
 
