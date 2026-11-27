@@ -32,7 +32,7 @@ Domande aperte: Ceserano (pista A754), Soliera dopo il 1929 (A766), Vinca (A753)
 
 Nel settembre 1847 il comandante della provincia, a Sarzana, chiede che gli amici di Pontremoli e di Fivizzano non arrivino alla festa per le riforme «con bande musicali».[1] Il 12 settembre, a Fivizzano, «suonava la banda civica».[2]
 
-È una delle notizie più antiche sulle bande della Lunigiana, e non è la sola. Dall'Ottocento a oggi le fonti le trovano in una ventina di paesi, da Pontremoli a Casola, da Bagnone a Fosdinovo. Alcune suonano ancora e raccontano da sé la propria storia; di molte restano poche righe in un giornale, un elenco, una fotografia. Qui le rimettiamo insieme: prima la storia che le accomuna, poi le bande paese per paese, cominciando da quelle che non hanno un sito dove raccontarsi.
+È una delle notizie più antiche sulle bande della Lunigiana, e non è la sola. Dall'Ottocento a oggi le fonti le trovano in una ventina di paesi, da Pontremoli a Casola, da Bagnone a Fosdinovo. Alcune suonano ancora e raccontano da sé la propria storia; di molte restano poche righe in un giornale, un elenco, una fotografia.
 
 ## La storia
 
@@ -70,15 +70,13 @@ Il 7 settembre 1980, racconta Mauro Lombardi, sfilano a Gassano per il centenari
 
 ### Oggi
 
-La Musica Cittadina di Pontremoli, la Filarmonica «Santa Cecilia» di Bagnone, la Società Filarmonica Albianese e la Banda Musicale Filattierese raccontano la propria storia sui loro siti, a cui rimandiamo in fondo. La Società musicale «Giacomo Puccini» di Moncigoli, che non ha un sito, suona ancora. Per molte altre l'ultima notizia è di anni, o di decenni, fa: sotto raccogliamo quello che i documenti dicono.
+La Musica Cittadina di Pontremoli, la Filarmonica «Santa Cecilia» di Bagnone, la Società Filarmonica Albianese e la Banda Musicale Filattierese raccontano la propria storia sui loro siti, a cui rimandiamo in fondo. La Società musicale «Giacomo Puccini» di Moncigoli suona ancora. Per molte altre l'ultima notizia è di anni, o di decenni, fa.
 
 ## Le bande, paese per paese
 
-Qui ci sono, in ordine alfabetico, le bande che non hanno un sito con la loro storia.
-
 ### La banda di Aulla
 
-La statistica del 1871-72 registra ad Aulla una fanfara attiva dal 1864.[6] Nel 1907 «La Terra» nomina la Filarmonica «Risorgimento» e racconta che «la musica di Aulla» suona l'inno del Primo Maggio a un veglione.[13] Nel libro «In Aulla» Melania De Toffol Sebastiani ha raccolto due fotografie della banda: una del 1933, con otto suonatrici, e una del 1936, davanti al vecchio Comune.[30] La banda è tra le abbonate alla SIAE nel 1929[21] e tra le bande lunigianesi nominate dal «Risveglio bandistico» nel 1972.[25] Dopo, i nostri documenti non dicono altro.
+La statistica del 1871-72 registra ad Aulla una fanfara attiva dal 1864.[6] Nel 1907 «La Terra» nomina la Filarmonica «Risorgimento» e racconta che «la musica di Aulla» suona l'inno del Primo Maggio a un veglione.[13] Nel libro «In Aulla» Melania De Toffol Sebastiani ha raccolto due fotografie della banda: una del 1933, con otto suonatrici, e una del 1936, davanti al vecchio Comune.[30] La banda è tra le abbonate alla SIAE nel 1929[21] e tra le bande lunigianesi nominate dal «Risveglio bandistico» nel 1972.[25]
 
 ### La banda di Casola in Lunigiana
 
@@ -86,7 +84,7 @@ La banda di Casola nasce il 20 maggio 1908 come «Società Filarmonica Operaia d
 
 Dopo la pausa della guerra la società riparte nel 1922 con quindici soci. Il 15 febbraio 1923 l'assemblea riunisce le vecchie norme in un solo statuto e prende il nome di «Società Filarmonica di Casola». Il 5 marzo, con un accordo con il sindaco, gli strumenti tornano alla società; la divisa è soltanto un berretto nero con visiera, filetto d'oro e stemma musicale. Tra il 1922 e il 1925 i suonatori passano da 13 a 25.[18] Presidente e maestro è Ezio Baccinelli, segretario comunale, che guida la banda fino al 1954.[31][22] Una foto del 1924 la mostra in piazza della Torre.[22]
 
-Nel 1924 nasce una Sezione di mutuo soccorso, attiva fino al 1942, che aiuta soprattutto nelle spese mediche; dal 13 gennaio 1929 la sede è nel Palazzo comunale.[18] Dal 1954 al 1999 la banda la dirige un maestro che a Casola ha passato 75 anni, da musicante a vicemaestro a maestro.[32][22] Nel 1975 entra nella banda la prima donna.[22] Nel 2000 arriva un nuovo maestro, e oggi la società si chiama Società Filarmonica «Santa Cecilia».[31] Di quello che fa dopo il centenario del 2008 i nostri documenti non dicono niente.
+Nel 1924 nasce una Sezione di mutuo soccorso, attiva fino al 1942, che aiuta soprattutto nelle spese mediche; dal 13 gennaio 1929 la sede è nel Palazzo comunale.[18] Dal 1954 al 1999 la banda la dirige un maestro che a Casola ha passato 75 anni, da musicante a vicemaestro a maestro.[32][22] Nel 1975 entra nella banda la prima donna.[22] Nel 2000 arriva un nuovo maestro, e oggi la società si chiama Società Filarmonica «Santa Cecilia».[31]
 
 ### La banda di Gassano
 
@@ -104,7 +102,7 @@ Le ultime notizie sono degli anni Duemila. Il calendario del Comune per il 2001 
 
 Il Corpo musicale di Licciana, chiamato anche Società filarmonica, nasce intorno al 1898: lo scrive il suo direttore in una lettera del 7 luglio 1928, dove la banda ha «30 anni di vita».[12] Nel 1909 i suoi bandisti vanno a suonare a Comano.[13] Il 2 ottobre 1910 arrivano da Cosenza a Licciana le ossa di Anacarsi Nardi, fucilato nel 1844 con i fratelli Bandiera, e secondo il «Giornale storico della Lunigiana» il corteo è guidato dalla «filarmonica di Licciana».[39]
 
-Nel 1923 l'«Annuario musicale italiano» registra la filarmonica di Licciana,[40] e alla fine del 1929 la banda è abbonata alla SIAE.[21] La lettera del 1928 racconta anche come si pagavano gli strumenti: metà della spesa l'ha coperta il Comune, e per il resto il direttore chiede offerte da versare al podestà. È firmata da un «[A…] Marianelli», con il nome leggibile solo in parte.[12] Dopo il 1929 i nostri documenti non dicono più niente.
+Nel 1923 l'«Annuario musicale italiano» registra la filarmonica di Licciana,[40] e alla fine del 1929 la banda è abbonata alla SIAE.[21] La lettera del 1928 racconta anche come si pagavano gli strumenti: metà della spesa l'ha coperta il Comune, e per il resto il direttore chiede offerte da versare al podestà. È firmata da un «[A…] Marianelli», con il nome leggibile solo in parte.[12]
 
 ### La banda di Moncigoli
 
@@ -122,15 +120,13 @@ Di Olivola, frazione di Aulla,[48] i documenti dicono poco. Nel 1990 il repertor
 
 A Pallerone, frazione di Aulla,[48] la banda c'è già negli anni Venti: due fotografie di quegli anni sono nel libro «In Aulla» di Melania De Toffol Sebastiani.[30] Alla fine del 1929 è tra le abbonate alla SIAE.[21] Nello stesso libro c'è la «Filarmonica Santa Cecilia di Pallerone» al Cerreto, nell'estate del 1948, e un calzolaio violoncellista della banda nel 1951; il suo violoncello è al Music Bar di Pallerone.[30] Il 7 settembre 1980 la banda sfila a Gassano per il centenario della banda del paese.[26][27]
 
-Quando sia nata e chi l'abbia diretta, i documenti non lo dicono.
-
 ### Le altre, in poche righe
 
 A Caprigliola nel 1907 si inaugura una bandiera con «la musica di Albiano»,[13] e nel 1980 la banda del paese sfila a Gassano.[26] Il 20 giugno 1909, secondo la «Cronaca», Ernesto Artom va da Aulla a Fivizzano, e lungo la strada lo salutano «fra il suono delle bande musicali di Ceserano, Soliera e Gassano».[50] Filetto, Soliera, Tendola e Vinca sono tra le abbonate alla SIAE nel 1929, come Fosdinovo, che nel 1906 aveva mandato a Monzone il suo concerto socialista.[21][14] Vinca torna nel 1972 tra le bande nominate dal «Risveglio bandistico»[25] e nel 1980 sfila a Gassano.[26]
 
 ## Le bande che raccontano la propria storia
 
-Le bande che hanno un sito raccontano la loro storia meglio di come potremmo farlo noi: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php); a Villafranca in Lunigiana c'è la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php). In libreria ci sono la storia della banda di Pontremoli di Alfredo Chiodi (1997),[20] quella della banda di Casola di Roberto Casotti[31] e il capitolo sulle bande nel libro di Fabio Rosi.[49]
+La storia di alcune bande si legge sui loro siti: la [Musica Cittadina di Pontremoli](https://musicacittadina.it/chi-siamo/la-storia-della-musica-cittadina-pontremoli/), la [Filarmonica «Santa Cecilia» di Bagnone](https://filarmonicabagnone.it/chi-siamo-filarmonica-santa-cecilia-bagnone/storia-filarmonica-santa-cecilia-bagnone/), la [Società Filarmonica Albianese](https://www.filarmonicaalbianese.it/cenni-storici/) di Albiano Magra e la [Banda Musicale Filattierese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/filattiera/filattiera.php); a Villafranca in Lunigiana c'è la [Banda giovanile villafranchese](https://www.bandamusicale.it/bande/italia/toscana/massacarrara/villafrancainlunigiana/villafrancainlunigiana.php). In libreria ci sono la storia della banda di Pontremoli di Alfredo Chiodi (1997),[20] quella della banda di Casola di Roberto Casotti[31] e il capitolo sulle bande nel libro di Fabio Rosi.[49]
 
 ## Quello che manca
 
