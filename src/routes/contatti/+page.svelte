@@ -31,7 +31,7 @@
      il messaggio già scritto, come in Scrivici -->
 <section>
     <h2>WhatsApp</h2>
-    <p>Per un messaggio veloce <a href={whatsappMessage} target="_blank" rel="noopener noreferrer">scrivici su WhatsApp</a>.</p>
+    <p>Per un messaggio veloce <a href={whatsappMessage} target="_blank" rel="noopener noreferrer">scrivici su WhatsApp</a>, allo stesso numero del telefono.</p>
 </section>
 
 <section>
