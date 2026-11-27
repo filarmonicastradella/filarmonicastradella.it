@@ -1,7 +1,7 @@
 ---
 title: La tradizione bandistica in Lunigiana
 date: 2026-11-20
-excerpt: "Gassano, Moncigoli, Soliera, Ceserano e Vinca: le bande delle frazioni di Fivizzano nei documenti, dal 1880 a oggi."
+excerpt: "Le bande dei paesi della Lunigiana nei documenti, dall'Ottocento a oggi: da Aulla, Bagnone e Pontremoli a Gassano e Moncigoli."
 category: storia
 # BOZZA (lista unica 6.18). Testo della sessione storica (~/Filarmonica/Ricerca, «note/Bozza articolo sito - bande della
 # Lunigiana (27 nov. 2026).md», commit 40ea1f93), con una revisione solo di forma (27/11/2026): i fatti, le date, le citazioni e
@@ -32,7 +32,7 @@ Domande aperte: Ceserano (pista A754), Soliera dopo il 1929 (A766), Vinca (A753)
 
 Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive Mauro Lombardi, presidente della banda, in una storia battuta a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
 
-Gassano non era un caso isolato. Tra Ottocento e Novecento le fonti nominano almeno cinque bande nelle frazioni del comune di Fivizzano: oltre a Gassano, Moncigoli, Soliera, Ceserano e Vinca. Ne sappiamo poco, e non di tutte allo stesso modo: qualche riga di giornale, un elenco della SIAE, un diploma, alcune fotografie e, per Gassano, quel dattiloscritto. Qui raccogliamo quello che i documenti dicono, e quello che ancora manca.
+Gassano non era un caso isolato. Tra Ottocento e Novecento le fonti nominano bande in molti paesi della Lunigiana, da Pontremoli e Bagnone ad Aulla, Albiano e Fosdinovo; nel solo comune di Fivizzano, oltre a Gassano, a Moncigoli, Soliera, Ceserano e Vinca. Ne sappiamo poco, e non di tutte allo stesso modo: qualche riga di giornale, un elenco della SIAE, un diploma, alcune fotografie e, per Gassano, quel dattiloscritto. Qui raccogliamo quello che i documenti dicono, e quello che ancora manca.
 
 ## Un territorio di bande
 
