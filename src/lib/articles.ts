@@ -54,7 +54,6 @@ const pageArticles: (ArticleMetadata & { slug: string })[] = [
     {
         slug: "bande",
         category: "storia",
-        draft: true,
         title: "La tradizione bandistica in Lunigiana",
         date: "2026-11-27",
         excerpt:
