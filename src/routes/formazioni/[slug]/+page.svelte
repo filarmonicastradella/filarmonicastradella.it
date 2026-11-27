@@ -31,7 +31,7 @@
 </script>
 
 <svelte:head>
-    <title>{ensemble.title} — Filarmonica Alessandro Stradella</title>
+    <title>{ensemble.title} — Filarmonica Stradella</title>
     <meta name="description" content={ensemble.description ?? ensemble.summary} />
 </svelte:head>
 

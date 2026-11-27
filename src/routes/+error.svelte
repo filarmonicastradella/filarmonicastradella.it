@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-    <title>{page.status} — Filarmonica Alessandro Stradella</title>
+    <title>{page.status} — Filarmonica Stradella</title>
 </svelte:head>
 
 <header>

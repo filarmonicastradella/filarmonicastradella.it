@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-    <title>Contributi pubblici ricevuti — Filarmonica Alessandro Stradella</title>
+    <title>Contributi pubblici ricevuti — Filarmonica Stradella</title>
     <meta name="description" content="L'elenco dei contributi e dei vantaggi economici ricevuti da pubbliche amministrazioni, pubblicato per trasparenza." />
 </svelte:head>
 

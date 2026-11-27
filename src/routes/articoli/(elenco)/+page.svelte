@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-    <title>Articoli — Filarmonica Alessandro Stradella</title>
+    <title>Articoli — Filarmonica Stradella</title>
     <meta
         name="description"
         content="Identità, storia, didattica e notizie della Filarmonica Alessandro Stradella APS di Fivizzano, e gli articoli dei giornali che parlano di noi."

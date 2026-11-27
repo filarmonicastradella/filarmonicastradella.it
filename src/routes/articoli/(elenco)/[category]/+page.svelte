@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-    <title>{data.category.name} — Articoli — Filarmonica Alessandro Stradella</title>
+    <title>{data.category.name} — Articoli — Filarmonica Stradella</title>
     <meta name="description" content={data.category.description} />
 </svelte:head>
 

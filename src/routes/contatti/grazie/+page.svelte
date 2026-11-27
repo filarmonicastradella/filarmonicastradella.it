@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>Messaggio inviato — Filarmonica Alessandro Stradella</title>
+    <title>Messaggio inviato — Filarmonica Stradella</title>
     <meta name="robots" content="noindex" />
 </svelte:head>
 

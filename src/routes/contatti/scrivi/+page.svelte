@@ -136,7 +136,7 @@
 </script>
 
 <svelte:head>
-    <title>Scrivici — Filarmonica Alessandro Stradella</title>
+    <title>Scrivici — Filarmonica Stradella</title>
     <meta name="description" content="Scrivi alla Filarmonica Alessandro Stradella APS: informazioni, ingaggi per eventi, iscrizioni, donazioni, ricevute, materiale storico, foto e video." />
 </svelte:head>
 

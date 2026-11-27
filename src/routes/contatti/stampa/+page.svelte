@@ -41,7 +41,7 @@
 </script>
 
 <svelte:head>
-    <title>Materiali per la stampa — Filarmonica Alessandro Stradella</title>
+    <title>Materiali per la stampa — Filarmonica Stradella</title>
     <meta name="description" content="Presentazione, dati, simbolo e contatti per chi scrive della Filarmonica Alessandro Stradella APS di Fivizzano." />
 </svelte:head>
 

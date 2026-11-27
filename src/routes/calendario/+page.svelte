@@ -26,7 +26,7 @@
 </script>
 
 <svelte:head>
-    <title>Calendario dei concerti in Lunigiana — Filarmonica Alessandro Stradella</title>
+    <title>Calendario dei concerti in Lunigiana — Filarmonica Stradella</title>
     <meta name="description" content="I prossimi concerti ed eventi della Filarmonica Alessandro Stradella a Fivizzano, Aulla e nel resto della Lunigiana: date, orari, luoghi, ingresso libero." />
 </svelte:head>
 

@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>L'associazione — Filarmonica Alessandro Stradella</title>
+    <title>L'associazione — Filarmonica Stradella</title>
     <meta name="description" content="Chi è la Filarmonica Alessandro Stradella APS: la storia, Alessandro Stradella e l'iscrizione all'associazione." />
 </svelte:head>
 

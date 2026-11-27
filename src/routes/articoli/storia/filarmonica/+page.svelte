@@ -19,7 +19,7 @@
 </script>
 
 <svelte:head>
-    <title>Storia della Filarmonica — Filarmonica Alessandro Stradella</title>
+    <title>Storia della Filarmonica — Filarmonica Stradella</title>
     <meta name="description" content="La storia della Filarmonica Alessandro Stradella di Fivizzano, dall'Accademia dei Filarmonici Dissonanti del Settecento a oggi, raccontata con i documenti." />
 </svelte:head>
 

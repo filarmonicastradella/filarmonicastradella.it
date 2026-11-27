@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-    <title>Eventi passati — Filarmonica Alessandro Stradella</title>
+    <title>Eventi passati — Filarmonica Stradella</title>
     <meta name="description" content="I concerti e gli appuntamenti pubblici già passati della Filarmonica Alessandro Stradella di Fivizzano, mese per mese." />
 </svelte:head>
 

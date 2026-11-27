@@ -1,6 +1,6 @@
 <!-- Dopo una donazione con Stripe: il link di pagamento rimanda qui (dal 8/11/2026). Fuori dai motori e dalla mappa del sito. -->
 <svelte:head>
-    <title>Grazie per la tua donazione — Filarmonica Alessandro Stradella</title>
+    <title>Grazie per la tua donazione — Filarmonica Stradella</title>
     <meta name="robots" content="noindex" />
 </svelte:head>
 

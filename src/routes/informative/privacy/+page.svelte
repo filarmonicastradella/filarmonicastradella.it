@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-    <title>Informativa sulla privacy — Filarmonica Alessandro Stradella</title>
+    <title>Informativa sulla privacy — Filarmonica Stradella</title>
     <meta name="description" content="Quali dati personali tratta la Filarmonica Alessandro Stradella APS, perché, per quanto tempo e come esercitare i tuoi diritti." />
 </svelte:head>
 

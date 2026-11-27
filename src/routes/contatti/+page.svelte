@@ -16,7 +16,7 @@
 </script>
 
 <svelte:head>
-    <title>Contatti — Filarmonica Alessandro Stradella</title>
+    <title>Contatti — Filarmonica Stradella</title>
     <meta name="description" content="Telefono, email e sedi della Filarmonica Alessandro Stradella APS di Fivizzano, in Lunigiana, con il modulo per scriverci per informazioni ed eventi." />
 </svelte:head>
 

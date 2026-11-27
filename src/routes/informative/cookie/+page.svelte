@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>Informativa sui cookie — Filarmonica Alessandro Stradella</title>
+    <title>Informativa sui cookie — Filarmonica Stradella</title>
     <meta name="description" content="Il sito della Filarmonica Alessandro Stradella APS non usa cookie, statistiche o profilazione e non salva niente nel browser: nessun banner da accettare." />
 </svelte:head>
 

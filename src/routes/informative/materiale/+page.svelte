@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-    <title>Informativa per la raccolta — Filarmonica Alessandro Stradella</title>
+    <title>Informativa per la raccolta — Filarmonica Stradella</title>
     <meta
         name="description"
         content="Come la Filarmonica Alessandro Stradella APS tratta i dati di chi presta foto, filmati e ricordi per mostre e archivio, e delle persone ritratte."

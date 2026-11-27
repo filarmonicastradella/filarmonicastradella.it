@@ -39,7 +39,7 @@ export const GET: RequestHandler = () => {
 
     const body = `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="it">
-    <title>Articoli — Filarmonica Alessandro Stradella</title>
+    <title>Articoli — Filarmonica Stradella</title>
     <subtitle>La nostra identità, la storia, la didattica, le notizie e gli articoli dei giornali che parlano di noi.</subtitle>
     <link rel="self" href="${feed}"/>
     <link rel="alternate" href="${organization.url}/articoli"/>

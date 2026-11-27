@@ -13,7 +13,7 @@
 </script>
 
 <svelte:head>
-    <title>{article.title} — Filarmonica Alessandro Stradella</title>
+    <title>{article.title} — Filarmonica Stradella</title>
     <meta name="description" content={article.excerpt} />
 </svelte:head>
 

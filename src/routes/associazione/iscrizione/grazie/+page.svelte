@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>Richiesta inviata — Filarmonica Alessandro Stradella</title>
+    <title>Richiesta inviata — Filarmonica Stradella</title>
     <meta name="robots" content="noindex" />
 </svelte:head>
 

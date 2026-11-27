@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>Regolamenti — Filarmonica Alessandro Stradella</title>
+    <title>Regolamenti — Filarmonica Stradella</title>
     <meta name="description" content="I regolamenti dell'associazione e delle sue attività." />
 </svelte:head>
 

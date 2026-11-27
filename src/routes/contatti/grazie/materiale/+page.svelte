@@ -1,5 +1,5 @@
 <svelte:head>
-    <title>Materiale ricevuto — Filarmonica Alessandro Stradella</title>
+    <title>Materiale ricevuto — Filarmonica Stradella</title>
     <meta name="robots" content="noindex" />
 </svelte:head>
 

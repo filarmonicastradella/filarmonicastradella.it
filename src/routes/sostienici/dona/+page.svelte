@@ -41,7 +41,7 @@
 {/snippet}
 
 <svelte:head>
-    <title>Erogazione liberale — Filarmonica Alessandro Stradella</title>
+    <title>Erogazione liberale — Filarmonica Stradella</title>
     <meta name="description" content="Come sostenere la Filarmonica Alessandro Stradella APS con un contributo libero: online con carta, Apple Pay o Google Pay, oppure con un bonifico bancario." />
 </svelte:head>
 

@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-    <title>Sostienici — Filarmonica Alessandro Stradella</title>
+    <title>Sostienici — Filarmonica Stradella</title>
     <meta name="description" content="Come sostenere la Filarmonica Alessandro Stradella APS: con una donazione e, quando sarà possibile, con il 5x1000." />
 </svelte:head>
 

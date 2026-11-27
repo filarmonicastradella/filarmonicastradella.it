@@ -1,7 +1,8 @@
 // I dati dell'ente, in un solo punto: li leggono il footer, le pagine legali, la mappa del sito e i dati
 // strutturati per i motori di ricerca (home).
-// Dopo il titolo di ogni pagina, nel <title>
-export const titleSuffix = " — Filarmonica Alessandro Stradella";
+// Dopo il titolo di ogni pagina, nel <title>: corto, perché Google mostra circa 60 caratteri (dal 27/11/2026; prima «— Filarmonica Alessandro
+// Stradella», che resta intero solo nel titolo della home)
+export const titleSuffix = " — Filarmonica Stradella";
 
 export const organization = {
     name: "Filarmonica Alessandro Stradella APS",

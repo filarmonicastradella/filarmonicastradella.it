@@ -59,7 +59,7 @@
 </script>
 
 <svelte:head>
-    <title>Iscrizione — Filarmonica Alessandro Stradella</title>
+    <title>Iscrizione — Filarmonica Stradella</title>
     <meta name="description" content="Come diventare socio della Filarmonica Alessandro Stradella APS: la domanda online, la quota annuale di 12 €, i minorenni con un genitore, le variazioni." />
 </svelte:head>
 

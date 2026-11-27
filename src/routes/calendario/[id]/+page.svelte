@@ -57,9 +57,9 @@
         }
     }
     // Il titolo con il comune («… ad Aulla»), se il nome dell'evento non lo dice già; i titoli lunghi senza il nome della
-    // Filarmonica, così il titolo resta entro i 70 caratteri che i motori mostrano
+    // Filarmonica, così il titolo resta entro i 60 caratteri che i motori mostrano
     const titleWithTown = $derived(town && !event.summary.includes(town) ? `${event.summary} ${/^[aeiou]/i.test(town) ? "ad" : "a"} ${town}` : event.summary);
-    const pageTitle = $derived(titleWithTown.length + titleSuffix.length > 70 ? titleWithTown : titleWithTown + titleSuffix);
+    const pageTitle = $derived(titleWithTown.length + titleSuffix.length > 60 ? titleWithTown : titleWithTown + titleSuffix);
 </script>
 
 <svelte:head>
