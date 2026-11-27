@@ -122,8 +122,14 @@ export const activeCategories = categories.filter(({ slug }) => articles.some(({
 
 export const categoryName = (slug: CategorySlug) => categories.find((category) => category.slug === slug)!.name;
 
+// Nel server di sviluppo (npm run dev) anche le bozze in Markdown si aprono dal loro indirizzo, per l'anteprima;
+// non compaiono negli elenchi e la build non le genera
+const draftPreviews = import.meta.env.DEV
+    ? markdownArticles.filter(({ draft }) => draft).map((article) => ({ ...article, href: `/articoli/${article.category}/${article.slug}` }))
+    : [];
+
 export const findArticle = (category: string, slug: string) =>
-    articles.find((article) => article.category === category && article.slug === slug);
+    [...articles, ...draftPreviews].find((article) => article.category === category && article.slug === slug);
 
 export const formatArticleDate = (date: string) =>
     new Date(date).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" });
