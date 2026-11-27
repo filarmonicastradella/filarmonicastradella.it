@@ -54,7 +54,7 @@ const pageArticles: (ArticleMetadata & { slug: string })[] = [
     {
         slug: "bande",
         category: "storia",
-        title: "La tradizione bandistica in Lunigiana",
+        title: "Tradizione bandistica in Lunigiana",
         date: "2026-11-27",
         excerpt:
             "Le bande dei paesi della Lunigiana nei documenti, dall'Ottocento a oggi: le prime società, le rivalità, le guerre, i raduni, e le storie di Aulla, Casola, Gassano, Licciana, Moncigoli, Olivola e Pallerone."
