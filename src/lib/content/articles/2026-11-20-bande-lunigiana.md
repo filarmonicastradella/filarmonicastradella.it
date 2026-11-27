@@ -29,7 +29,7 @@ Da verificare (fuori dal testo, dalla sessione storica):
 Domande aperte: Ceserano (pista A754), Soliera dopo il 1929 (A766), Vinca (A753). La nota 35 non ha ancora un codice E.
 -->
 
-Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive un ex presidente della banda nella storia che ne batté a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
+Il 29 gennaio 1880 arrivano a Gassano i primi strumenti. Quel giorno, scrive un ex presidente della banda in una storia battuta a macchina dopo il centenario del 1980, «sicuramente fu gran festa».[1] Lo statuto del 1946 festeggiava quel giorno ogni anno con un veglione.[1]
 
 Gassano non era un caso isolato. Tra Ottocento e Novecento le fonti nominano almeno cinque bande nelle frazioni del comune di Fivizzano: oltre a Gassano, Moncigoli, Soliera, Ceserano e Vinca. Ne sappiamo poco, e non di tutte allo stesso modo: qualche riga di giornale, un elenco della SIAE, un diploma, alcune fotografie e, per Gassano, quel dattiloscritto. Qui raccogliamo quello che i documenti dicono, e quello che ancora manca.
 
