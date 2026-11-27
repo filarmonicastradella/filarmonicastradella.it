@@ -7,7 +7,7 @@
     import { ensembles } from "$lib/ensembles";
     import { bookingFaq } from "$lib/faq";
     import { occasions } from "$lib/occasions";
-    import { organization, whatsappBooking } from "$lib/organization";
+    import { organization, whatsappBooking, whatsappMessage } from "$lib/organization";
 
     // Il modulo per scriverci, in una pagina sua sotto Contatti (dal 8/11/2026, prima in Contatti stessa).
     // Un solo modulo per scriverci e per chiedere un ingaggio (dal 1/11/2026, prima l'ingaggio aveva un modulo suo in /booking):
@@ -160,6 +160,9 @@
 <header>
     <h1>Scrivici</h1>
     <p>Scegli il motivo: il messaggio arriva direttamente a chi se ne occupa, e ti rispondiamo per email o per telefono.</p>
+    <!-- Per chi preferisce un messaggio veloce, la chat WhatsApp con il testo già scritto, che segue il motivo (dal 27/11/2026), con ogni
+         motivo; a contorno (rel="external", forms.css): l'azione della pagina è il modulo -->
+    <p><a href={isBooking ? whatsappBooking : whatsappMessage} rel="external">Scrivici su WhatsApp</a></p>
 </header>
 
 <section>
@@ -199,10 +202,6 @@
                 </p>
             {/if}
 
-            <!-- Ingaggio: per chi preferisce un messaggio veloce, la chat WhatsApp con il testo già scritto (dal 27/11/2026) -->
-            {#if isBooking}
-                <p>Preferisci un messaggio veloce? <a href={whatsappBooking} target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>: il testo è già pronto.</p>
-            {/if}
 
             <!-- Tutela dei minori: nessun campo in più, chi scrive deve poterlo fare liberamente; prima, i numeri per le emergenze -->
             {#if isSafeguarding}

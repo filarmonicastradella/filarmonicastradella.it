@@ -41,6 +41,8 @@ export const organization = {
     whatsappChat: "https://wa.me/393505363110"
 };
 
-// La stessa chat con il messaggio per un ingaggio già scritto (dal 27/11/2026, lista unica 9.76): nella pagina degli ingaggi e nel modulo,
-// per chi preferisce un messaggio veloce al modulo
-export const whatsappBooking = `${organization.whatsappChat}?text=${encodeURIComponent("Buongiorno, vorrei chiedere alla Filarmonica di suonare a un evento.")}`;
+// La stessa chat con un messaggio già scritto (dal 27/11/2026, lista unica 9.76), per chi preferisce un messaggio veloce al modulo: per un
+// ingaggio nella pagina degli ingaggi e nel modulo Scrivici con quel motivo, generico nell'intestazione di Scrivici con gli altri motivi
+const whatsappText = (text: string) => `${organization.whatsappChat}?text=${encodeURIComponent(text)}`;
+export const whatsappBooking = whatsappText("Buongiorno, vorrei chiedere alla Filarmonica di suonare a un evento.");
+export const whatsappMessage = whatsappText("Buongiorno, vi scrivo dal sito della Filarmonica.");
