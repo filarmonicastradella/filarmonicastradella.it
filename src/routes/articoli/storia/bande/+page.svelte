@@ -12,7 +12,7 @@
 </script>
 
 <svelte:head>
-    <title>Tradizione bandistica in Lunigiana — Filarmonica Stradella</title>
+    <title>Bande della Lunigiana: la storia paese per paese — Filarmonica Stradella</title>
     <meta
         name="description"
         content="Le bande della Lunigiana dall'Ottocento a oggi: Fivizzano, Pontremoli, Bagnone, Gassano, Moncigoli, Casola, Licciana Nardi, Pallerone, Olivola e le altre."
