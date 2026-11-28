@@ -25,6 +25,11 @@ export default defineConfig({
 			// Il CSS è poco (circa 9 kB compressi): incorporato nell'HTML non blocca la prima visualizzazione
 			inlineStyleThreshold: Infinity,
 
+			// Un solo file JavaScript invece di una ventina (dal 28/11/2026): se arriva la pagina funziona, se non arriva resta
+			// l'HTML completo. Con i file separati bastava che ne mancasse uno perché SvelteKit sostituisse la pagina con
+			// l'errore «Internal Error»: lo strumento di test di Google ne scaricava solo alcuni e dava Soft 404
+			output: { bundleStrategy: 'single' },
+
 			// Le voci di navigazione puntano a pagine non ancora create: avvisa invece di far fallire la build.
 			prerender: {
 				handleHttpError: 'warn',

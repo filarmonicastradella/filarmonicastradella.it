@@ -27,7 +27,7 @@ After completing the code, ask the user if they want a playground link. Only cal
 Elenco aggiornato man mano che vengono richieste nuove indicazioni. Testi dell'interfaccia in italiano, identificatori e nomi dei file in inglese.
 
 ### HTML e progressive enhancement
-- Il sito deve funzionare come HTML semantico anche senza CSS e senza JS: il JS aggiunge solo miglioramenti.
+- Il sito deve funzionare come HTML semantico anche senza CSS e senza JS: il JS aggiunge solo miglioramenti. Per questo il JavaScript è un solo file (`output.bundleStrategy: 'single'` in `vite.config.ts`, dal 28/11/2026): o arriva tutto o non parte, e la pagina resta l'HTML completo. Con i file separati (una ventina per pagina) bastava che ne mancasse uno perché SvelteKit sostituisse la pagina con l'errore «Internal Error», e Search Console, che nel test ne scarica solo alcuni, dava Soft 404.
 - Sezioni con titolo: `<section>` con il suo `<h2>` come primo figlio (il componente `Section` non c'è più). Un solo `h1` per pagina; gerarchia dei titoli senza salti.
 - Elenchi di elementi equivalenti in `<ul><li>`; date in `<time datetime>`; coppie etichetta/valore in `<dl>`; niente `<header>`/`<footer>`/`<address>` dentro i link né `div` usati solo per il layout.
 - Pagine non ancora pronte: `<h1>`, una riga di presentazione e "Pagina in costruzione: …"; bozze legali con il commento `<!-- BOZZA … -->` in testa da far verificare prima della pubblicazione.
