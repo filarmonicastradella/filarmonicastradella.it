@@ -15,6 +15,14 @@ export interface PressItem {
 
 export const press: PressItem[] = [
     {
+        title: "Cresce la magia delle feste a Fivizzano: dal 5 all'8 dicembre ci sarà «Sapori di Natale»",
+        date: "2026-11-27",
+        publisher: "La Gazzetta di Massa e Carrara",
+        excerpt: "Il programma di «Sapori di Natale» a Fivizzano: sabato 5 dicembre, tra le musiche per le vie del centro, anche la Streetella Band.",
+        ensembles: ["streetellaband"],
+        href: "https://www.lagazzettadimassaecarrara.net/fivizzano/cresce-la-magia-delle-feste-a-fivizzano-dal-5-all8-dicembre-ci-sara-sapori-di-natale"
+    },
+    {
         title: "Torna a splendere la Filarmonica di Fivizzano. Concerto e festa per i 250 anni dalla nascita",
         date: "2026-11-21",
         publisher: "La Nazione",
