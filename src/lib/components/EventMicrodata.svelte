@@ -32,18 +32,24 @@
     <meta itemprop="name" content={organization.name} />
     <link itemprop="url" href={organization.url} />
 </span>
-<!-- Chi suona: le formazioni dagli hashtag della descrizione; senza hashtag, la Filarmonica -->
+<!-- Chi suona: le formazioni dagli hashtag della descrizione e gli ospiti dalla riga «Suona:»; senza né l'uno né l'altro, la Filarmonica -->
 {#each event.ensembles as { slug, title } (slug)}
     <span itemprop="performer" itemscope itemtype="https://schema.org/MusicGroup" itemid="{organization.url}/formazioni/{slug}#formazione">
         <meta itemprop="name" content={title} />
         <link itemprop="url" href="{organization.url}/formazioni/{slug}" />
     </span>
-{:else}
+{/each}
+{#each event.guests as name (name)}
+    <span itemprop="performer" itemscope itemtype="https://schema.org/MusicGroup">
+        <meta itemprop="name" content={name} />
+    </span>
+{/each}
+{#if !event.ensembles.length && !event.guests.length}
     <span itemprop="performer" itemscope itemtype="https://schema.org/MusicGroup">
         <meta itemprop="name" content={organization.name} />
         <link itemprop="url" href={organization.url} />
     </span>
-{/each}
+{/if}
 <!-- L'ingresso ai nostri eventi è sempre libero -->
 <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
     <meta itemprop="price" content="0" />

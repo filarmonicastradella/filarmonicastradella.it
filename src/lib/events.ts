@@ -9,6 +9,8 @@ export interface EventItem {
     end: string;
     /** Le formazioni che suonano, dagli hashtag della descrizione */
     ensembles: { slug: string; title: string }[];
+    /** Chi suona quando non siamo noi: la riga «Suona:» (o «Suonano:») della descrizione, un nome per riga (dal 30/11/2026) */
+    guests: string[];
     /** Quando l'evento è stato messo in calendario e quando è stato modificato l'ultima volta (ISO, da Google Calendar):
      *  il primo per «validFrom» dell'ingresso nei microdati, il secondo per «lastmod» nella sitemap */
     created: string;

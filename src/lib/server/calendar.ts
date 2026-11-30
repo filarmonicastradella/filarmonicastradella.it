@@ -102,6 +102,13 @@ function eventEnsembles(evt: any) {
 }
 
 /*
+ * Chi suona quando non è una nostra formazione (un evento che organizziamo noi, come il concerto di Natale del Liceo
+ * musicale Felice Palma, 7/12/2026): nella descrizione una riga «Suona: <nome>» («Suonano:», più righe per più gruppi).
+ * La riga resta nel testo; il nome va nei microdati al posto della Filarmonica, che altrimenti risulterebbe tra chi suona.
+ */
+const eventGuests = (text: string) => [...text.matchAll(/^\s*suona(?:no)?\s*:\s*(.+?)\s*$/gim)].map(([, name]) => name);
+
+/*
  * Un evento annullato o rinviato resta in calendario, con il titolo che comincia con «Annullato» o «Rinviato» (anche al femminile,
  * in maiuscolo, tra parentesi o seguito da due punti): chi lo legge lo vede subito, e Google lo mostra come annullato o rinviato
  * (dal 13/11/2026). Un evento cancellato da Google Calendar invece sparisce dal sito alla build successiva.
@@ -123,6 +130,7 @@ function toEventItem(evt: any): EventItem {
         start: evt.start.dateTime || evt.start.date,
         end: evt.end?.dateTime || evt.end?.date || "",
         ensembles: eventEnsembles(evt),
+        guests: eventGuests(stripTags(description)),
         created: evt.created ?? "",
         updated: evt.updated ?? "",
         status: eventStatus(evt.summary)
