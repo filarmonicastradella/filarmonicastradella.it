@@ -22,7 +22,7 @@
     --lh-logo: 1.1;
     --font-logo-first: "Cormorant SC", var(--font-display); /* maiuscoletto vero, solo per «Filarmonica» nel logotipo */
     --fs-logo-first: 0.64em; /* «Filarmonica», a circa due terzi del nome */
-    --tracking-logo-first: 0.1689em; /* misurata su Cormorant SC e Garamond 600: «Filarmonica» largo quanto «A. Stradella» */
+    --tracking-logo-first: 0.1784em; /* misurata su Cormorant SC e Garamond 600: «filarmonica» largo quanto «A. Stradella» (con la F maiuscola, fino al 1/12/2026, 0.1689em) */
     --logo-gap: 0.15em; /* tra le due righe */
 
     --lh-display: 1;

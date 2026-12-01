@@ -23,7 +23,7 @@
     <a href="/">
         <span aria-hidden="true">{@html logo}</span>
         <!-- «Alessandro» abbreviato (dal 7/11/2026): il nome intero resta nel titolo dell'abbreviazione -->
-        <span><span>Filarmonica</span> <span><abbr title="Alessandro">A.</abbr> Stradella</span></span>
+        <span><span>filarmonica</span> <span><abbr title="Alessandro">A.</abbr> Stradella</span></span>
     </a>
 
     <!-- Il nome del pulsante è la parola visibile, "Menu" o "Chiudi"; le tre corde sono solo il segno -->
