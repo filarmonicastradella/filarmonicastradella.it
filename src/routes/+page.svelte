@@ -8,7 +8,7 @@
     import { legalSeat, operationalSeats } from "$lib/locations";
     // Il corsivo serve solo al titolo della home: richiesto subito, solo qui
     import cormorantItalicFont from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2?url";
-    import { organization } from "$lib/organization";
+    import { organization, siteName } from "$lib/organization";
     import type { PageProps } from "./$types";
 
     let { data }: PageProps = $props();
@@ -67,7 +67,7 @@
                 "@type": "WebSite",
                 "@id": `${organization.url}/#sito`,
                 url: `${organization.url}/`,
-                name: "Filarmonica Alessandro Stradella",
+                name: siteName,
                 alternateName: "Filarmonica Stradella",
                 description: "Il sito della Filarmonica Alessandro Stradella APS: formazioni, calendario dei concerti, articoli, iscrizione e sostegno.",
                 inLanguage: "it-IT",

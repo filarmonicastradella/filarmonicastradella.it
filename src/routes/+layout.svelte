@@ -7,7 +7,7 @@
     import { onNavigate } from "$app/navigation";
     import { menu } from "$lib/menu.svelte";
     import { page } from "$app/state";
-    import { organization } from "$lib/organization";
+    import { organization, siteName } from "$lib/organization";
     import favicon from "$lib/assets/icon.svg";
     import SiteHeader from "./SiteHeader.svelte";
     import SiteFooter from "./SiteFooter.svelte";
@@ -66,7 +66,7 @@
     <link rel="canonical" href={organization.url + page.url.pathname} />
     <!-- Il feed degli articoli (articoli.xml): lettori di notizie e browser lo trovano da qui, in ogni pagina -->
     <link rel="alternate" type="application/atom+xml" title="Articoli — Filarmonica Alessandro Stradella" href="/articoli.xml" />
-    <meta property="og:site_name" content={organization.name} />
+    <meta property="og:site_name" content={siteName} />
     <meta property="og:locale" content="it_IT" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={organization.url + page.url.pathname} />

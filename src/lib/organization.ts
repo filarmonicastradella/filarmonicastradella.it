@@ -3,6 +3,9 @@
 // Dopo il titolo di ogni pagina, nel <title>: corto, perché Google mostra circa 60 caratteri (dal 27/11/2026; prima «— Filarmonica Alessandro
 // Stradella», che resta intero solo nel titolo della home)
 export const titleSuffix = " — Filarmonica Stradella";
+// Il nome del sito, lo stesso in og:site_name e nei dati strutturati WebSite della home: Google lo mostra sopra i risultati
+// solo se tutte le fonti dicono lo stesso nome (fino al 2/12/2026 og:site_name aveva «APS» e Google mostrava l'indirizzo)
+export const siteName = "Filarmonica Alessandro Stradella";
 
 export const organization = {
     name: "Filarmonica Alessandro Stradella APS",
