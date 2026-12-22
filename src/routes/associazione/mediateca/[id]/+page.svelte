@@ -84,6 +84,9 @@
 <svelte:head>
     <title>{video ? "Video" : "Foto"} del {date}{position ? `, ${position}` : ""}{titleSuffix}</title>
     <meta name="description" content={position ? `${video ? "Video" : "Foto"} ${position}: ${slide.alt}` : slide.alt} />
+    <!-- Fuori dai risultati di ricerca (dal 22/12/2026): oltre alla foto c'è solo la didascalia del post, che sta già in Foto e
+    video, e Search Console le segnava come «Soft 404». Restano per chi le apre e per condividerle; i link si seguono -->
+    <meta name="robots" content="noindex" />
 </svelte:head>
 
 <header itemscope itemtype="https://schema.org/SocialMediaPosting">

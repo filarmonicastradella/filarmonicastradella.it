@@ -1,9 +1,13 @@
 <script lang="ts">
+    import EventCard from "$lib/components/EventCard.svelte";
     import FaqItem from "$lib/components/FaqItem.svelte";
     import { ensembles } from "$lib/ensembles";
     import { bookingFaq } from "$lib/faq";
     import { occasions } from "$lib/occasions";
     import { organization, whatsappBooking } from "$lib/organization";
+    import type { PageProps } from "./$types";
+
+    let { data }: PageProps = $props();
 
     // La pagina per chi cerca musica per un evento (dal 3/11/2026): spiega occasioni e formazioni e porta al modulo Scrivici
     // (/contatti/scrivi), che resta l'unico modulo. I dati strutturati descrivono il servizio offerto dall'ente in Lunigiana.
@@ -85,6 +89,18 @@
     </ul>
     <p>La formazione la scegliamo insieme a te, secondo l'occasione e il luogo.</p>
 </section>
+
+{#if data.pastEvents.length}
+    <section>
+        <h2>Dove abbiamo suonato</h2>
+        <ol>
+            {#each data.pastEvents as event (event.id)}
+                <li><EventCard {event} /></li>
+            {/each}
+        </ol>
+        <p class="rimando"><a href="/calendario/archivio">Eventi passati</a></p>
+    </section>
+{/if}
 
 <section>
     <h2>Come chiedere</h2>

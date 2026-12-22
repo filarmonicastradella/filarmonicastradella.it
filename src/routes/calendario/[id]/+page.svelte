@@ -5,7 +5,7 @@
     import PostalAddress from "$lib/components/PostalAddress.svelte";
     import { share } from "$lib/share";
     import { isIos } from "$lib/device";
-    import { eventAddress, eventDate, eventPlace, eventTime, eventWhen, googleCalendarHref, hasNotEnded, postalAddress } from "$lib/events";
+    import { eventAddress, eventDate, eventPlace, eventTime, eventType, eventWhen, googleCalendarHref, hasNotEnded, postalAddress } from "$lib/events";
     import { faq } from "$lib/faq";
     import { organization, titleSuffix } from "$lib/organization";
     import type { PageProps } from "./$types";
@@ -33,7 +33,7 @@
     let now = $state<Date>();
     const upcoming = $derived(!data.past && (!now || hasNotEnded(event, now)));
     // Aggiungi al tuo calendario: Google Calendar già compilato (Android, computer, senza JS), il file .ics su iPhone e iPad
-    const google = $derived(googleCalendarHref(event, `${organization.url}/calendario/${event.id}`));
+    const google = $derived(googleCalendarHref(event, `${organization.url}/calendario/${event.slug}`));
     let ios = $state(false);
 
     /*
@@ -50,7 +50,7 @@
     });
 
     async function shareEvent() {
-        const url = `${organization.url}/calendario/${event.id}`;
+        const url = `${organization.url}/calendario/${event.slug}`;
         if ((await share({ title: event.summary, text: [event.summary, date, place].filter(Boolean).join(" · "), url })) === "copied") {
             copied = true;
             setTimeout(() => (copied = false), 3000);
@@ -71,10 +71,10 @@
     Ogni informazione una volta sola (docs/DESIGN.md): la data in occhiello e il titolo nell'intestazione, ora e
     luogo per esteso in "Quando e dove". I microdati dell'evento collegano, con "itemref", la sezione sotto.
 -->
-<header itemscope itemtype="https://schema.org/Event" itemid="{organization.url}/calendario/{event.id}#evento" itemref="evento-dettagli">
+<header itemscope itemtype="https://schema.org/{eventType(event)}" itemid="{organization.url}/calendario/{event.slug}#evento" itemref="evento-dettagli">
     <p><time itemprop="startDate" datetime={event.start}>{date}</time></p>
     <!-- Per i motori di ricerca: l'indirizzo della pagina e, come nella scheda, stato, organizzatore, chi suona, immagine, ingresso -->
-    <link itemprop="url" href="{organization.url}/calendario/{event.id}" />
+    <link itemprop="url" href="{organization.url}/calendario/{event.slug}" />
     <EventMicrodata {event} />
     {#if event.end}
         <meta itemprop="endDate" content={event.end} />

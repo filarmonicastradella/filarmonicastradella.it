@@ -1,0 +1,650 @@
+Linee guida editoriali   Gennaio 2025
+Visittuscany.com è il sito ufficiale della destinazione Toscana, nato
+dall’esigenza di raccogliere e raccontare, in modo innovativo e
+immediato, la ricchezza e la bellezza della regione. Un sito dinamico, in
+continua evoluzione, che dà la possibilità agli utenti di esplorare anche i
+luoghi meno noti, sfogliando i numerosi contenuti e formati a
+disposizione: itinerari, idee di vacanza, schede monografiche dedicate ad
+attrazioni, località, territori, specialità enogastronomiche e artigianali,
+oltre a eventi e offerte commerciali raccolte dal territorio e all’elenco
+delle strutture ricettive toscane.
+
+
+
+
+                                                                              Linee guida editoriali, gennaio 2025
+I TRE PILASTRI DI VISITTUSCANY.COM:
+
+     IDENTITÀ, ESPERIENZA E
+          CONTENUTO
+Sono tre i concetti che definiscono il sito: identità, esperienza   La nuova architettura dell’informazione, dalle aggregazioni
+e contenuto.                                                        intermedie fino ai contenuti di dettaglio, e le avanzate
+                                                                    funzionalità di ricerca permettono con pochi click all’utente
+Attraverso il mood visuale, le scelte fotografiche e video, il
+                                                                    di soddisfare le proprie esigenze informative e di supporto
+tono di voce e il segno grafico, visittuscany.com vuole
+                                                                    all’acquisto o al consumo dell’esperienza di viaggio.
+restituire alla Toscana un’identità ben definita, forte e
+riconoscibile.                                                      Il terzo pilastro di visittuscany.com sono infine i contenuti
+                                                                    stessi. Un patrimonio informativo e narrativo articolato in
+L’esperienza di navigazione, ricca e intuitiva, è stata
+                                                                    formati diversi e complementari che, nell’insieme, intende
+rinnovata a giugno 2023 per andare incontro ai principali
+                                                                    restituire la ricchezza della Toscana e della sua proposta
+trend di usabilità e migliorare i livelli di accessibilità.
+                                                                    turistica in 5 lingue.
+Ispirati, Esplora, Organizza: i gate di accesso ai contenuti del
+                                                                    Un inventario di itinerari, idee, attrazioni, sapori e prodotti
+sito sono stati semplificati per rispondere ai diversi momenti
+                                                                    artigianali e molto altro, in continuo ampliamento e
+ed esigenze del customer journey dei viaggiatori. La nuova
+                                                                    aggiornamento, aperto anche al contributo dei soggetti del
+architettura dell’informazione, dalle aggregazioni intermedie
+                                                                    sistema territoriale.
+fino ai contenuti di dettaglio, e le avanzate funzionalità di
+ricerca permettono all’utente di soddisfare con pochi click le
+proprie esigenze informative e di supporto all’acquisto o al
+consumo dell’esperienza di viaggio.
+
+
+
+                                                                                                        Linee guida editoriali, gennaio 2025
+LA REDAZIONE
+   DIFFUSA
+Il punto di forza di Visittuscany.com è il coinvolgimento di    Inoltre, le strutture ricettive e gli stabilimenti balneari
+tutti gli attori del turismo della Toscana all’interno di una   possono personalizzare le proprie schede.
+vera e propria redazione diffusa.
+                                                                Si segnala che, al fine di garantire l'identità e la coerenza
+Attraverso il Sistema Digitale per il Turismo della Toscana,    stilistica del progetto nel suo complesso, tutti i contenuti sono
+Make, gli Ambiti, i Comuni, gli Uffici IAT, le Unioni di        sottoposti a validazione ed eventuale modifica, sotto il
+Comuni, gli Enti e le associazioni Culturali e Turistiche, le   coordinamento della redazione.
+Aggregazioni di Prodotto e le imprese della filiera turistica
+possono promuovere contenuti, eventi e offerte commerciali
+a livello nazionale e internazionale attraverso
+visittuscany.com.
+
+In concreto, attraverso make.visittuscany.com, backoffice
+collaborativo di visittuscany.com, è possibile inserire:
+
+✦   Contenuti editoriali
+
+✦   Eventi
+
+✦   Offerte
+
+
+
+                                                                                                     Linee guida editoriali, gennaio 2025
+   POLICY DI
+ACCREDITAMENTO
+                                                                                                            {
+I diversi soggetti del sistema turistico regionale
+                                                                        UTENTI ISTITUZIONALI
+hanno la possibilità di popolare specifiche sezioni                                                                 Città e borghi          Idee
+                                                                Ambiti territoriali, Comuni, U ci IAT,
+del sito, inserendo ex novo o integrando, in alcuni             Unioni di Comuni, Enti e Associazioni               Attrazioni              Itinerari
+casi, i contenuti esistenti.                                                      Turistiche e Culturali            Eventi
+Tutti i dettagli nelle Policy di accreditamento di
+
+
+
+
+                                                                                                                {
+Make e nelle policy di Make IAT.                      OPERATORI TURISTICI ED ECONOMICI
+                                                                         Agenzie di Viaggio, Tour Operator,         Offerte commerciali
+                                                                     Guide Turistiche, Ambientali e Alpine,         Degustazioni e food, Escursioni e tour,
+                                                          Terme, Operatori Vetrina Toscana, Imprenditori
+                                                                                                                    Esperienze, Pacchetti vacanza, Soggiorni,
+                                                       agricoli, Strade del Vino, Cantine sociali o consorzi,
+                                                                                Consorzi di tutela DOP/IGP          Terme e benessere, Altro
+                                                                                   Associazioni di Categoria
+
+
+                                                                      STRUTTURE RICETTIVE E
+                                                                      STABILIMENTI BALNEARI
+                                                                                                                {   Offerte commerciali
+                                                                                                                    Creazione/modi ca scheda
+
+
+
+
+                                                                                                                           Linee guida editoriali, gennaio 2025
+                      ffi
+               fi
+   LINEE GUIDA PER LA
+CREAZIONE DEI CONTENUTI
+Con l’obiettivo di mantenere la coerenza del progetto,          Le categorie sono:
+sarà importante seguire le linee guida di seguito indicate.     ✦ Interessi (in grassetto gli interessi principali, in corsivo quelli
+Prima di inserire un contenuto nella piattaforma è                secondari): Arte e cultura (Rinascimento, Siti Unesco, Toscana
+
+necessario controllare che quel contenuto non sia già             contemporanea, Artigianato, Etruschi, Toscana da cinema,
+                                                                  Turismo industriale), Sport e attività all’aperto (Trekking, In
+presente, semplicemente utilizzando la ricerca di
+                                                                  bicicletta, In camper e caravan, In moto, Golf, Neve), Cibo e vino
+visittuscany.com o di make.visittuscany.com.
+                                                                  (Strade del vino e dell’olio), Famiglie e bambini, Francigena
+Effettuata questa verifica, nel caso in cui si stia inserendo     e Cammini, LGBTQ+ friendly, Terme e benessere,
+un nuovo contenuto, occorrerà associarlo alle categorie           Toscana accessibile, Toscana delle donne, Toscana
+dell’architettura in cui si articola visittuscany.com.            romantica, Toscana sostenibile, Vacanze al mare
+                                                                  Ogni contenuto deve essere associato a min 1, max 4
+                                                                  interessi
+                                                                ✦ Località: ogni contenuto può essere associato a una o più
+                                                                  località, ma solamente a quelle cui è strettamente riferito
+                                                                ✦ Paesaggi: ogni contenuto deve essere associato ad almeno
+                                                                  un paesaggio tra Campagna, Città d’arte, Mare, Montagna
+
+
+
+
+                                                                                                           Linee guida editoriali, gennaio 2025
+Lingue
+visittuscany.com è declinato in 5 versioni: italiano, inglese, spagnolo, tedesco e
+francese.
+
+Per massimizzare le opportunità di visibilità dei contenuti, è preferibile che
+questi vengano inseriti nel maggior numero possibile di lingue dagli stessi
+soggetti interessati.
+
+Nel caso in cui i contenuti vengano caricati solo in italiano, sarà la redazione a
+valutare l’eventuale traduzione nelle altre lingue in base alle esigenze editoriali
+e alla rilevanza del contenuto per i diversi pubblici.
+
+Per gli eventi è prevista la pubblicazione esclusivamente in italiano e in inglese.
+
+Per quanto riguarda le offerte commerciali, la pubblicazione nelle lingue
+alternative all’italiano è di esclusiva competenza degli operatori.
+
+
+                                                                                      Linee guida editoriali, gennaio 2025
+Idee
+Le idee aiutano il turista a delineare il proprio viaggio tra      Di solito sono presenti link utili che rimandano a siti ufficiali
+infinite possibilità ed esperienze: sono suggerimenti, liste di    sui quali è possibile reperire ulteriori informazioni. Orari,
+elementi di interesse organizzati in base a un tema/area etc...,   prezzi e in generale i dati soggetti a modifica nel tempo
+approfondimenti ma anche curiosità. Articoli come “5 cose da       saranno rimossi.
+fare in…” o “I 10 giardini più belli di…”, hanno titoli che
+                                                                   Le idee vengono categorizzate e restituite nella navigazione
+stuzzicano la curiosità del lettore e lo trasportano nella
+                                                                   correlate in base all’interesse, alla località, al territorio, al
+dimensione della scoperta, con un format agile e veloce da
+                                                                   paesaggio e alla stagione (ove abbia senso).
+consultare (esistono infatti diversi tipi di elenco: titolato,
+numerato, per semplificare la lettura).
+
+Attraverso una scrittura semplice e immediata, le idee
+trasmettono l’emozione del viaggio e della scoperta grazie
+anche al supporto di immagini, gallerie fotografiche e video
+che arricchiscono il testo offrendo spazio alla narrazione
+visiva di qualità, più efficace.
+
+
+
+                                                                                                         Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN’IDEA
+ Campi obbligatori*
+Titolo*                      max 60 caratteri
+
+Sottotitolo*                 max 150 caratteri
+
+Testo (Introduzione)*        tra introduzione e paragrafi, deve essere di min 1500 caratteri e max 3000 caratteri (spazi inclusi)
+
+                             1 foto ad alta definizione con orientamento orizzontale da inserire come immagine di copertina (larghezza min di tutte le immagini 1600
+Immagine in evidenza*        pixel, consigliata 1920 pixel)
+
+Località*                    è necessario taggare almeno una località pertinente
+
+Georeferenziazione*          è necessario georeferenziare il contenuto scegliendo un punto sulla mappa o inserendo un indirizzo
+                             obbligatorio taggare min 1, max 4 temi (NB: Attraverso i tag Temi è possibile associare il contenuto ai Manifesti/Carte dei valori, se
+Temi/Interessi*
+                             pertinente)
+
+Paesaggi*                    obbligatorio taggare min 1, max 2 paesaggi
+
+
+
+ Altri campi
+                             È possibile aggiungere paragrafi con immagine (con titolo, numerati o senza niente, in base alle necessità); gallery di immagini; video
+Paragrafi e altri elementi   YouTube (tramite codice embed)
+
+SEO                          Title e Description SEO
+
+                             • Estate in Lunigiana: 5 idee per tutta la famiglia
+Esempi utili                 • 10 musei da non perdere nell'Empolese Valdelsa e Montalbano
+                             • Street art a Livorno: 5 murales da non perdere in una Livorno a colori
+
+                                                                                                                                    Linee guida editoriali, gennaio 2025
+Itinerari
+Gli itinerari sono percorsi di viaggio da fare a piedi, in bici o con altri mezzi,
+visualizzabili su mappa, il più delle volte basati su un tracciato georeferenziato
+scaricabile. Possono essere divisi in tappe e forniscono indicazioni specifiche sui
+mezzi di trasporto consigliati, sui punti di partenza e di arrivo, sulla difficoltà e
+sulle soste. Sono generalmente circoscritti a un’area limitata (il centro storico di
+una città, una serie di paesi limitrofi, un ambito o un’area territoriale).
+
+Il tracciato scaricabile permette di seguire il percorso sul proprio smartphone,
+evidenzia i punti di interesse e i link per gli approfondimenti.
+
+È consigliabile proporre itinerari dedicati a specifici temi, ad esempio famiglie,
+percorsi d’arte, enogastronomici o immersi nella natura.
+
+NB. Per gli itinerari in bicicletta è previsto un form di inserimento dedicato, con
+campi specifici legati al mondo bike.
+
+                                                                                        Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN ITINERARIO
+Campi obbligatori*
+Titolo*                   max 60 caratteri
+
+Sottotitolo*              max 150 caratteri
+
+Testo (introduzione)*     tra introduzione e tappe deve essere di minimo 1500 caratteri e massimo 5000 caratteri (spazi inclusi)
+
+                          1 foto ad alta definizione con orientamento orizzontale da inserire come immagine di copertina (larghezza min di tutte le immagini 1600
+Immagine in evidenza*     pixel, consigliata 1920 pixel)
+
+                          a scelta tra auto, moto, a piedi, mezzi pubblici, canyoning, kayak, rafting, river trekking, SUP (è possibile selezionare uno o più mezzi
+Mezzo*                    pertinenti)
+
+Località*                 è necessario taggare almeno una località pertinente
+
+Georeferenziazione*       è necessario georeferenziare il contenuto scegliendo un punto sulla mappa o inserendo un indirizzo
+                          obbligatorio taggare min 1, max 4 interessi (NB: Attraverso i tag Temi è possibile associare il contenuto ai Manifesti/Carte dei valori, se
+Temi/Interessi*
+                          pertinente)
+Paesaggi*                 obbligatorio taggare min 1, max 2 paesaggi
+
+Altri campi
+Informazioni aggiuntive   Durata; Lunghezza; Livello di difficoltà; Dislivello generale/in salita/in discesa; File KML/GPX
+
+                          È possibile aggiungere paragrafi tappa con immagini; paragrafi normali con immagini; gallery di immagini; video YouTube (tramite codice
+Tappe e altri elementi    embed)
+
+SEO                       Title e Description SEO
+
+Esempi utili              • Via Lauretana in Toscana
+                          • La Firenze di Dante: itinerario tra i luoghi del sommo poeta
+
+                                                                                                                                  Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN ITINERARIO BIKE
+Campi obbligatori*
+Titolo*                                 max 60 caratteri
+
+Sottotitolo/Descrizione breve*          max 180 caratteri
+
+Descrizione estesa*                     max 4000 caratteri (spazi inclusi)
+                                        1 foto ad alta definizione con orientamento orizzontale da inserire come immagine di copertina (larghezza min di tutte le immagini 1600
+Immagine in evidenza*                   pixel, consigliata 1920 pixel)
+
+Attività*                               a scelta tra Strada, Gravel, Mountain Bike
+
+Punto di partenza/Georeferenziazione*   è necessario indicare il punto di partenza scegliendo un punto sulla mappa o inserendo un indirizzo
+                                        obbligatorio dettagliare il livello di difficoltà sotto il punto di vista dell’impegno tecnico e dell’impegno fisico richiesti (in entrambi i casi a
+Difficoltà*                             scelta tra Molto facile, Facile, Medio, Impegnativo, Molto impegnativo)
+
+Località*                               è necessario taggare almeno una località pertinente
+                                        obbligatorio taggare min 1, max 4 temi/interessi; min 1, max 2 paesaggi (NB: Attraverso i tag Temi è possibile associare il contenuto ai
+Temi/Interessi* e Paesaggi*
+                                        Manifesti/Carte dei valori, se pertinente)
+Altri campi
+                                        Traccia GPX; Lunghezza; Durata (a scelta tra 1 giorno, 2/3 giorni, 4/5 giorni, una settimana); Dislivello in salita; Dislivello in discesa;
+Informazioni aggiuntive                 Quota massima; % Fondo sterrato; % Fondo pavimentato; Periodo consigliato; Come arrivare con i mezzi pubblici/con l’auto; Dove
+                                        parcheggiare; Alert (per segnalare eventuali problemi di fruibilità del percorso)
+
+                                        a scelta tra: Ideale per e-bike; Da punto a punto; Percorso ad anello; Tour bici+treno; Adatto a famiglie e bambini; Accessibile con
+Tag itinerario bike                     carrozzine per persone con disabilità; Itinerario permanente con segnaletica; Panoramico; Rilevanza culturale/storica; Rilevanza
+                                        naturalistica; I percorsi del giro d’Italia
+
+Tappe e altri elementi                  È possibile aggiungere altre foto oltre all’immagine di copertina e paragrafi tappa (solo per itinerari bike di più giorni)
+
+SEO                                     Title e Description SEO
+
+Esempi utili                            Vedi l’Atlante degli itinerari cicloturistici
+
+                                                                                                                                                  Linee guida editoriali, gennaio 2025
+Città e borghi
+Ogni Comune ha una sua scheda dedicata, dove chi visita il sito può
+leggere una presentazione della località, conoscere le attrazioni presenti
+nel territorio comunale e poi esplorare idee, itinerari, scoprire gli eventi e
+le offerte degli operatori privati.
+
+Tra le località sono presenti anche alcune tra le principali frazioni.
+
+
+
+
+                                                                                 Linee guida editoriali, gennaio 2025
+STRUTTURA DI UNA SCHEDA CITTÀ E BORGHI
+Campi obbligatori*
+Titolo*                      max 60 caratteri
+Sottotitolo*                 max 150 caratteri
+Testo*                       tra 1000 e 2000 caratteri (spazi inclusi)
+                             1 foto ad alta definizione con orientamento orizzontale da inserire come immagine di copertina (larghezza min di tutte le
+Immagine in evidenza*        immagini 1600 pixel, consigliata 1920 pixel)
+Georeferenziazione*          è necessario georeferenziare il contenuto scegliendo un punto sulla mappa o inserendo un indirizzo specifico
+Altri campi
+Info aggiuntive e SEO        Link al sito della località (inserire il sito dell’ufficio turistico locale, se presente); Title e description SEO
+Paragrafi e altri elementi   è possibile aggiungere paragrafi con un’immagine
+
+                             • Castiglione della Pescaia
+Esempi utili                 • Lucca
+                             • Pisa
+
+
+
+
+                                                                                                                                  Linee guida editoriali, gennaio 2025
+Attrazioni
+Sono i principali luoghi da visitare in una località (ad esempio i musei, i
+parchi artistici, i siti storici, le piazze, le chiese).
+
+Attraverso un linguaggio semplice e immediato queste schede
+introducono gli aspetti più rilevanti di ogni luogo, mentre per le
+informazioni specifiche (orari, biglietti, tour guidati o altro) si rimanda al
+sito dell’attrazione, del comune o dell’ente che gestisce l’attrazione.
+
+
+
+
+                                                                                 Linee guida editoriali, gennaio 2025
+Attrazioni (2)
+Le tipologie di attrazioni sono:
+• Divertimento (con i            • Enogastronomia             • Siti archeologici
+  sottolivelli: Parchi           • Luoghi della fede          • Sport (Bike park, Stazioni
+  avventura, Parchi                (Abbazie, Monasteri e        sciistiche, Campi da golf)
+  divertimento, Acquari e          Conventi; Battisteri;
+  zoo)                             Cappelle e Oratori;
+• Edifici Storici                  Chiese; Eremi; Santuari)
+• Elementi                       • Monumenti
+  naturalistici (Aree            • Musei
+  naturali protette, Boschi e    • Opere d’arte
+  foreste, Canyon, Fiumi e
+                                 • Parchi Artistici
+  laghi, Grotte, Montagne e
+  colline, Oasi, Orti e
+                                 • Quartieri, strade e
+  Giardini, Parchi nazionali e
+                                   piazze
+  regionali, Parchi minerari,    • Relax e benessere
+  Riserve naturali, Spiagge)
+
+                                                                                             Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN’ATTRAZIONE
+Campi obbligatori*
+Titolo*                      max 60 caratteri
+
+Sottotitolo*                 max 150 caratteri
+
+Tipologia*                   a scelta tra le tipologie elencate nella slide precedente
+
+Testo*                       tra introduzione ed eventuali paragrafi, deve essere di min 1000 caratteri e max 3000 caratteri (spazi inclusi)
+
+                             1 foto ad alta definizione con orientamento orizzontale da inserire come immagine di copertina (larghezza min di tutte le immagini
+Immagine in evidenza*
+                             1600 pixel, consigliata 1920 pixel)
+
+Località*                    è necessario taggare la località in cui si trova l’attrazione
+
+Georeferenziazione*          è necessario georeferenziare il contenuto scegliendo un punto sulla mappa o inserendo un indirizzo specifico
+                             obbligatorio taggare min. 1 - max 4 temi (NB: Attraverso i tag Temi è possibile associare l’attrazione ai Manifesti/Carte dei valori,
+Temi/Interessi*
+                             se pertinente)
+Paesaggi*                    obbligatorio taggare min 1, max 2 paesaggi
+
+Altri campi
+Info aggiuntive e SEO        Link al sito dell’attrazione (indirizzo web del sito ufficiale della località, se presente); Title e Description SEO
+
+                             è possibile aggiungere paragrafi con un’immagine; gallery di immagini; video YouTube (tramite codice embed); Title e Description
+Paragrafi e altri elementi
+                             SEO
+
+                             • Casa del Boccaccio a Certaldo
+Esempi utili                 • Chiesa e Battistero dei Santi Giovanni e Reparata
+                             • Piazza del Duomo di Firenze
+
+                                                                                                                                   Linee guida editoriali, gennaio 2025
+Eventi
+Make è anche lo strumento di raccolta degli eventi che si svolgono nel territorio
+regionale.
+
+Un evento deve riportare una descrizione semplice ed eventualmente il programma,
+oltre a date, orari, riferimenti dell’organizzazione, informazioni pratiche su come
+partecipare.
+
+Le tipologie di evento sono: Cinema e spettacoli, Convegni e congressi, Folklore,
+Festival, Mostre, Musica, Sagre, Fiere e mercati, Sport, Teatro, Altro.
+
+Gli eventi, oltre che nella sezione Eventi, compaiono nell’aggregatore di asset correlati
+di tantissime altre pagine, per esempio nelle Località, in contenuti più dinamici come
+le Idee e nelle mappe degli Itinerari.
+NB: Alcuni Eventi vengono tradotti anche in inglese, tedesco, francese e spagnolo, a discrezione della
+redazione di Visit Tuscany
+
+
+
+
+                                                                                                         Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN EVENTO
+I campi contrassegnati con * sono obbligatori
+
+Titolo* (max 60 caratteri)                      Titolo dell’evento
+Sottotitolo* (max 150 caratteri)                Una breve frase che introduca il tema dell’evento e/o espliciti il titolo e/o indichi la location, ecc.
+                                                Inserire una descrizione semplice dell’evento, indicante luogo e data. Aggiungere dettagli sul programma e
+Descrizione* (min 300 - max 2000 caratteri)
+                                                informazioni pratiche sulle modalità di partecipazione (es. prezzi biglietti/riduzioni, prenotazione, ecc.).
+Informazioni di base
+                                                Selezionare uno tra: Cinema e spettacoli; Convegni e congressi; Festival; Folklore; Mostre; Musica; Sagre,
+Scegli il tipo di evento*
+                                                fiere e mercati; Sport; Teatro; Altri eventi
+Tipologia di Prezzo*                            Selezionare uno tra: A partire da/Prezzo unico/Prezzo da… a…/Gratis (+ dettaglio del prezzo ove previsto)
+Accessibilità                                   Selezionare tra: Accessibile/Non accessibile
+Scegli uno o più tag                            Selezionare tra i Tag di campagne o di manifestazioni/rassegne di eventi eventualmente attivi al momento
+                                                Inserire 1 foto orizzontale ad alta definizione rappresentativa dell’evento (larghezza min. 1600 pixel).
+Immagine in evidenza*
+                                                Non inserire qui la locandina dell’evento o altre immagini contenenti grafiche o scritte.
+                                                Si possono inserire ulteriori immagini rappresentative dell’evento e/o della location, rispettando le stesse
+Altre foto
+                                                linee guida dell’immagine in evidenza.
+                                                Si può inserire qui brochure/locandina/programma dell’evento in formato pdf.
+                                                Prima di caricare il file, è necessario modificare il nome perché sia comprensibile ed esplicativo (es.
+Allegato
+                                                "locandina-NOMEEVENTO-ANNO.pdf"). Una volta caricato su Make, inserire un titolo di massimo 30 battute
+                                                spazi inclusi, che sarà visualizzato online, nell’apposito campo.
+                                                Inserire la data e l’orario (o le date e gli orari, se l’evento si ripete). Si possono anche inserire orari
+Date e orario dell’evento*
+                                                differenziati secondo i giorni della settimana.
+
+                                                                                                                                    Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN EVENTO (2)
+ Località*                         Taggare la Località (o le Località) in cui si tiene l’evento
+
+ Indirizzo dell’evento*            Per la georeferenziazione* inserire la location e/o indirizzo di riferimento dell’evento o scegliere un punto sulla mappa.
+
+                                   Scrivere qui il nome della location o l’indirizzo dell’evento solo se NON compare già sulla mappa. In caso di eventi che si
+ Luogo
+                                   svolgono in più location, qui è possibile specificarlo.
+
+ Contatti dell’organizzatore** (Obbligatorio compilare almeno uno dei tre campi)
+ E-mail**
+ Telefono**
+ Sito web**                        L’indirizzo della pagina web deve essere preceduto da http:// o https://
+ SEO
+ Title tag                         Titolo SEO, max 60 caratteri
+ Meta description                  Min. 140 - max 160 caratteri
+ TAG* (parte destra del form)
+ TAG Temi/Interessi                Min. 1 - max 4 (NB: Attraverso i tag Temi è possibile aderire ai Manifesti/Carte dei valori, se pertinenti)
+ TAG Paesaggi                      Min. 1 - max 2
+
+
+
+
+                                                                                                                                Linee guida editoriali, gennaio 2025
+Offerte
+All’interno di Make possono inserire le proprie proposte           Le tipologie di offerta sono: Degustazioni e food, Escursioni e
+commerciali Agenzie di Viaggio/Tour Operator, Guide                tour, Esperienze, Pacchetti vacanza, Soggiorni, Terme e
+(Turistiche, Ambientali e Alpine), Terme, Operatori Vetrina        benessere, Altro.
+Toscana, Strutture Ricettive, Stabilimenti Balneari,
+                                                                   Oltre che nella sezione Offerte dedicata, le offerte hanno
+Imprenditori agricoli, Strade del Vino, Cantine sociali o
+                                                                   visibilità come “Pacchetti e soggiorni” e “Esperienze” nel
+consorzi, Consorzi di tutela DOP/IGP e Associazioni di
+                                                                   menu contestuale “Organizza” in tantissime pagine del sito,
+Categoria.
+                                                                   per esempio nelle Località, in contenuti più dinamici come
+La scheda Offerta prevede un titolo che dev’essere redatto in      le Idee, e nelle mappe degli Itinerari.
+modo da coinvolgere e attirare l’utente, una breve descrizione
+                                                                   NB: L’inserimento delle Offerte nelle lingue alternative all’italiano è a
+con foto, le informazioni sul prezzo, la durata e la modalità di   carico degli operatori, la redazione di Visittuscany non si occupa della
+prenotazione.                                                      traduzione.
+
+Per ricevere supporto nell'inserimento delle offerte contattare l'Help Desk dedicato al Numero Verde
+800 92 62 37 (attivo dal lunedì al venerdì dalle ore 9:00 alle ore 13:00) o alla mail
+offerte@visittuscany.com
+
+
+                                                                                                             Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN’OFFERTA
+I campi contrassegnati con * sono obbligatori
+
+Titolo* (max 60 caratteri)                      Titolo dell’offerta
+Sottotitolo* (max 150 caratteri)                Una breve frase che introduca il tema dell’offerta e/o espliciti il titolo e/o indichi la location, ecc.
+
+                                                Inserire una descrizione semplice che chiarisca già nelle prime righe il contenuto dell’offerta. Aggiungere
+Descrizione* (min 300 - max 2000 caratteri)
+                                                dettagli sul programma e informazioni pratiche sulle modalità di partecipazione.
+Informazioni di base
+                                                Selezionare uno tra: Degustazioni e food, Escursioni e tour, Esperienze, Pacchetti vacanza, Soggiorni (brevi
+Tipologia di offerta*
+                                                1-4 notti, lunghi <14 notti, altro), Terme e benessere, Altro
+Prezzo*                                         Selezionare uno tra: A partire da/Prezzo unico/Prezzo da… a…/Gratis (+ dettaglio del prezzo ove previsto)
+Scegli uno o più tag                            Selezionare tra i Tag di campagne o di manifestazioni/rassegne di eventi eventualmente attivi al momento
+                                                1 foto orizzontale ad alta definizione rappresentativa dell’offerta (larghezza min. 1600 pixel).
+Immagine in evidenza*
+                                                NB: Non caricare come immagine in evidenza la locandina dell’offerta o in generale immagini con grafiche
+                                                Si possono inserire ulteriori immagini rappresentative dell’offerta e/o della location, rispettando le stesse linee
+Altre foto
+                                                guida dell’immagine in evidenza.
+                                                Si può inserire qui brochure/locandina/programma dell’offerta in formato pdf.
+                                                Prima di caricare il file, è necessario modificare il nome perché sia comprensibile ed esplicativo (es. "brochure-
+Allegato
+                                                NOMEOFFERTA.pdf"). Una volta caricato su Make, inserire un titolo di massimo 30 battute spazi inclusi, che
+                                                sarà visualizzato online, nell’apposito campo.
+                                                Inserire la data e l’orario (o le date e gli orari, se l’offerta si ripete o e valida in periodi diversi). Si possono anche
+Validità dell’offerta*
+                                                inserire orari differenziati secondo i giorni della settimana.
+                                                                                                                                       Linee guida editoriali, gennaio 2025
+STRUTTURA DI UN’OFFERTA (2)
+Località*                     Taggare la località (o le località) di riferimento per l’offerta
+                              Per la georeferenziazione inserire la location e/o indirizzo di riferimento dell’offerta o scegliere un punto sulla
+Indirizzo*
+                              mappa.
+                              Scrivere qui il nome della location solo se NON compare già sulla mappa. In caso di offerte che si svolgono in più
+Luogo
+                              location, qui è possibile specificarlo.
+                              Scegliere la modalità di contatto preferita per la prenotazione, a scelta tra Sito web, Email, Telefono (+ campo di
+                              dettaglio per inserire il dato).
+Modalità di prenotazione*
+                              Il dato inserito in questo campo popola il tasto Verifica disponibilità in evidenza in tutte le offerte su
+                              Visittuscany.
+Contatti*                     Inserire qui i contatti. Obbligatorio compilare almeno uno tra Email, Telefono, Sito web
+                              Politiche di cancellazione e no show (+ eventuale link); Servizi inclusi per tutte le offerte;
+                              Meeting point, Guida, Programma per tipologia di offerta Escursioni e tour;
+Altri campi
+                              Meeting point, programma per tipologia di offerta Pacchetti Vacanze;
+                              Durata del soggiorno, Classificazione struttura, Sistemazione per tipologia di offerta Soggiorno.
+SEO
+Title tag                     Titolo SEO, max 60 caratteri
+Meta description              Min. 140 - max 160 caratteri
+TAG (parte destra del form)
+TAG Temi/Interessi            Min. 1 - max 4 (NB: Attraverso i tag Temi è possibile aderire ai Manifesti/Carte dei valori, se pertinenti)
+TAG Paesaggi                  Min. 1 - max 2
+
+
+                                                                                                                   Linee guida editoriali, gennaio 2025
+Strutture ricettive
+La sezione Dove dormire accoglie le strutture ricettive ufficiali della
+Regione Toscana, ovvero in possesso del codice ISTAT identificativo
+regionale, che hanno modificato e pubblicato la propria scheda su
+Make.
+
+Attraverso Make, infatti, è possibile personalizzare la propria scheda
+struttura aggiungendo la descrizione della struttura, le foto, i servizi,
+la geolocalizzazione. È inoltre possibile collegare il proprio booking
+engine, se rientra tra quelli supportati.
+
+
+
+
+                                                                            Linee guida editoriali, gennaio 2025
+SCHEDA STRUTTURA RICETTIVA
+
+Dati anagrafici
+NB: per modificare denominazione, indirizzo, contatti e i servizi base occorre rivolgersi agli uffici di competenza del proprio Comune.
+
+
+Campi modificabili attraverso Make (campi obbligatori segnalati con *)
+Descrizione*                                    da 500 a 2000 battute spazi inclusi
+
+                                                da 1 a 10 foto ad alta definizione (un’immagine principale e max 9 foto per la gallery).
+Immagini*                                       Larghezza minima delle foto 1600 pixel, con estensione .jpg, di dimensioni inferiori a 2MB.
+                                                NB: Non caricare immagini con grafiche o locandine come immagine principale.
+
+Georeferenziazione*                             geolocalizzare la struttura scegliendo il punto sulla mappa o inserendo l’indirizzo
+
+Booking engine                                  a scelta tra Blastness, Simple booking, 4 Tourist, Vertical booking, Iperbooking
+Profili social                                  link ai canali social della struttura (Facebook, Instagram, Twitter, Youtube)
+
+                                                è possibile aggiungere servizi compresi tra le seguenti categorie: Servizi generali, Accoglienza, Lingue parlate, Parcheggi,
+                                                Ristorazione, Camere, Sport, Attività
+Servizi offerti                                 Inoltre, è possibile speficifare i servizi per target specifici di turisti: Servizi per famiglie, Accessibilità, Vacanze sostenibili, Benessere,
+                                                Bike, Cammini, Nomadi digitali, Business e Mice, Animali (Pet friendly)
+
+Tag Manifesti di prodotto                       È possibile aderire ai Manifesti legati ai prodotti turistici promossi da Toscana Promozione Turistica
+Esempi utili                                    • Vedi la sezione Dove dormire
+
+
+
+
+                                                                                                                                                      Linee guida editoriali, gennaio 2025
+Stabilimenti balneari
+Gli Stabilimenti Balneari ufficiali della Regione Toscana, ovvero in
+possesso del codice ISTAT identificativo regionale, che hanno
+modificato e pubblicato la propria scheda su Make, hanno visibilità
+all'interno della sezione dedicata omonima e sono restituiti anche nelle
+sezioni Estate e Mare.
+
+Attraverso Make è possibile personalizzare la propria scheda
+aggiungendo descrizione della struttura, le foto, i servizi e la
+geolocalizzazione.
+
+
+
+
+                                                                           Linee guida editoriali, gennaio 2025
+SCHEDA STABILIMENTO BALNEARE
+
+Dati anagrafici
+NB: per modificare denominazione, indirizzo, contatti e i servizi base occorre rivolgersi agli uffici di competenza del proprio Comune.
+
+
+Campi modificabili attraverso Make (campi obbligatori segnalati con *)
+Descrizione*                                    da 500 a 2000 battute spazi inclusi
+
+                                                da 1 a 10 foto ad alta definizione (un’immagine principale e max 9 foto per la gallery).
+Immagini*                                       Larghezza minima delle foto 1600 pixel, con estensione .jpg, di dimensioni inferiori a 2MB.
+                                                NB: Non caricare immagini con grafiche o locandine come immagine principale.
+
+Georeferenziazione*                             geolocalizzare la struttura scegliendo il punto sulla mappa o inserendo l’indirizzo
+Profili social                                  link ai canali social della struttura (Facebook, Instagram, Twitter, Youtube)
+
+                                                è possibile aggiungere servizi compresi tra le seguenti categorie: Servizi generali, Accoglienza, Lingue parlate, Parcheggi,
+                                                Ristorazione, Sport, Attività
+Servizi offerti                                 Inoltre, è possibile speficifare i servizi per target specifici di turisti: Servizi per famiglie, Accessibilità, Vacanze sostenibili, Benessere,
+                                                Bike, Nomadi digitali, Animali (Pet friendly)
+
+Tag Manifesti di prodotto                       È possibile aderire ai Manifesti legati ai prodotti turistici promossi da Toscana Promozione Turistica
+Esempi utili                                    • Vedi la sezione Dove dormire
+
+
+
+
+                                                                                                                                                      Linee guida editoriali, gennaio 2025
+

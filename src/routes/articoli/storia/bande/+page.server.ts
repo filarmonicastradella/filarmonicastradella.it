@@ -1,5 +1,8 @@
 import { error } from "@sveltejs/kit";
+import { render } from "svelte/server";
 import { findArticle } from "$lib/articles";
+import Body from "./Body.svelte";
+import Sources from "./Sources.svelte";
 import type { PageServerLoad } from "./$types";
 
 // Solo alla build (lato server), non nel browser: il browser riceve i dati già pronti nella pagina e non ricalcola niente
@@ -10,5 +13,7 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => {
     const article = findArticle("storia", "bande");
     if (!article) error(404, "Articolo non trovato");
-    return { article };
+    // Il testo e le fonti diventano HTML qui, alla build: nella pagina entrano con {@html}, e i loro componenti non vanno nel
+    // JavaScript unico del sito, che altrimenti ogni pagina scaricherebbe con tutto l'articolo dentro (dal 22/12/2026)
+    return { article, body: render(Body).body, sources: render(Sources).body };
 };

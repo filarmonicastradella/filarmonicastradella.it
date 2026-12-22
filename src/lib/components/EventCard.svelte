@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { eventAddress, eventDate, eventPlace, eventTime, type EventItem } from "$lib/events";
+    import { eventAddress, eventDate, eventPlace, eventTime, eventType, type EventItem } from "$lib/events";
     import EventMicrodata from "$lib/components/EventMicrodata.svelte";
     import PostalAddress from "$lib/components/PostalAddress.svelte";
     import { organization } from "$lib/organization";
@@ -14,8 +14,8 @@
 </script>
 
 <!-- Lo stesso evento della sua pagina ("itemid"), così i motori di ricerca non lo contano due volte -->
-<article itemscope itemtype="https://schema.org/Event" itemid="{organization.url}/calendario/{event.id}#evento">
-    <a itemprop="url" href="/calendario/{event.id}">
+<article itemscope itemtype="https://schema.org/{eventType(event)}" itemid="{organization.url}/calendario/{event.slug}#evento">
+    <a itemprop="url" href="/calendario/{event.slug}">
         <!-- In testa le informazioni pratiche: la data e, sotto, ora e luogo -->
         <p>
             <time itemprop="startDate" datetime={event.start}>{date}</time>

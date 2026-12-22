@@ -26,7 +26,7 @@ const fold = (line: string) => {
 };
 
 const eventLines = (event: EventItem) => {
-    const url = `${organization.url}/calendario/${event.id}`;
+    const url = `${organization.url}/calendario/${event.slug}`;
     return [
         "BEGIN:VEVENT",
         `UID:${event.id}@filarmonicastradella.it`,

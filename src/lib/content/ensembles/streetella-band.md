@@ -1,6 +1,7 @@
 ---
 title: Streetella Band
 summary: "La street band della Filarmonica: musica in movimento, tra l'energia della festa e l'impatto sonoro di una formazione itinerante."
+description: "La street band della Filarmonica Alessandro Stradella, da Fivizzano: musica in movimento per feste in piazza, cortei, sagre e matrimoni in Lunigiana."
 tagline: "street band"
 genre: ["Street band"]
 occasions: ["Festa in piazza, sagra o corteo", "Matrimonio", "Festa privata", "Ospedale, RSA o iniziativa sociale"]
