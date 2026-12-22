@@ -104,9 +104,18 @@ const redirects = {
     "/legal/whistleblowing": "/informative/privacy"
 };
 
-// Le pagine dei singoli eventi, che prima stavano in /events: quelle che esistono ancora (anche passate)
+// Le pagine dei singoli eventi, che prima stavano in /events/<id>: quelle che esistono ancora (anche passate). Dal 22/12/2026
+// l'indirizzo di un evento è leggibile e /calendario/<id> è un rimando che SvelteKit scrive da sé (calendario/[id]): il vecchio
+// /events/<id> porta direttamente all'indirizzo nuovo, e il rimando di SvelteKit si riscrive più sotto con titolo e descrizione
+const eventStubs = {};
 for (const file of readdirSync(`${BUILD}/calendario`)) {
-    if (file.endsWith(".html") && file !== "archivio.html") redirects[`/events/${file.slice(0, -5)}`] = `/calendario/${file.slice(0, -5)}`;
+    if (!file.endsWith(".html") || file === "archivio.html") continue;
+    const html = readFileSync(`${BUILD}/calendario/${file}`, "utf8");
+    const to = html.match(/http-equiv="refresh" content="0;\s*url=([^"]+)"/)?.[1];
+    if (to) {
+        eventStubs[`/calendario/${file.slice(0, -5)}`] = to;
+        redirects[`/events/${file.slice(0, -5)}`] = to;
+    }
 }
 
 // Il rimando porta il titolo e la descrizione della pagina d'arrivo (dal 22/12/2026): con «Pagina spostata» e una riga di testo
@@ -136,6 +145,7 @@ const page = (to) => {
 `;
 };
 
+for (const [from, to] of Object.entries(eventStubs)) await writeFile(`${BUILD}${from}.html`, page(to));
 let written = 0;
 for (const [from, to] of Object.entries(redirects)) {
     const target = to.split("?")[0];
@@ -170,7 +180,7 @@ for (const pagina of pagine) {
 // Una sitemap temporanea con i vecchi indirizzi (dal 9/11/2026), come consiglia Google dopo un cambio di indirizzi: la visita
 // tutta in poco tempo, trova i rimandi e mette nei risultati i nuovi. Da togliere (anche da robots.txt) quando in Search Console
 // i vecchi indirizzi risultano tutti «Pagina con reindirizzamento»
-const urls = Object.keys(redirects)
+const urls = [...Object.keys(redirects), ...Object.keys(eventStubs)]
     .sort()
     .map((from) => `    <url><loc>${SITE}${from}</loc></url>`)
     .join("\n");

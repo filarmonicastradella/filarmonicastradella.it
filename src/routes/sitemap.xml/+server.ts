@@ -33,7 +33,7 @@ export const GET: RequestHandler = async () => {
     for (const [path, file] of pageFiles) lastmod.set(path, git.get(file));
 
     const eventDates = events.map(({ updated }) => updated);
-    for (const { id, updated } of events) lastmod.set(`/calendario/${id}`, updated);
+    for (const { slug, updated } of events) lastmod.set(`/calendario/${slug}`, updated);
 
     for (const [href, date] of Object.entries(articleModified())) lastmod.set(href, date);
     // Gli elenchi degli articoli anche con quelli dei giornali, che vi compaiono con la loro data

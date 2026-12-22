@@ -1,5 +1,7 @@
 export interface EventItem {
     id: string;
+    /** L'indirizzo leggibile della pagina, dal titolo e dalla data («concerto-di-capodanno-2027-01-01», dal 22/12/2026) */
+    slug: string;
     summary: string;
     // Solo testo (schede, motori di ricerca, file .ics) e HTML già pulito (pagina dell'evento)
     description: string;

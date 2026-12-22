@@ -123,6 +123,7 @@ function toEventItem(evt: any): EventItem {
     const description = evt.description?.replace(HASHTAG, "");
     return {
         id: evt.id,
+        slug: "",
         summary: guillemets(evt.summary ?? ""),
         description: stripTags(description),
         descriptionHtml: toHtml(description),
@@ -161,7 +162,35 @@ async function fetchEvents(): Promise<EventItem[]> {
         pageToken = data.nextPageToken;
     } while (pageToken);
 
-    return items.filter((evt) => !isInternal(evt)).map(toEventItem);
+    return withSlugs(items.filter((evt) => !isInternal(evt)).map(toEventItem));
+}
+
+/*
+ * Indirizzi leggibili (dal 22/12/2026): il titolo senza «Annullato» o «Rinviato» davanti (così l'indirizzo non cambia quando un
+ * evento viene annullato), in minuscolo e senza accenti, e la data di inizio: /calendario/concerto-di-capodanno-2027-01-01.
+ * Prima l'indirizzo era l'id di Google Calendar: la pagina con l'id resta e rimanda a quella nuova (calendario/[id]).
+ * Due eventi con lo stesso titolo nello stesso giorno prendono -2, -3. Se il titolo cambia, cambia anche l'indirizzo.
+ */
+const slugify = (text: string) =>
+    text
+        .replace(/^\W*(annullat|cancellat|rinviat|posticipat)[oa]\b\W*/i, "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "")
+        // Al massimo 60 caratteri, tagliando tra una parola e l'altra
+        .replace(/^(.{1,60})(-.*)?$/, "$1");
+
+function withSlugs(events: EventItem[]) {
+    const used = new Map<string, number>();
+    for (const event of events) {
+        const base = [slugify(event.summary), event.start.slice(0, 10)].filter(Boolean).join("-");
+        const n = (used.get(base) ?? 0) + 1;
+        used.set(base, n);
+        event.slug = n === 1 ? base : `${base}-${n}`;
+    }
+    return events;
 }
 
 /*

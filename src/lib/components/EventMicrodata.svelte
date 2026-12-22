@@ -10,7 +10,7 @@
      */
     let { event }: { event: EventItem } = $props();
 
-    const pageUrl = $derived(`${organization.url}/calendario/${event.id}`);
+    const pageUrl = $derived(`${organization.url}/calendario/${event.slug}`);
     // L'immagine: la copertina della prima formazione che suona, nell'ordine della pagina Le nostre formazioni; senza, quella del sito.
     // In 16:9, 4:3 e 1:1, le proporzioni che Google consiglia (dal 13/11/2026), più la foto intera
     const cover = $derived(ensembles.find(({ slug, coverImage }) => coverImage && event.ensembles.some((ensemble) => ensemble.slug === slug))?.coverImage);

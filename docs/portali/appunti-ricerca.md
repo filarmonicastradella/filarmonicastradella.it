@@ -1,0 +1,12 @@
+# Appunti portali (22/12/2026)
+- Visit Tuscany: make.visittuscany.com, gratis, associazioni culturali ammesse; evento: titolo 60, sottotitolo 150, descrizione 300-2000, foto orizzontale >=1600px senza scritte (locandina solo come PDF allegato), prezzo "Gratis", contatti. Linee guida gen 2025: visittuscany-linee-guida.txt
+- eventiesagre.it: registrazione (priorità) o modulo a segnalazioneguidata@eventiesagre.it; pubblicazione entro 7 gg lav.; chiedono >=20 gg di anticipo
+- itinerarinelgusto.it/info/segnalazioni: email itinerarinelgusto@gmail.com, gratis a discrezione; descrizione, immagine, date, indirizzo, organizzatore, sito
+- lunigiana.land/lunigiana-eventi/ ; info@lunigiana.land (nessun modulo)
+- Eco della Lunigiana: redazione@ecodellalunigiana.it (da pagine vecchie)
+- Pro Loco Fivizzano: prolocofivizzano@aruba.it (Touring Club); Comune PEC comune.fivizzano@postacert.toscana.it
+- matrimonio.com/emp-Acceso.php: registrazione gratis, Premium a pagamento, recensioni sì; requisiti P.IVA non indicati
+- Zankyou: acquisita da The Knot Worldwide (stesso gruppo di matrimonio.com)
+- allevents.in/pages/publish-events: gratis
+- Eventbrite: eventi gratuiti gratis (fonti terze)
+- Cesvot: MyCesvot, aggiornamento dati, assistenza@cesvot.it
