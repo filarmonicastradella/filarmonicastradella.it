@@ -146,6 +146,27 @@ for (const [from, to] of Object.entries(redirects)) {
     await writeFile(`${BUILD}${from}.html`, page(to));
     written++;
 }
+// Gli indirizzi con la barra finale (/calendario/, /contatti/ingaggi/) davano 404 su GitHub Pages, che serve
+// calendario.html solo senza barra: per ogni pagina del sito (e per ogni vecchio indirizzo) una cartella con index.html
+// che rimanda all'indirizzo senza barra (dal 22/12/2026; chi incolla i link, certi crawler e le risposte AI li scrivono così)
+const pagine = [];
+const visita = (dir) => {
+    for (const nome of readdirSync(dir, { withFileTypes: true })) {
+        const percorso = `${dir}/${nome.name}`;
+        if (nome.isDirectory()) { if (nome.name !== "_app") visita(percorso); }
+        else if (nome.name.endsWith(".html") && nome.name !== "index.html" && nome.name !== "404.html") pagine.push(percorso.slice(BUILD.length, -5));
+    }
+};
+visita(BUILD);
+let barre = 0;
+for (const pagina of pagine) {
+    if (existsSync(`${BUILD}${pagina}/index.html`)) continue;
+    const html = readFileSync(`${BUILD}${pagina}.html`, "utf8");
+    const destinazione = html.includes('http-equiv="refresh"') ? html.match(/url=([^"]*)"/)[1] : pagina;
+    await mkdir(`${BUILD}${pagina}`, { recursive: true });
+    await writeFile(`${BUILD}${pagina}/index.html`, page(destinazione));
+    barre++;
+}
 // Una sitemap temporanea con i vecchi indirizzi (dal 9/11/2026), come consiglia Google dopo un cambio di indirizzi: la visita
 // tutta in poco tempo, trova i rimandi e mette nei risultati i nuovi. Da togliere (anche da robots.txt) quando in Search Console
 // i vecchi indirizzi risultano tutti «Pagina con reindirizzamento»
@@ -154,4 +175,4 @@ const urls = Object.keys(redirects)
     .map((from) => `    <url><loc>${SITE}${from}</loc></url>`)
     .join("\n");
 await writeFile(`${BUILD}/sitemap-vecchi.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
-console.log(`Rimandi dai vecchi indirizzi: ${written}, anche in sitemap-vecchi.xml`);
+console.log(`Rimandi dai vecchi indirizzi: ${written}, anche in sitemap-vecchi.xml; rimandi dagli indirizzi con la barra finale: ${barre}`);
