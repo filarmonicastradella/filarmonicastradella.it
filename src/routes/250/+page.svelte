@@ -8,7 +8,7 @@
     import type { PageProps } from "./$types";
 
     // Pagina del 250° (decisa con Leonardo il 21/12/2026): corta, sullo schema delle formazioni. Ordine: che cosa
-    // facciamo (appuntamenti, articoli), poi la richiesta (Diventa amico). Un blocco compare solo se ha contenuto.
+    // facciamo (appuntamenti, articoli), poi la richiesta (Diventa amico), che è anche il pulsante in cima. Un blocco compare solo se ha contenuto.
     // Ci porta la fascia in ottone della home, non il menu. Dal 2028: la fascia sparisce da sola, i verbi al passato, gli appuntamenti si tolgono.
     const MAX_EVENTS = 3;
     const MAX_ARTICLES = 3;
@@ -33,9 +33,20 @@
 
 <header>
     <h1>250 anni di Filarmonica</h1>
+    <!-- Dalla sintesi dei programmi di sala (Capodanno 2027), parola per parola; il 1872 a capo -->
     <p>
-        Tutto comincia nel 1777, con l'Accademia dei Filarmonici Dissonanti.
+        Nata a Fivizzano nel <time datetime="1777">1777</time> per iniziativa di Odoardo Fantoni, la Filarmonica ottenne il permesso
+        sovrano il <time datetime="1779-08-03">3 agosto 1779</time>.
     </p>
+    <p>
+        Nel <time datetime="1872">1872</time> la statistica del Regno la contava tra le quattro accademie filarmoniche più antiche
+        d'Italia.
+    </p>
+    <p>
+        Oggi è un'associazione di promozione sociale che, all'alba dei suoi 250 anni, riparte dai giovani per portare la musica in tutto
+        il territorio.
+    </p>
+    <p><a href="/sostienici/250-amici">Diventa amico</a></p>
 </header>
 
 {#if events.length > 0}
