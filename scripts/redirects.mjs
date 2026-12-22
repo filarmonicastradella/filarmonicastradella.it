@@ -3,7 +3,7 @@
 // dopo la build si scrive per ogni vecchio indirizzo una pagina minima con il rimando immediato (meta refresh, che Google tratta
 // come un rimando permanente), l'indirizzo canonico nuovo e un link per chi ha i rimandi automatici spenti. Non sono pagine del
 // sito: non finiscono nella sitemap. Un indirizzo che cambia ancora si aggiunge qui.
-import { existsSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
@@ -109,20 +109,32 @@ for (const file of readdirSync(`${BUILD}/calendario`)) {
     if (file.endsWith(".html") && file !== "archivio.html") redirects[`/events/${file.slice(0, -5)}`] = `/calendario/${file.slice(0, -5)}`;
 }
 
-const page = (to) => `<!doctype html>
+// Il rimando porta il titolo e la descrizione della pagina d'arrivo (dal 22/12/2026): con «Pagina spostata» e una riga di testo
+// Google ne classificava alcune come Soft 404 invece che come pagine con reindirizzamento
+const meta = (to) => {
+    const target = to.split("?")[0];
+    const file = target === "/" ? `${BUILD}/index.html` : existsSync(`${BUILD}${target}.html`) ? `${BUILD}${target}.html` : `${BUILD}${target}/index.html`;
+    const html = readFileSync(file, "utf8");
+    return { title: html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "Filarmonica Alessandro Stradella", description: html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "" };
+};
+const page = (to) => {
+    const { title, description } = meta(to);
+    return `<!doctype html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pagina spostata — Filarmonica Alessandro Stradella</title>
+<title>${title}</title>
+<meta name="description" content="${description}">
 <link rel="canonical" href="${SITE}${to}">
 <meta http-equiv="refresh" content="0; url=${to}">
 </head>
 <body>
-<p>Questa pagina si è spostata: <a href="${to}">vai al nuovo indirizzo</a>.</p>
+<p>Questa pagina si è spostata: <a href="${to}">${title}</a>.</p>
 </body>
 </html>
 `;
+};
 
 let written = 0;
 for (const [from, to] of Object.entries(redirects)) {
