@@ -65,7 +65,7 @@
     </section>
     <section id="oggi">
         <h3>Oggi</h3>
-        <p>Al raduno provinciale di Pontremoli del giugno 2022 sfilano da Porta Parma a piazza della Repubblica sei bande, Pontremoli, Albiano, Bagnone, Casola, Filattiera e Pallerone, che suonano insieme l'Inno di Mameli; ognuna riceve un gagliardetto con la data «1832».<sup><a href="#fonte-39" role="doc-noteref" id="rimando-39a" aria-label="Fonte 39">39</a></sup> Suona ancora anche la Società musicale «Giacomo Puccini» di Moncigoli. Per molte altre l'ultima notizia è di anni, o di decenni, fa.</p>
+        <p>Al raduno provinciale di Pontremoli del giugno 2022 sfilano da Porta Parma a piazza della Repubblica sei bande, Pontremoli, Albiano, Bagnone, Casola, Filattiera e Pallerone, che suonano insieme l'Inno di Mameli; ognuna riceve un gagliardetto con la data «1832».<sup><a href="#fonte-39" role="doc-noteref" id="rimando-39a" aria-label="Fonte 39">39</a></sup> Suona ancora anche la Società musicale «Giacomo Puccini» di Moncigoli. Per molte altre l'ultima notizia è di anni, o di decenni, fa. A Fivizzano la Filarmonica Alessandro Stradella suona oggi con <a href="/formazioni">quattro formazioni</a>.</p>
     </section>
 </section>
 
