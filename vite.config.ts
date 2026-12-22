@@ -20,7 +20,8 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 
-			adapter: adapter({ fallback: '404.html' }),
+			// Niente fallback: 404.html è la pagina /404, generata con il suo testo (dal 22/12/2026)
+			adapter: adapter(),
 
 			// Il CSS è poco (circa 9 kB compressi): incorporato nell'HTML non blocca la prima visualizzazione
 			inlineStyleThreshold: Infinity,
@@ -32,6 +33,8 @@ export default defineConfig({
 
 			// Le voci di navigazione puntano a pagine non ancora create: avvisa invece di far fallire la build.
 			prerender: {
+				// /404 non ha link che la raggiungano: va indicata a mano
+				entries: ['*', '/404'],
 				handleHttpError: 'warn',
 				// Senza eventi in programma /calendario/[id] e /calendario/[id].ics non hanno pagine da generare, e senza articoli in Markdown pubblicati
 				// nemmeno /articoli/[category]/[slug]: non è un errore, le altre route sì.
