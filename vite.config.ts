@@ -23,7 +23,8 @@ export default defineConfig({
 			// Niente fallback: 404.html è la pagina /404, generata con il suo testo (dal 22/12/2026)
 			adapter: adapter(),
 
-			// Il CSS è poco (circa 9 kB compressi): incorporato nell'HTML non blocca la prima visualizzazione
+			// Il CSS è poco (circa 11 kB compressi): incorporato nell'HTML non blocca la prima visualizzazione. Con bundleStrategy
+			// 'single' SvelteKit lo ignora: lo incorpora scripts/inline-css.mjs dopo la build (dal 22/12/2026)
 			inlineStyleThreshold: Infinity,
 
 			// Un solo file JavaScript invece di una ventina (dal 28/11/2026): se arriva la pagina funziona, se non arriva resta

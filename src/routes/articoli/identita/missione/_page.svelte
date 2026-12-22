@@ -168,20 +168,20 @@
         <li id="fonte-1">
             <a href="/trasparenza/statuto#art-2">Statuto della Filarmonica Alessandro Stradella APS, art. 2</a> (scopo, finalità, attività); il testo
             completo è anche in <a href="/documents/statuto.pdf" type="application/pdf">PDF</a>. Torna al testo:
-            <a role="doc-backlink" href="#rimando-1a" aria-label="Torna al rimando 1a">a</a>
+            <a role="doc-backlink" href="#rimando-1a" aria-label="Torna al testo, rimando 1a">a</a>
         </li>
         <li id="fonte-2">
             <a href="/trasparenza/statuto#art-3">Statuto, art. 3</a> (ammissione e numero degli associati: numero illimitato, nessuna limitazione
-            legata alle condizioni economiche). Torna al testo: <a role="doc-backlink" href="#rimando-2a" aria-label="Torna al rimando 2a">a</a>
+            legata alle condizioni economiche). Torna al testo: <a role="doc-backlink" href="#rimando-2a" aria-label="Torna al testo, rimando 2a">a</a>
         </li>
         <li id="fonte-3">
             <a href="/trasparenza/statuto#art-4">Statuto, art. 4</a> (diritto degli associati di essere informati e di esaminare bilanci e libri) e
             <a href="/trasparenza/statuto#art-7">art. 7</a> (l'assemblea è l'organo sovrano, un voto per ogni associato). Torna al testo:
-            <a role="doc-backlink" href="#rimando-3a" aria-label="Torna al rimando 3a">a</a>
+            <a role="doc-backlink" href="#rimando-3a" aria-label="Torna al testo, rimando 3a">a</a>
         </li>
         <li id="fonte-4">
             <a href="/articoli/storia/filarmonica">Storia della Filarmonica</a>, con le sue fonti. Torna al testo:
-            <a role="doc-backlink" href="#rimando-4a" aria-label="Torna al rimando 4a">a</a>
+            <a role="doc-backlink" href="#rimando-4a" aria-label="Torna al testo, rimando 4a">a</a>
         </li>
     </ol>
 </section>
