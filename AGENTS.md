@@ -60,6 +60,7 @@ Elenco aggiornato man mano che vengono richieste nuove indicazioni. Testi dell'i
 - Usare le skill `svelte-code-writer` e `svelte-core-bestpractices` e controllare con `svelte-check` e `html-validate`.
 
 ### Struttura dei file
+- Testi lunghi e senza interazione (articoli con molte pagine di testo, lo statuto) in un `Body.svelte` accanto alla pagina (e le fonti in `Sources.svelte`), che `+page.server.ts` trasforma in HTML alla build con `render` di `svelte/server`; la pagina li inserisce con `{@html}`. Così non entrano nel JavaScript unico del sito, che ogni pagina scarica (dal 22/12/2026: da 161 a 113 KB compressi con bande, storia della Filarmonica, Stradella e statuto). Lo stile di questi file va con `<svelte:options css="injected" />` e l'intestazione resa (`head`) nel `<svelte:head>` della pagina: il CSS del sito non li vede. Nuovi articoli lunghi: stesso schema.
 - Componenti usati da una sola pagina accanto a quella pagina (`src/routes/`); componenti condivisi in `src/lib/components/`.
 - Logica di accesso ai dati in `src/lib/` (`events.ts`, `gallery.ts`, `articles.ts`); contenuti Markdown in `src/lib/content/`.
 - Sviluppo: una funzionalità nuova si scrive tutta in un unico file (pagina o componente) e si estrae in componenti o moduli solo quando il file diventa troppo lungo o complesso, non prima e non per semplice somiglianza tra due punti. Le estrazioni si fanno per passi, con un commit per passo.
