@@ -15,6 +15,28 @@ export interface PressItem {
 
 export const press: PressItem[] = [
     {
+        title: "Concerto di Natale con l'Orchestra del liceo Palma",
+        date: "2026-12-06",
+        publisher: "La Nazione",
+        author: "Roberto Oligeri",
+        excerpt: "Gli studenti del Liceo musicale di Massa, ospiti della Filarmonica, al Museo di Arte Sacra di San Giovanni."
+    },
+    {
+        title: "Sapori di Natale apre le feste a Fivizzano",
+        date: "2026-12-04",
+        publisher: "Il Tirreno",
+        excerpt: "Quattro giorni di feste a Fivizzano: il 5 dicembre, per le vie del centro, l'animazione della Streetella Band.",
+        ensembles: ["streetellaband"]
+    },
+    {
+        title: "I «Sapori di Natale» entrano in scena. E i quartieri si esibiscono ai fornelli",
+        date: "2026-12-02",
+        publisher: "La Nazione",
+        author: "Roberto Oligeri",
+        excerpt: "Tra gli appuntamenti di «Sapori di Natale» anche la nostra mostra di immagini storiche al Museo degli Agostiniani.",
+        href: "https://www.lanazione.it/massa-carrara/cronaca/i-sapori-di-natale-entrano-93f37fd2"
+    },
+    {
         title: "Cresce la magia delle feste a Fivizzano: dal 5 all'8 dicembre ci sarà «Sapori di Natale»",
         date: "2026-11-27",
         publisher: "La Gazzetta di Massa e Carrara",
@@ -120,6 +142,14 @@ export const press: PressItem[] = [
         excerpt: "Alla Pieve di Monti, sabato 10 gennaio, il debutto dell'Orchestra Infieri con la Corale Val Taverone, il Coro Lunigiana e il Coro San Matìo.",
         ensembles: ["orchestrainfieri"],
         href: "https://www.cittadellaspezia.com/2026/01/08/ultimo-appuntamento-col-requiem-di-natale-a-licciana-634913/"
+    },
+    {
+        title: "Nasce l'Orchestra «Infieri» per avvicinare alla musica d'insieme",
+        date: "2026-01-22",
+        publisher: "Il Corriere Apuano",
+        excerpt: "Si è tenuto il concerto di esordio a Licciana.",
+        ensembles: ["orchestrainfieri"],
+        href: "https://www.ilcorriereapuano.it/2026/01/nasce-lorchestra-infieri-per-avvicinare-alla-musica-dinsieme/"
     },
     {
         title: "Rassegna corale",
