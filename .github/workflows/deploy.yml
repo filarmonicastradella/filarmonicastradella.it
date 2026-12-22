@@ -57,3 +57,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # IndexNow (Bing, Yandex e altri motori, non Google): dopo ogni pubblicazione con modifiche (push o lancio a mano, non le
+      # ricostruzioni ogni 3 ore) si segnalano gli indirizzi della sitemap, così Bing li rilegge subito. La chiave è il file
+      # static/3f7f66ebad96903593c1be3ba1229548.txt, pubblico per costruzione (dal 22/12/2026)
+      - name: IndexNow
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        run: |
+          sleep 30
+          urls=$(curl -s https://filarmonicastradella.it/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          jq -n --argjson u "$urls" '{host:"filarmonicastradella.it",key:"3f7f66ebad96903593c1be3ba1229548",keyLocation:"https://filarmonicastradella.it/3f7f66ebad96903593c1be3ba1229548.txt",urlList:$u}' \
+            | curl -s -o /dev/null -w "IndexNow: %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" -d @- https://api.indexnow.org/indexnow
