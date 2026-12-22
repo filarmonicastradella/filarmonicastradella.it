@@ -1,5 +1,6 @@
 <script lang="ts">
     import { organization } from "$lib/organization";
+    import { amici, mostraContatore } from "$lib/amici250";
 </script>
 
 <svelte:head>
@@ -31,6 +32,13 @@
         </a>
     </li>
     -->
+    <!-- Raccolta del 250° (2027): la scheda dice solo il numero e rimanda alla pagina, dove c'è il resto -->
+    <li>
+        <a href="/sostienici/250-amici">
+            <h2>Diventa amico</h2>
+            <p>Cerchiamo 250 amici, uno per ogni anno di musica a Fivizzano, per festeggiare insieme i 250 anni della Filarmonica.{#if mostraContatore} Siamo già in {amici.length}.{/if}</p>
+        </a>
+    </li>
     <li>
         <a href="/sostienici/dona">
             <h2>Erogazione liberale</h2>

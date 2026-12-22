@@ -12,7 +12,7 @@
 <header>
     <h1>Informativa sulla privacy</h1>
     <p>Quali dati personali trattiamo quando visiti il sito, ci scrivi o chiedi di iscriverti, e come puoi controllarli.</p>
-    <p><small>Informativa ai sensi dell'art. 13 del Regolamento UE 2016/679 (GDPR). Ultimo aggiornamento: <time datetime="2026-10">ottobre 2026</time>.</small></p>
+    <p><small>Informativa ai sensi dell'art. 13 del Regolamento UE 2016/679 (GDPR). Ultimo aggiornamento: <time datetime="2026-12">dicembre 2026</time>.</small></p>
 </header>
 
 <section>
@@ -68,6 +68,12 @@
             hai dato il codice fiscale, la ricevuta per la detrazione. Base giuridica: gli obblighi contabili e fiscali (art. 6.1.c) e la tua
             richiesta di ricevuta (art. 6.1.b).
         </dd>
+        <dt>Elenco degli amici</dt>
+        <dd>
+            Se aderisci ai <a href="/sostienici/250-amici">250 amici</a>, pubblichiamo sul sito il nome che scrivi per l'elenco al momento della
+            donazione; se non lo scrivi compari come «Anonimo». Base giuridica: il tuo consenso (art. 6.1.a), che puoi revocare in qualsiasi
+            momento: togliamo il nome dall'elenco.
+        </dd>
         <dt>Consensi facoltativi</dt>
         <dd>
             Comunicazioni via email o messaggistica, uso delle immagini e pubblicazione del nome nell'elenco dei musicisti del sito (per i minori
@@ -102,7 +108,7 @@
     </p>
     <p>
         Il sito legge il calendario degli eventi da Google mentre viene preparato, non durante la tua visita: Google non riceve i tuoi dati. I dati
-        non vengono venduti né diffusi.
+        non vengono venduti né diffusi, salvo i nomi pubblicati sul sito con il consenso di chi li porta.
     </p>
     <!-- SEGNAPOSTO: verificare per ciascun fornitore la sede e la base del trasferimento. -->
     <p>
@@ -119,6 +125,8 @@
         <dd>il tempo necessario a rispondere, e comunque non oltre 12 mesi.</dd>
         <dt>Donazioni</dt>
         <dd>10 anni, come la documentazione contabile.</dd>
+        <dt>Nome nell'elenco degli amici</dt>
+        <dd>finché l'elenco è pubblicato o finché non revochi il consenso.</dd>
         <dt>Domande di iscrizione non accolte</dt>
         <dd>cancellate entro 3 mesi dalla decisione.</dd>
         <dt>Dati dei soci</dt>

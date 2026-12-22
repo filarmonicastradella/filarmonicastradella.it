@@ -25,6 +25,8 @@ interface ArticleMetadata {
     // Le formazioni di cui parla, con l'hashtag degli eventi senza il cancelletto (stradellafacendo): l'articolo
     // compare anche nella pagina della formazione
     ensembles?: string[];
+    // Articoli del 250° (2027): compaiono anche nella pagina /250
+    anniversario?: boolean;
 }
 
 export interface Article extends ArticleMetadata {
@@ -72,6 +74,7 @@ const pageArticles: (ArticleMetadata & { slug: string })[] = [
     },
     {
         slug: "filarmonica",
+        anniversario: true,
         category: "storia",
         author: "Leonardo Orietti Del Duca",
         title: "Storia della Filarmonica",
@@ -111,6 +114,126 @@ const pageArticles: (ArticleMetadata & { slug: string })[] = [
         date: "2026-11-04",
         excerpt:
             "A Fivizzano oggi ci sono una filarmonica con quattro formazioni, una scuola media a indirizzo musicale, un festival internazionale e una lunga tradizione di bande nei paesi intorno. E la musica ha radici che risalgono al Settecento."
+    },
+    // Bozze del 250° e degli articoli sulle bande (21/12/2026): titoli e sommari provvisori, testi dalla ricerca storica
+    {
+        slug: "raduno-moncigoli",
+        anniversario: true,
+        category: "storia",
+        draft: true,
+        title: "Il raduno delle bande e i cento anni di Moncigoli",
+        date: "2027-01-01",
+        excerpt: "Il raduno delle bande della Lunigiana a Sapori di Fivizzano, con i cento anni della filarmonica di Moncigoli e i nostri 250."
+    },
+    {
+        slug: "marcia-250",
+        anniversario: true,
+        category: "notizie",
+        draft: true,
+        title: "La marcia del 250°",
+        date: "2027-01-01",
+        excerpt: "Il concorso per una marcia dedicata ai 250 anni della Filarmonica: il bando, la giuria, la vincitrice."
+    },
+    {
+        slug: "divisa",
+        anniversario: true,
+        category: "notizie",
+        draft: true,
+        title: "La divisa nuova",
+        date: "2027-01-01",
+        excerpt: "La divisa dei 250 anni e chi ci ha aiutato a farla."
+    },
+    {
+        slug: "mostra-calendimaggio",
+        anniversario: true,
+        category: "storia",
+        draft: true,
+        title: "La mostra delle bande al Calendimaggio",
+        date: "2027-01-01",
+        excerpt: "Foto e documenti delle bande della Lunigiana, esposti al Calendimaggio e poi online."
+    },
+    {
+        slug: "giuseppe-clementi",
+        anniversario: true,
+        category: "storia",
+        draft: true,
+        title: "Giuseppe Clementi",
+        date: "2027-01-01",
+        excerpt: "Chi era il presidente a cui è intitolato l'ufficio della nuova sede, e perché."
+    },
+    {
+        slug: "odoardo-fantoni",
+        anniversario: true,
+        category: "storia",
+        draft: true,
+        title: "Il conte Odoardo Fantoni",
+        date: "2027-01-01",
+        excerpt: "Il fondatore dell'Accademia dei Filarmonici Dissonanti, a cui è intitolata la sala della musica antica."
+    },
+    {
+        slug: "alfio-mercadini",
+        anniversario: true,
+        category: "storia",
+        draft: true,
+        title: "Il maestro Alfio Mercadini",
+        date: "2027-01-01",
+        excerpt: "Il maestro che ricostruì la Filarmonica dopo il terremoto e le guerre, a cui è intitolata la sala dei fiati."
+    },
+    {
+        slug: "moncigoli",
+        category: "storia",
+        draft: true,
+        title: "La filarmonica di Moncigoli",
+        date: "2027-01-01",
+        excerpt: "Cento anni di musica a Moncigoli."
+    },
+    {
+        slug: "valle-del-lucido",
+        category: "storia",
+        draft: true,
+        title: "Le bande della valle del Lucido",
+        date: "2027-01-01",
+        excerpt: "Gassano, Vinca, Monzone ed Equi."
+    },
+    {
+        slug: "casola",
+        category: "storia",
+        draft: true,
+        title: "La banda di Casola",
+        date: "2027-01-01",
+        excerpt: "La banda di Casola in Lunigiana."
+    },
+    {
+        slug: "aulla",
+        category: "storia",
+        draft: true,
+        title: "Le bande di Aulla",
+        date: "2027-01-01",
+        excerpt: "La banda cittadina di Aulla e quelle delle frazioni: Albiano, Caprigliola, Olivola, Pallerone."
+    },
+    {
+        slug: "olivola",
+        category: "storia",
+        draft: true,
+        title: "La banda di Olivola",
+        date: "2027-01-01",
+        excerpt: "La banda di Olivola, dal 1980."
+    },
+    {
+        slug: "pallerone",
+        category: "storia",
+        draft: true,
+        title: "La banda di Pallerone",
+        date: "2027-01-01",
+        excerpt: "La banda di Pallerone."
+    },
+    {
+        slug: "licciana",
+        category: "storia",
+        draft: true,
+        title: "La banda di Licciana",
+        date: "2027-01-01",
+        excerpt: "La banda di Licciana Nardi, 1898-1929."
     }
 ];
 

@@ -8,7 +8,11 @@
 // (questi ultimi due senza dati da dichiarare: nessun contributo mai ricevuto). Trasparenza non è
 // in menu ma resta raggiungibile (es. dal footer): la pagina ha comunque contenuto reale (dati
 // dell'ente, link a privacy/cookie). Da riallargare quando il resto è pronto.
+import { anniversario } from "$lib/anniversario";
+
 export const navItems = [
+    // Nel 2027 la pagina del 250° è la prima voce; dal 2028 esce dal menu e resta raggiungibile da Associazione
+    ...(anniversario ? [{ title: "250 anni", href: "/250" }] : []),
     { title: "Associazione", href: "/associazione" },
     // Dal 1/11/2026: chi vuole suonare passa dalle formazioni, che hanno la sezione «Suona con noi» con il link all'iscrizione
     { title: "Formazioni", href: "/formazioni" },

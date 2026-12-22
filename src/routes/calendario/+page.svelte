@@ -5,6 +5,7 @@
     import TimelineSections from "$lib/components/TimelineSections.svelte";
     import { hasNotEnded } from "$lib/events";
     import { organization } from "$lib/organization";
+    import { anniversario } from "$lib/anniversario";
     import type { PageProps } from "./$types";
 
     let { data }: PageProps = $props();
@@ -19,6 +20,9 @@
     const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
     let ios = $state(false);
 
+    // Il 250° (21/12/2026: nessuna pagina apposita, gli eventi stanno qui): titolo in ottone, il colore delle edizioni
+    // speciali (lista unica 3.16), e la frase d'apertura che ricorda l'anniversario
+
     onMount(() => {
         now = new Date();
         ios = isIos();
@@ -31,8 +35,11 @@
 </svelte:head>
 
 <header>
-    <h1>Calendario</h1>
-    <p>I prossimi concerti e le altre attività pubbliche della Filarmonica Alessandro Stradella di Fivizzano.</p>
+    <h1 class:anniversario>Calendario</h1>
+    <p>
+        I prossimi concerti e le altre attività pubbliche della Filarmonica Alessandro Stradella di Fivizzano{#if anniversario}, che nel 2027
+            compie 250 anni{/if}.
+    </p>
     <p><a href={ios ? webcal : google}>Segui il calendario</a></p>
     <!-- Senza eventi l'avviso sta nell'intestazione: niente testo sciolto nella pagina -->
     {#if events.length === 0}
@@ -64,3 +71,9 @@
         <a href="/contatti/ingaggi">ecco come chiederci un ingaggio</a>.
     </p>
 </section>
+
+<style>
+    .anniversario {
+        color: var(--color-ottone);
+    }
+</style>

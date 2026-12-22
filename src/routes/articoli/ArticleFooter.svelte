@@ -3,6 +3,8 @@
     import type { Snippet } from "svelte";
     import CopyValue from "$lib/components/CopyValue.svelte";
     import { organization } from "$lib/organization";
+    import { anniversario } from "$lib/anniversario";
+    import Fascia250 from "$lib/components/Fascia250.svelte";
 
     /*
      * La fine di ogni nostro articolo: subito dopo il testo, dove chi ha finito di leggere le vede, come citarlo (solo la storia, che ha le fonti)
@@ -36,3 +38,8 @@
 {@render children?.()}
 
 <p class="rimando"><a href="/articoli">Articoli</a></p>
+
+<!-- Negli articoli del 250°, nel 2027: la fascia «Diventa amico», per ultima -->
+{#if anniversario && article.anniversario}
+    <Fascia250 />
+{/if}
