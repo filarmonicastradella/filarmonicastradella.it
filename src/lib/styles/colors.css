@@ -60,6 +60,30 @@
     }
 }
 
+/*
+ * Edizioni speciali (il 250°, +layout.svelte): un tema a sé. In tutta la pagina la tavolozza passa dal bordeaux all'ottone, e i
+ * ruoli, la selezione e il piè di pagina la seguono da soli. Sulla carta l'ottone vero non si legge (2,8:1): lì è più scuro.
+ */
+:root:has(main[data-special]) {
+    --color-bordeaux: #896730; /* 4,6:1 sulla carta */
+    --color-bordeaux-notte: #4a3615;
+    --color-cipria: #eadfc8;
+    --color-rosa-velluto: var(--color-ottone); /* 5,4:1 sull'inchiostro */
+    /* I grigi, che tendono al rosa, tendono all'ottone */
+    --color-pietra: #6b6455;
+    --color-nebbia: #b9b1a1;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:has(main[data-special]) {
+        --bg-inverse: var(--bg-raised); /* piè di pagina: steso su un fondo grande l'ottone scuro diventa marrone */
+    }
+}
+
+main[data-special] > header > h1 {
+    color: var(--accent);
+}
+
 /* Il piè di pagina è una superficie scura fissa: i ruoli dei colori si adattano da soli */
 body > div > footer {
     --bg: var(--bg-inverse);

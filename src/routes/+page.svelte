@@ -1,7 +1,6 @@
 <script lang="ts">
     import Hero from "./Hero.svelte";
     import UpcomingEvents from "./UpcomingEvents.svelte";
-    import { anniversario } from "$lib/anniversario";
     import Gallery from "./Gallery.svelte";
     import ArticleCard from "$lib/components/ArticleCard.svelte";
     import { articleKey, articles } from "$lib/articles";
@@ -95,15 +94,6 @@
 <Hero />
 
 <UpcomingEvents events={data.events} />
-
-<!-- Nel 2027 il 250° in primo piano, subito dopo gli appuntamenti; dal 2028 sparisce da solo -->
-{#if anniversario}
-    <section>
-        <h2>250 anni</h2>
-        <p>Nel 2027 la Filarmonica compie 250 anni.</p>
-        <p class="rimando"><a href="/250">250 anni</a></p>
-    </section>
-{/if}
 
 <section>
     <h2>Chi siamo</h2>

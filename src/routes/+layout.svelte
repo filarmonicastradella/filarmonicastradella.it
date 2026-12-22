@@ -26,6 +26,9 @@
 
     let { children } = $props();
 
+    // Le pagine del 250° (/250, /sostienici/250-amici e il ringraziamento): il colore di marca di tutta la pagina è l'ottone (colors.css)
+    const special = $derived(/\/250(-|$)/.test(page.route.id ?? ""));
+
     const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     // Dopo il primo cambio di pagina le comparse della prima apertura (le corde delle intestazioni) non si ripetono
@@ -83,7 +86,7 @@
 <SiteHeader />
 
 <!-- Con il menu aperto il resto della pagina, coperto dal pannello, non si raggiunge con la tastiera -->
-<main id="contenuto" inert={menu.open} data-navigated={navigated || undefined}>
+<main id="contenuto" inert={menu.open} data-navigated={navigated || undefined} data-special={special || undefined}>
     {@render children()}
 </main>
 <SiteFooter inert={menu.open} />

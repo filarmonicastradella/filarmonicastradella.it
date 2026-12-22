@@ -64,8 +64,8 @@
 <p class="rimando"><a href="/sostienici">Sostienici</a></p>
 
 <style>
-    /* Pagina del 250°: titolo in ottone, il colore delle edizioni speciali (lista unica 3.16), come il Calendario nel 2027 */
-    h1 {
-        color: var(--color-ottone);
+    /* Il numero accanto al nome, non a metà tabella */
+    th:first-child {
+        inline-size: var(--space-9);
     }
 </style>

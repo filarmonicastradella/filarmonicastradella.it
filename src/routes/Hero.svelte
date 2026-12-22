@@ -13,6 +13,7 @@
     import cover from "$lib/assets/imgs/bicentenario-1987.jpg?enhanced&w=1557;1280;960;640";
     // Anteprima sfocata della copertina, visibile subito mentre la foto si carica
     import coverPlaceholder from "$lib/assets/imgs/bicentenario-1987.jpg?w=24&blur=2&format=webp&inline";
+    import { anniversario } from "$lib/anniversario";
     import { organization } from "$lib/organization";
 </script>
 
@@ -22,6 +23,10 @@
 -->
 <!-- SOSPESA, la posizione della foto di Stradella Facendo: style:--cover-position="center 35%" -->
 <header style:--cover-placeholder="url({coverPlaceholder})">
+    <!-- La fascia del 250°, sul bordo inferiore della foto: porta a /250; dal 2028 sparisce da sola -->
+    {#if anniversario}
+        <div class="rimando anniversario"><a href="/250">250 anni di Filarmonica</a></div>
+    {/if}
     <hgroup>
         <p>Fivizzano · dal 1777</p>
         <h1>Filarmonica <span>Alessandro <em>Stradella</em></span></h1>
@@ -46,7 +51,7 @@
         display: grid;
         /* Una colonna larga quanto lo schermo, mai quanto il titolo: con i caratteri molto grandi il titolo va a capo */
         grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: minmax(12rem, 1fr) auto auto;
+        grid-template-rows: minmax(12rem, 1fr) auto auto auto; /* foto, fascia del 250° (senza, è alta zero), titolo, pulsante */
         min-block-size: calc(100svh - var(--header-height));
         box-sizing: border-box;
         padding-block-start: 0;
@@ -66,7 +71,7 @@
     header::after {
         position: relative;
         inset: auto;
-        grid-row: 2 / -1;
+        grid-row: 3 / -1;
         grid-column: 1;
         justify-self: end;
         margin-inline-end: calc(var(--page-inline) - var(--pad));
@@ -87,12 +92,33 @@
 
     /* Righe esplicite: le corde stanno nelle stesse celle, e la griglia altrimenti sposterebbe il testo */
     hgroup {
-        grid-area: 2 / 1;
+        grid-area: 3 / 1;
         margin-block-start: var(--space-7);
     }
 
     header > p {
-        grid-area: 3 / 1;
+        grid-area: 4 / 1;
+    }
+
+    /*
+     * La fascia del 250°: ottone (solo edizioni speciali, docs/DESIGN.md) da bordo a bordo, tutta cliccabile. Testo in
+     * inchiostro nei due temi: la carta sull'ottone non si leggerebbe.
+     */
+    .anniversario {
+        --focus-ring: var(--color-inchiostro);
+        grid-area: 2 / 1;
+        margin: 0;
+        background-color: var(--color-ottone);
+    }
+
+    .anniversario a {
+        display: flex;
+        padding: var(--space-3) var(--page-inline);
+        color: var(--color-inchiostro);
+        /* Come un titolo, non come gli altri rimandi; cifre alte: lo zero minuscolo del Garamond sembra una «o» */
+        font: var(--fw-heading) var(--fs-h3) / var(--lh-snug) var(--font-display);
+        font-variant-numeric: lining-nums;
+        outline-offset: calc(var(--space-1) * -1);
     }
 
     hgroup > * {

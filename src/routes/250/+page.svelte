@@ -9,7 +9,7 @@
 
     // Pagina del 250° (decisa con Leonardo il 21/12/2026): corta, sullo schema delle formazioni. Ordine: che cosa
     // facciamo (appuntamenti, articoli), poi la richiesta (Diventa amico). Un blocco compare solo se ha contenuto.
-    // Dal 2028: esce dal menu (navigation.js), i verbi al passato, gli appuntamenti si tolgono.
+    // Ci porta la fascia in ottone della home, non il menu. Dal 2028: la fascia sparisce da sola, i verbi al passato, gli appuntamenti si tolgono.
     const MAX_EVENTS = 3;
     const MAX_ARTICLES = 3;
 
@@ -24,7 +24,7 @@
 </script>
 
 <svelte:head>
-    <title>250 anni — Filarmonica Stradella</title>
+    <title>250 anni di Filarmonica — Filarmonica Stradella</title>
     <meta
         name="description"
         content="Nel 2027 la Filarmonica Alessandro Stradella di Fivizzano compie 250 anni: gli appuntamenti, gli articoli e come festeggiare insieme."
@@ -32,9 +32,9 @@
 </svelte:head>
 
 <header>
-    <h1>250 anni</h1>
+    <h1>250 anni di Filarmonica</h1>
     <p>
-        Tutto comincia nel 1777, con l'Accademia dei Filarmonici Dissonanti. Nel 2027 la Filarmonica compie 250 anni.
+        Tutto comincia nel 1777, con l'Accademia dei Filarmonici Dissonanti.
     </p>
 </header>
 
@@ -66,10 +66,9 @@
 
 <Fascia250 />
 
-
 <style>
-    /* Il titolo in ottone, come il calendario nel 2027 (DESIGN.md: l'ottone è delle edizioni speciali) */
+    /* Cifre alte: lo zero minuscolo del Garamond sembra una «o» */
     h1 {
-        color: var(--color-ottone);
+        font-variant-numeric: lining-nums;
     }
 </style>

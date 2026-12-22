@@ -40,7 +40,7 @@
         <dt>Messaggi</dt>
         <dd>
             Se ci scrivi per email o con il modulo di contatto, anche per chiederci di suonare a un evento, usiamo i dati che ci dai (nome, indirizzo
-            email, telefono, motivo, per gli eventi occasione, data e luogo, per le segnalazioni sul sito la pagina, il dispositivo e il browser, testo del messaggio) solo per risponderti: per email, con una telefonata,
+            email, telefono, motivo, per gli eventi occasione, data e luogo, per suonare con noi strumento, livello e formazione, per le segnalazioni sul sito la pagina, il dispositivo e il browser, testo del messaggio) solo per risponderti: per email, con una telefonata,
             un SMS o un messaggio WhatsApp. Base giuridica: la tua richiesta (art. 6.1.b).
         </dd>
         <dt>Foto e video</dt>
@@ -98,16 +98,18 @@
         <dd>ospita il sito.</dd>
         <dt>formsubmit.co</dt>
         <dd>inoltra via email all'associazione i dati dei moduli di contatto e di iscrizione.</dd>
+        <dt>Google</dt>
+        <dd>gestisce la posta dell'associazione: riceve le email che ci scrivi e i dati dei moduli, allegati compresi.</dd>
         <dt>Stripe</dt>
         <dd>gestisce i pagamenti delle donazioni online, con i dati della carta, come titolare autonomo per gli obblighi antiriciclaggio e antifrode.</dd>
         <dt>Instagram</dt>
-        <dd>forniscono le foto della galleria, che il sito copia quando viene preparato: il tuo browser non si collega ai loro server, se non quando apri un post su Instagram.</dd>
+        <dd>fornisce le foto della galleria, che il sito copia quando viene preparato: il tuo browser non si collega ai suoi server, se non quando apri un post su Instagram.</dd>
     </dl>
     <p>
         Se ti rispondiamo con WhatsApp, il tuo numero e i messaggi passano anche dai server di WhatsApp (Meta), secondo le sue condizioni.
     </p>
     <p>
-        Il sito legge il calendario degli eventi da Google mentre viene preparato, non durante la tua visita: Google non riceve i tuoi dati. I dati
+        Il sito legge il calendario degli eventi da Google mentre viene preparato, non durante la tua visita: guardare il calendario non manda dati a Google. I dati
         non vengono venduti né diffusi, salvo i nomi pubblicati sul sito con il consenso di chi li porta.
     </p>
     <!-- SEGNAPOSTO: verificare per ciascun fornitore la sede e la base del trasferimento. -->
