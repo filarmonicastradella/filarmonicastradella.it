@@ -5,7 +5,7 @@
     import PostalAddress from "$lib/components/PostalAddress.svelte";
     import { share } from "$lib/share";
     import { isIos } from "$lib/device";
-    import { eventAddress, eventDate, eventPlace, eventTime, eventWhen, googleCalendarHref, hasNotEnded, postalAddress } from "$lib/events";
+    import { eventAddress, eventDate, eventPlace, eventTime, eventType, eventWhen, googleCalendarHref, hasNotEnded, postalAddress } from "$lib/events";
     import { faq } from "$lib/faq";
     import { organization, titleSuffix } from "$lib/organization";
     import type { PageProps } from "./$types";
@@ -71,7 +71,7 @@
     Ogni informazione una volta sola (docs/DESIGN.md): la data in occhiello e il titolo nell'intestazione, ora e
     luogo per esteso in "Quando e dove". I microdati dell'evento collegano, con "itemref", la sezione sotto.
 -->
-<header itemscope itemtype="https://schema.org/Event" itemid="{organization.url}/calendario/{event.slug}#evento" itemref="evento-dettagli">
+<header itemscope itemtype="https://schema.org/{eventType(event)}" itemid="{organization.url}/calendario/{event.slug}#evento" itemref="evento-dettagli">
     <p><time itemprop="startDate" datetime={event.start}>{date}</time></p>
     <!-- Per i motori di ricerca: l'indirizzo della pagina e, come nella scheda, stato, organizzatore, chi suona, immagine, ingresso -->
     <link itemprop="url" href="{organization.url}/calendario/{event.slug}" />

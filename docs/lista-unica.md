@@ -161,7 +161,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 6.1 **D** — Foto della hero su telefono: `sizes` a 160vw, da misurare su telefoni veri. (R3.9, T)
 - [ ] 6.2 **F** — Pagine figlie con un solo link interno: missione, musicisti, rassegna stampa. (R3.24)
 - [ ] 6.3 **D** — Articoli: `dateModified` e `url` dell'autore. (R3b.9)
-- [ ] 6.4 **D** — Sottotipi di evento: `MusicEvent`, `ExhibitionEvent`. (R3b.16)
+- [x] 6.4 **D** — Sottotipi di evento: `MusicEvent`, `ExhibitionEvent`. (R3b.16) *Fatto il 22/12/2026: `MusicEvent` quando c'è una nostra formazione (hashtag) o un ospite che suona, altrimenti `Event` (`eventType` in `events.ts`).*
 - [ ] 6.6 **D** — Rassegna stampa come `NewsArticle` di testi altrui. (R3.20, R3b.15)
 - [ ] 6.7 **F** — Dettagli dell'ente: URL della home con la barra, `contactPoint`, `areaServed`; breadcrumb «Home» da ricontrollare. (R3b.13, R3b.14, R3.16)
 - [ ] 6.8 **D** — Sicurezza: CSP come `<meta>`; il resto richiederebbe un CDN, come la cache. (R3.21, R3.22)

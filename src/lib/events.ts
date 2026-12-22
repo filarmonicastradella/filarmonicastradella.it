@@ -120,3 +120,7 @@ export const googleCalendarHref = (event: EventItem, url: string) => {
     });
     return `https://calendar.google.com/calendar/render?${params}`;
 };
+
+// Il tipo per i motori di ricerca (dal 22/12/2026): un concerto, con una nostra formazione o un ospite che suona, è un MusicEvent;
+// il resto (una mostra, un incontro) resta Event
+export const eventType = (event: EventItem) => (event.ensembles.length > 0 || event.guests.length > 0 ? "MusicEvent" : "Event");
