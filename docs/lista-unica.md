@@ -19,9 +19,9 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 
 ## 1. Fuori dal sito
 
-- [ ] 1.0 **D** — **Eventi interni in home e in calendario**: «Prove Ensemble Lunilicei — Evento creato automaticamente dal sondaggio» è pubblico, perché il sito legge tutto il calendario Google senza filtri. Calendario pubblico separato, o filtro in `calendar.ts`; e titoli degli eventi con la maiuscola solo all'inizio. Le proposte di design del 7/11 sono in `docs/analisi-design-2026-11-07.md`. (A1, 7/11/2026)
+- [x] 1.0 **D** — **Eventi interni in home e in calendario**: «Prove Ensemble Lunilicei — Evento creato automaticamente dal sondaggio» è pubblico, perché il sito legge tutto il calendario Google senza filtri. Calendario pubblico separato, o filtro in `calendar.ts`; e titoli degli eventi con la maiuscola solo all'inizio. Le proposte di design del 7/11 sono in `docs/analisi-design-2026-11-07.md`. (A1, 7/11/2026) *Fatto: il filtro in `calendar.ts` toglie le prove e gli eventi dei sondaggi (dal 7/11/2026).*
 - [ ] 1.1 **F** — **FormSubmit: finché le caselle non sono attivate i messaggi dei moduli si perdono.** È la voce più urgente della lista. Poi sostituire gli indirizzi con gli alias. (T, R3.23)
-- [ ] 1.2 **F** — Certificato per `www`: chi arriva da `https://www.` vede un errore di sicurezza. (R3.1, T)
+- [ ] 1.2 **F** — Certificato per `www`: chi arriva da `https://www.` vede un errore di sicurezza. (R3.1, T) *Causa verificata il 22/12/2026: su Register.it il CNAME di `www` punta a `filarmonicastradella.it.`; GitHub fa il certificato per `www` solo se punta a `filarmonicastradella.github.io.`. Cambiare il CNAME, poi in GitHub Pages togliere e rimettere il dominio per rifare il certificato. Serve il login di Leonardo su Register.it in Chrome (password nel profilo Firefox della Filarmonica).*
 - [ ] 1.3 **F** — PayPal: manca l'ID vero del pulsante di donazione. (T)
 - [ ] 1.5 **F** — Google Calendar, i testi degli eventi: maiuscole nei titoli, «Bandistica», il «voi» di «Aspettate di sentire il bis», la biblioteca scritta in due modi, autori per esteso. (R5, T)
 - [ ] 1.6 **D** — Google Calendar: le «feste patronali» nella descrizione della mostra vanno bene? (R5, T)
@@ -43,7 +43,7 @@ Tutto quello che è emerso dalle analisi, una voce per problema, per affrontarli
 - [ ] 2.5 **F** — Modulo di iscrizione: manca come e quando versare la quota. (T)
 - [ ] 2.6 **D** — Iscrizione: avviso se si esce dal modulo a metà? (R2b.14, T)
 - [ ] 2.7 **D** — Email nei moduli: `type="email"` accetta domini senza punto. Serve un `pattern`? (PC7)
-- [ ] 2.8 **D** — Indirizzi degli eventi con l'id di Google Calendar: meglio data e titolo? Va deciso con 2.1. (R3.25)
+- [x] 2.8 **D** — Indirizzi degli eventi con l'id di Google Calendar: meglio data e titolo? Va deciso con 2.1. (R3.25) *Fatto il 22/12/2026: `/calendario/<titolo>-<data>`, il vecchio indirizzo rimanda al nuovo.*
 - [ ] 2.9 **D** — Pagine disattivate, in che ordine riattivarle: `support/volunteer` ha priorità alta; poi associazione, trasparenza, media, `faq`. (T)
 - [ ] 2.10 **F** — Documenti dell'associazione: visualizzazione unica in Markdown, tranne lo statuto. (T, AGENTS)
 - [ ] 2.11 **F** — Pagine future (interviste, riconoscimenti): nascono come articoli, con le fonti. (T, S)
