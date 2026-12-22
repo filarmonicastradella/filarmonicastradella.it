@@ -2,7 +2,6 @@ import { getEvents } from "$lib/server/calendar";
 import { articleModified, gitDates, latest } from "$lib/server/git";
 import { ensembles } from "$lib/ensembles";
 import { activeCategories, articles } from "$lib/articles";
-import { galleryPosts, slidePath } from "$lib/gallery";
 import { organization } from "$lib/organization";
 import type { RequestHandler } from "./$types";
 
@@ -48,10 +47,8 @@ export const GET: RequestHandler = async () => {
         lastmod.set(`/formazioni/${slug}`, latest(git.get(`src/lib/content/ensembles/${slug}.md`), git.get("src/routes/formazioni/[slug]/+page.svelte"), ...playing));
     }
 
-    // Le pagine delle foto e dei video di Foto e video, con la data del post (dal 12/11/2026). Instagram scrive il fuso
-    // senza i due punti (+0000), che la sitemap non accetta (Search Console, «Data non valida», 28/11/2026): +00:00
-    for (const { slides } of galleryPosts)
-        for (const slide of slides) lastmod.set(slidePath(slide), slide.timestamp?.replace(/([+-]\d{2})(\d{2})$/, "$1:$2"));
+    // Le pagine delle singole foto e dei singoli video non ci sono (dal 22/12/2026): hanno solo la data e la didascalia,
+    // e Search Console le segnava come «Soft 404»; sono noindex, e le foto si trovano da Foto e video
 
     for (const path of ["/", "/calendario", "/calendario/archivio"]) lastmod.set(path, latest(lastmod.get(path), ...eventDates));
     lastmod.set("/", latest(lastmod.get("/"), articleDate(articles)));
