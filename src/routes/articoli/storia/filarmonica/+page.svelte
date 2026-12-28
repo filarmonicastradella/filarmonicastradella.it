@@ -1,6 +1,7 @@
 <script lang="ts">
     import type { PageProps } from "./$types";
     import ArticleHeader from "../../ArticleHeader.svelte";
+    import Cover from "$lib/components/Cover.svelte";
     import ArticleFooter from "../../ArticleFooter.svelte";
     // Foto della pagina, in più misure: il browser sceglie quella adatta alla colonna di testo (36rem) e allo schermo.
     import anni30Img from "$lib/assets/imgs/anni_30.jpeg?enhanced&w=400;640;800;1280;1600&quality=40";
@@ -22,13 +23,7 @@
     <p>
         La Filarmonica di Fivizzano nacque nel Settecento come accademia di musica. Nell'Ottocento ebbe un'orchestra, una banda e maestri di professione, e nel <time datetime="1872">1872</time> la statistica del Regno la contava tra le quattro accademie filarmoniche italiane nate prima del <time datetime="1800">1800</time> e ancora attive, con quelle di Roma, Bologna e Alba<sup><a href="#fonte-7" role="doc-noteref" id="rimando-7a" aria-label="Fonte 7">7</a></sup>. Questa è la sua storia, raccontata con i documenti.
     </p>
-    <enhanced:img
-        src={anni30Img}
-        alt="I musicisti della Filarmonica negli anni Trenta, in posa con i loro strumenti"
-        sizes="100vw"
-        fetchpriority="high"
-        itemprop="image"
-    />
+    <Cover picture={anni30Img} alt="I musicisti della Filarmonica negli anni Trenta, in posa con i loro strumenti" caption="Anni Trenta" credit="Biblioteca civica Abate E. Gerini, Fivizzano" />
 </ArticleHeader>
 
 {@html data.body}

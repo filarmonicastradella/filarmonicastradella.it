@@ -10,6 +10,7 @@ order: 1
 cover:
     alt: "Stradella Facendo in concerto nel Museo di San Giovanni degli Agostiniani a Fivizzano: chi dirige davanti, flauti, clarinetti, sassofoni e ottoni"
     credit: Eleonora Rocchi
+    caption: "Museo di San Giovanni degli Agostiniani, Fivizzano"
     position: center 35%
 lineup:
     - name: Legni

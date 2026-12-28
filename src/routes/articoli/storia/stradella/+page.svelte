@@ -1,6 +1,7 @@
 <script lang="ts">
     import type { PageProps } from "./$types";
     import ArticleHeader from "../../ArticleHeader.svelte";
+    import Cover from "$lib/components/Cover.svelte";
     import ArticleFooter from "../../ArticleFooter.svelte";
     // Copertina: il frontespizio della Serenata a 3, in più misure, e la sua anteprima sfocata
     import serenataImg from "$lib/assets/imgs/serenata-stradella.jpg?enhanced&w=400;640;800;1280;1600&quality=40";
@@ -24,13 +25,7 @@
     <p>
         La famiglia di Alessandro Stradella era di Fivizzano. Per più di un secolo gli Stradella furono medici, giuristi, notai e uomini di Chiesa del paese. Da qui partì il ramo del compositore, che nacque a Bologna. Per questo la Filarmonica porta il suo nome.
     </p>
-    <enhanced:img
-        src={serenataImg}
-        alt="Frontespizio manoscritto della «Serenata a 3 con stromenti del Sig.r Alessandro Stradella», copia del Settecento"
-        sizes="100vw"
-        fetchpriority="high"
-        itemprop="image"
-    />
+    <Cover picture={serenataImg} alt="Frontespizio manoscritto della «Serenata a 3 con stromenti del Sig.r Alessandro Stradella», copia del Settecento" caption="Serenata a 3, copia del Settecento" credit="Bibliothèque nationale de France" />
 </ArticleHeader>
 
 {@html data.body}

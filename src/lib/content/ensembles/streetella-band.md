@@ -11,6 +11,7 @@ order: 2
 cover:
     alt: "Musicisti della Streetella Band in posa davanti a una parete gialla, con il cappello di Babbo Natale: trombe, corno, clarinetto e flauto"
     credit: Filarmonica Alessandro Stradella
+    caption: "Prove per Sapori di Natale, 2026"
     position: center 40%
 lineup:
     - name: Legni

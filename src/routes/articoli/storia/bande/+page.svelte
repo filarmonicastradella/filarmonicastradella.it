@@ -1,5 +1,6 @@
 <script lang="ts">
     import ArticleHeader from "../../ArticleHeader.svelte";
+    import Cover from "$lib/components/Cover.svelte";
     import ArticleFooter from "../../ArticleFooter.svelte";
     import type { PageProps } from "./$types";
     // Copertina: la Filarmonica di Pallerone al Cerreto, estate 1948 (dal libro «In Aulla» di M. De Toffol Sebastiani), in più misure, e la sua anteprima sfocata
@@ -22,13 +23,7 @@
 <ArticleHeader article={data.article} style="--cover-placeholder: url({pallerone1948Placeholder}); --cover-position: center 35%">
 <p>Nel settembre 1847 il comandante della provincia, a Sarzana, chiede che gli amici di Pontremoli e di Fivizzano non arrivino alla festa per le riforme «con bande musicali».<sup><a href="#fonte-1" role="doc-noteref" id="rimando-1a" aria-label="Fonte 1">1</a></sup> Il 12 settembre, a Fivizzano, «suonava la banda civica».<sup><a href="#fonte-2" role="doc-noteref" id="rimando-2a" aria-label="Fonte 2">2</a></sup></p>
 <p>Non è la più antica: a Fivizzano una banda suona già nel 1802. Dall'Ottocento a oggi le fonti le trovano in una ventina di paesi, da Pontremoli a Casola, da Bagnone a Fosdinovo. Alcune suonano ancora e raccontano da sé la propria storia; di molte restano poche righe in un giornale, un elenco, una fotografia.</p>
-    <enhanced:img
-        src={pallerone1948}
-        alt="La Filarmonica «Santa Cecilia» di Pallerone al Cerreto, nell'estate del 1948: una decina di giovani suonatori in posa sul prato, uno con il tamburo, altri con le trombe e un basso tuba, due seduti davanti; qualcuno ride, qualcuno fuma."
-        sizes="100vw"
-        fetchpriority="high"
-        itemprop="image"
-    />
+    <Cover picture={pallerone1948} alt="La Filarmonica «Santa Cecilia» di Pallerone al Cerreto, nell'estate del 1948: una decina di giovani suonatori in posa sul prato, uno con il tamburo, altri con le trombe e un basso tuba, due seduti davanti; qualcuno ride, qualcuno fuma." caption="Filarmonica di Pallerone al Cerreto, 1948" credit="Melania De Toffol Sebastiani, «In Aulla»" />
 </ArticleHeader>
 
 {@html data.body}

@@ -8,8 +8,9 @@ occasions: ["Rievocazione storica", "Concerto, rassegna o festival", "Convegno o
 founded: 2026
 order: 4
 cover:
-    alt: "Il diploma settecentesco dell'Accademia de' Filarmonici Dissonanti: in basso la veduta di Fivizzano tra un violino e una chitarra, sul cartiglio il motto «Le dissonanze in un accordo solo»"
-    credit: Newberry Library, Chicago (pubblico dominio)
+    alt: "Il diploma settecentesco dell'Accademia de' Filarmonici Dissonanti: in basso la veduta di Fivizzano tra un liuto e un violino, sul cartiglio il motto «Le dissonanze in un accordo solo»"
+    credit: Newberry Library, Chicago # pubblico dominio
+    caption: "Diploma dei Filarmonici Dissonanti, Settecento"
     position: center bottom
 lineup:
     - name: Fiati

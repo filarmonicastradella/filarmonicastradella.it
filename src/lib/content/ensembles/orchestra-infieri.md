@@ -12,6 +12,7 @@ order: 3
 cover:
     alt: "L'Orchestra Infieri in concerto all'aperto: chi dirige a sinistra, violini, viola e contrabbasso davanti, il coro in piedi dietro"
     credit: Filarmonica Alessandro Stradella
+    caption: "Vibes '900, 2026"
     position: center 40%
 lineup:
     - name: Archi

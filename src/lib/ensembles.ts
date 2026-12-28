@@ -22,8 +22,10 @@ interface EnsembleMetadata {
     /** La foto di copertina (il file è in src/lib/assets/imgs/ensembles/, con lo slug come nome) */
     cover?: {
         alt: string;
-        /** Chi l'ha scattata: chi ha i diritti, non mostrato in pagina */
+        /** Chi l'ha scattata o da dove viene: nella didascalia, se non siamo noi (Cover.svelte) */
         credit: string;
+        /** Il contesto della foto, nella didascalia: che cosa mostra e quando, se non è ovvio */
+        caption?: string;
         /** Il punto da tenere quando la fascia taglia la foto (object-position), di base il centro */
         position?: string;
     };

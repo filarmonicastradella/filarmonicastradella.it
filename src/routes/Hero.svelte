@@ -5,7 +5,7 @@
     // da qui i 160vw di "sizes", altrimenti il browser sceglie una versione larga quanto lo schermo e la ingrandisce.
     // Più larghezze delle due predefinite (metà e intera): con solo 1024 e 2048 un telefono scaricava sempre la 2048.
     // SOSPESA finché non ci sono i consensi alle immagini di chi suona oggi (modulo dei consensi); al suo posto la foto
-    // d'archivio del concerto per i duecento anni, nel 1987 (scansione raddrizzata di 1,7° e rifilata). Per tornare
+    // d'archivio del concerto del 1987, «duecento anni e un po'» come dice lo striscione (in realtà 210) (scansione raddrizzata di 1,7° e rifilata). Per tornare
     // indietro: togliere il commento a queste due righe, all'alt e alla posizione, e cancellare le due righe della
     // foto d'archivio.
     // import cover from "$lib/assets/imgs/ensembles/stradella-facendo.jpg?enhanced&w=2048;1600;1280;960;640";
@@ -14,6 +14,7 @@
     // Anteprima sfocata della copertina, visibile subito mentre la foto si carica
     import coverPlaceholder from "$lib/assets/imgs/bicentenario-1987.jpg?w=24&blur=2&format=webp&inline";
     import { anniversario } from "$lib/anniversario";
+    import Cover from "$lib/components/Cover.svelte";
     import { organization } from "$lib/organization";
 </script>
 
@@ -34,11 +35,14 @@
         <p>{organization.motto}</p>
     </hgroup>
     <p><a href="/contatti/scrivi?motivo=ingaggio">Chiedi un ingaggio</a></p>
-    <enhanced:img
-        src={cover}
-        alt="La Filarmonica in concerto di sera su un palco in piazza nel 1987, sotto lo striscione «Società Filarmonica Fivizzano, 1777-1987, duecento anni e un po'»"
+    <!-- La foto è d'archivio: senza la didascalia sembrerebbe la Filarmonica di oggi -->
+    <Cover
+        picture={cover}
+        alt="La Filarmonica in concerto di sera su un palco in piazza, sotto lo striscione «Società Filarmonica Fivizzano, 1777-1987, duecento anni e un po'»"
+        caption="Duecento anni e un po', 1987"
+        credit="Armando Novelli"
         sizes="(orientation: portrait) 160vw, 100vw"
-        fetchpriority="high"
+        itemprop={null}
     />
 </header>
 
@@ -77,15 +81,15 @@
         margin-inline-end: calc(var(--page-inline) - var(--pad));
     }
 
-    header > :global(picture) {
+    header > :global(figure) {
         position: relative;
-        grid-row: 1;
+        grid-area: 1 / 1;
         inset: auto;
         block-size: auto;
     }
 
     /* Fuori dal flusso, così non è la foto a decidere l'altezza della riga */
-    header > :global(picture) > :global(img) {
+    header > :global(figure) :global(img) {
         position: absolute;
         inset: 0;
     }
@@ -191,7 +195,7 @@
         }
     }
 
-    header > :global(picture) {
+    header > :global(figure) {
         animation: dissolvenza var(--duration-entrance) var(--ease) both;
     }
 

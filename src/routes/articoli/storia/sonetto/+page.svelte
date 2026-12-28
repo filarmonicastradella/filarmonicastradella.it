@@ -1,6 +1,7 @@
 <script lang="ts">
     import { findArticle } from "$lib/articles";
     import ArticleHeader from "../../ArticleHeader.svelte";
+    import Cover from "$lib/components/Cover.svelte";
     import ArticleFooter from "../../ArticleFooter.svelte";
     // Il fregio inciso del foglio, ricalcato da una scansione e reso in PNG: un solo tratto, nessuna fotografia.
     import puttoImg from "$lib/assets/imgs/putto-sonetto.png?enhanced&w=256;512;768";
@@ -25,13 +26,7 @@
         Il 3 maggio 1789 l'Accademia dei Dissonanti, la Filarmonica di allora, festeggiò Santa Cecilia, patrona dei musicisti, con una messa di
         Giuseppe Sarti, e durante la festa distribuì un sonetto stampato per l'occasione. Quel foglio si è conservato.
     </p>
-    <enhanced:img
-        src={sonettoImg}
-        alt="Il foglio a stampa del 1789: «In occasione della solenne festività di Santa Cecilia vergine e martire», con il putto che suona la tromba e il sonetto dedicato a Carlo Emanuele Malaspina"
-        sizes="100vw"
-        fetchpriority="high"
-        itemprop="image"
-    />
+    <Cover picture={sonettoImg} alt="Il foglio a stampa del 1789: «In occasione della solenne festività di Santa Cecilia vergine e martire», con il putto che suona la tromba e il sonetto dedicato a Carlo Emanuele Malaspina" caption="Sonetto per Santa Cecilia, 1789" credit="Villa Fantoni, Noletta" />
 </ArticleHeader>
 
 <section>

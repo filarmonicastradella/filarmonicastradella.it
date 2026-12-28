@@ -127,6 +127,7 @@ Il movimento accompagna, non si esibisce.
 - **No:** foto di gruppo in fila, flash diretto, transenne e gazebo, scatti mossi o sgranati.
 - **Trattamento standard sui social:** duotone inchiostro e bordeaux. Bianco e nero quando la qualità è disomogenea. Colore pieno solo per foto professionali.
 - **Nel sito:** le immagini delle copertine, foto nuove e d'archivio, dipinti e documenti, restano ai loro colori naturali, senza filtri né velo: i colori d'epoca bastano a dire che una foto è d'archivio, e il velo la spegneva. Resta solo l'ombra leggera della carta sopra e sotto. Il duotone resta per i social. *(Dal 17/11/2026; dal 3/11 c'erano la desaturazione al 60% e il velo dal bordeaux notte all'inchiostro.)*
+- **Didascalia delle copertine** (dal 28/12/2026): ogni copertina ha la sua didascalia, in piccolo sulla foto in basso a destra, su un fondo d'inchiostro velato: prima il contesto (che cosa mostra e quando, se non è ovvio: «Duecento anni e un po', 1987»), poi, dopo una virgola, chi l'ha fatta o da dove viene. Le foto nostre non scrivono il credito: sul nostro sito è sottinteso. Compare con la foto, nella stessa dissolvenza, senza movimento.
 - Prevedere un servizio fotografico professionale all'anno.
 
 ## 10. Componenti

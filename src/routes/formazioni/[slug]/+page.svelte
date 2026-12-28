@@ -1,4 +1,5 @@
 <script lang="ts">
+    import Cover from "$lib/components/Cover.svelte";
     import { onMount } from "svelte";
     import ArticleCard from "$lib/components/ArticleCard.svelte";
     import EventCard from "$lib/components/EventCard.svelte";
@@ -60,7 +61,13 @@
         ><meta itemprop="name" content={seat.name} /><PostalAddress address={seat.address.join(", ").replace(/ \((\w+)\)$/, " $1")} /></span
     >
     {#if ensemble.coverImage && ensemble.cover}
-        <enhanced:img src={ensemble.coverImage.picture} alt={ensemble.cover.alt} sizes="100vw" fetchpriority="high" itemprop="image" />
+        <!-- Le foto nostre non hanno il credito in vista: sul nostro sito è sottinteso -->
+        <Cover
+            picture={ensemble.coverImage.picture}
+            alt={ensemble.cover.alt}
+            caption={ensemble.cover.caption}
+            credit={organization.name.startsWith(ensemble.cover.credit) ? undefined : ensemble.cover.credit}
+        />
     {:else}
         <link itemprop="image" href="{organization.url}/anteprima.jpg" />
     {/if}
