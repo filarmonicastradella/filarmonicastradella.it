@@ -29,6 +29,14 @@ export const press: PressItem[] = [
         ensembles: ["streetellaband"]
     },
     {
+        title: "La Filarmonica di Casola ha festeggiato Santa Cecilia",
+        date: "2026-12-03",
+        publisher: "Il Corriere Apuano",
+        author: "Corrado Leoni",
+        excerpt: "Alla festa di Santa Cecilia della Filarmonica di Casola, il presidente ricorda la collaborazione con la banda di Moncigoli e con la Filarmonica di Fivizzano.",
+        href: "https://www.ilcorriereapuano.it/2026/12/la-filarmonica-di-casola-ha-festeggiato-santa-cecilia-2/"
+    },
+    {
         title: "I «Sapori di Natale» entrano in scena. E i quartieri si esibiscono ai fornelli",
         date: "2026-12-02",
         publisher: "La Nazione",
