@@ -14,6 +14,23 @@ export interface PressItem {
 }
 
 export const press: PressItem[] = [
+    // SEGNAPOSTO: la data del post è da verificare (Facebook non la dà senza accesso; il post annuncia il concerto del 1° gennaio 2027)
+    {
+        title: "Concerto di Capodanno per i 250 anni della Filarmonica Alessandro Stradella",
+        date: "2026-12-28",
+        publisher: "Bollettino di Fivizzano",
+        excerpt: "L'annuncio del Concerto di Capodanno per i 250 anni della Filarmonica, il 1° gennaio 2027 nella Pieve di San Paolo di Vendaso.",
+        href: "https://www.facebook.com/permalink.php?story_fbid=pfbid0zAComjbTC7rKAH3v5bdgGvgb8K2f4DgNwUxBuqx6iKAMzLbhVCovWa63qnbCEWNEl&id=61589672907462"
+    },
+    {
+        title: "Successo per gli appuntamenti di «Sapori di Natale»",
+        date: "2026-12-10",
+        publisher: "Il Corriere Apuano",
+        author: "Riccardo Sordi",
+        excerpt: "Il bilancio di «Sapori di Natale» a Fivizzano: tra gli eventi, la street band «Alessandro Stradella» per le vie del centro storico.",
+        href: "https://www.ilcorriereapuano.it/2026/12/successo-per-gli-appuntamenti-di-sapori-di-natale/",
+        ensembles: ["streetellaband"]
+    },
     {
         title: "Concerto di Natale con l'Orchestra del liceo Palma",
         date: "2026-12-06",
