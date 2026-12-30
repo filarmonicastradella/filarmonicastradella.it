@@ -45,7 +45,7 @@
     <h2>Domande frequenti</h2>
     <details>
         <summary>Quanto si dona?</summary>
-        <p>Da 30 € in su. Per un importo più piccolo c'è l'<a href="/sostienici/dona">erogazione liberale</a>.</p>
+        <p>Da 20 € in su. Per un importo più piccolo c'è l'<a href="/sostienici/dona">erogazione liberale</a>.</p>
     </details>
     <details>
         <summary>Il mio nome sarà pubblico?</summary>
