@@ -15,6 +15,14 @@ export interface PressItem {
 
 export const press: PressItem[] = [
     {
+        title: "Archi, fiati e voci del coro: risuona la millenaria Pieve",
+        date: "2026-12-30",
+        publisher: "Il Tirreno",
+        author: "Marco Landini",
+        excerpt: "Il Concerto di Capodanno suona per un compleanno speciale: 250 anni della Filarmonica Alessandro Stradella.",
+        ensembles: ["orchestrainfieri"]
+    },
+    {
         title: "Al Campanone o Resistente è Capodanno",
         date: "2026-12-30",
         publisher: "Il Tirreno",
