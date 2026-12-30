@@ -66,7 +66,8 @@ export const press: PressItem[] = [
         title: "Il Circolo Fantoni 2022 fa il bilancio di fine anno",
         date: "2026-12-17",
         publisher: "La Nazione",
-        excerpt: "Il bilancio dell'anno del Circolo Giovanni Fantoni di Serricciolo; tra le attività, i corsi di strumento e di canto, in collaborazione con la Filarmonica."
+        excerpt: "Il bilancio dell'anno del Circolo Giovanni Fantoni di Serricciolo; tra le attività, i corsi di strumento e di canto, in collaborazione con la Filarmonica.",
+        href: "https://www.lanazione.it/massa-carrara/cronaca/il-circolo-fantoni-2022-94c77cdb"
     },
     {
         title: "Concerto di Natale con l'Orchestra del liceo Palma",
@@ -146,6 +147,27 @@ export const press: PressItem[] = [
         publisher: "Radio Elle",
         excerpt: "Un'intervista per presentare la Filarmonica, in video sul canale YouTube della radio.",
         href: "https://www.youtube.com/watch?v=STNhPYbBvh4"
+    },
+    {
+        title: "La biblioteca diffusa di Magliano apre con «Le libere donne» di Tobino",
+        date: "2026-03-06",
+        publisher: "La Nazione",
+        excerpt: "Il reading che inaugura gli incontri della biblioteca diffusa di Magliano, con la musica dal vivo di Carlo Del Nero e dei giovani Marta Viola, Elia Belloni e Leonardo Orietti Del Duca.",
+        href: "https://www.lanazione.it/massa-carrara/cronaca/la-biblioteca-diffusa-di-magliano-baa1f038"
+    },
+    {
+        title: "Le attività della «Biblioteca diffusa» di Magliano si aprono nel segno di Mario Tobino",
+        date: "2026-03-05",
+        publisher: "Città della Spezia",
+        excerpt: "L'8 marzo, nel borgo di Magliano, letture da «Le libere donne di Magliano» accompagnate dagli interventi musicali dal vivo.",
+        href: "https://www.cittadellaspezia.com/2026/03/05/le-attivita-della-biblioteca-diffusa-di-magliano-si-aprono-nel-segno-di-mario-tobino-643483"
+    },
+    {
+        title: "Lunigiana, a Magliano nasce la Biblioteca Diffusa",
+        date: "2026-03-04",
+        publisher: "La Voce Apuana",
+        excerpt: "Il primo appuntamento della biblioteca del progetto LeggerMENTE: un reading dedicato a Mario Tobino, con musica dal vivo.",
+        href: "https://www.voceapuana.com/attualita/2026/03/04/lunigiana-a-magliano-nasce-la-biblioteca-diffusa/98584"
     },
     {
         title: "La prima orchestra della Lunigiana. Stasera il debutto alla Pieve di Monti: «Obiettivo crescere e condividere»",
