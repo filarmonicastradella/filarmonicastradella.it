@@ -14,13 +14,21 @@ export interface PressItem {
 }
 
 export const press: PressItem[] = [
-    // SEGNAPOSTO: la data del post è da verificare (Facebook non la dà senza accesso; il post annuncia il concerto del 1° gennaio 2027)
     {
         title: "Concerto di Capodanno per i 250 anni della Filarmonica Alessandro Stradella",
-        date: "2026-12-28",
+        date: "2026-12-29",
         publisher: "Bollettino di Fivizzano",
         excerpt: "L'annuncio del Concerto di Capodanno per i 250 anni della Filarmonica, il 1° gennaio 2027 nella Pieve di San Paolo di Vendaso.",
         href: "https://www.facebook.com/permalink.php?story_fbid=pfbid0zAComjbTC7rKAH3v5bdgGvgb8K2f4DgNwUxBuqx6iKAMzLbhVCovWa63qnbCEWNEl&id=61589672907462"
+    },
+    {
+        title: "Alla Pieve di Vendaso il Concerto di Capodanno apre i 250 anni della Filarmonica Stradella",
+        date: "2026-12-28",
+        publisher: "La Gazzetta di Massa e Carrara",
+        author: "Sonia Cimoli",
+        excerpt: "Il 1º gennaio, con il Coro San Matio, il primo concerto dell'Orchestra Infieri, che riunisce archi e fiati.",
+        href: "https://www.lagazzettadimassaecarrara.net/fivizzano/alla-pieve-di-vendaso-il-concertodi-capodanno-apre-i-250-annidella-filarmonica-stradella",
+        ensembles: ["orchestrainfieri"]
     },
     {
         title: "Successo per gli appuntamenti di «Sapori di Natale»",
@@ -87,6 +95,13 @@ export const press: PressItem[] = [
         href: "https://www.lagazzettadimassaecarrara.net/lunigiana/la-filarmonica-alessandro-stradella-suona-adaulla-alla-vigilia-di-santa-cecilia"
     },
     // SEGNAPOSTO: la data del post è da verificare (dopo il primo concerto, «A tempo di vita», del 10 ottobre 2026)
+    {
+        title: "«Il coraggio di ricordare»: alla Fondazione Mario Tobino si presenta il volume di Susanna Baldi",
+        date: "2026-10-05",
+        publisher: "LuccaInDiretta",
+        excerpt: "La presentazione del libro alla Fondazione Mario Tobino di Maggiano, il 7 ottobre, con gli interventi musicali dei musicisti della Filarmonica.",
+        href: "https://www.luccaindiretta.it/cultura-e-spettacoli/2026/10/05/il-coraggio-di-ricordare-alla-fondazione-mario-tobino-si-presenta-il-volume-di-susanna-baldi/523001/"
+    },
     {
         title: "Buona la prima!",
         date: "2026-10-11",
