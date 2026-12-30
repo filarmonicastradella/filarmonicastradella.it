@@ -15,6 +15,14 @@ export interface PressItem {
 
 export const press: PressItem[] = [
     {
+        title: "Al Campanone o Resistente è Capodanno",
+        date: "2026-12-30",
+        publisher: "Il Tirreno",
+        author: "Riccardo Sordi",
+        excerpt: "Le feste di San Silvestro in Lunigiana; per il 1° gennaio, il Concerto di Capodanno della Filarmonica nella Pieve di San Paolo di Vendaso, con l'Orchestra Infieri e il Coro San Matio.",
+        ensembles: ["orchestrainfieri"]
+    },
+    {
         title: "Concerto di Capodanno per i 250 anni della Filarmonica Alessandro Stradella",
         date: "2026-12-29",
         publisher: "Bollettino di Fivizzano",
@@ -28,6 +36,13 @@ export const press: PressItem[] = [
         author: "Sonia Cimoli",
         excerpt: "Il 1º gennaio, con il Coro San Matio, il primo concerto dell'Orchestra Infieri, che riunisce archi e fiati.",
         href: "https://www.lagazzettadimassaecarrara.net/fivizzano/alla-pieve-di-vendaso-il-concertodi-capodanno-apre-i-250-annidella-filarmonica-stradella",
+        ensembles: ["orchestrainfieri"]
+    },
+    {
+        title: "La Filarmonica Stradella apre i festeggiamenti per i 150 anni",
+        date: "2026-12-27",
+        publisher: "La Nazione",
+        excerpt: "Sarà nella Pieve San Paolo di Vendaso, nel comune di Fivizzano, che venerdì alle 17 l'Orchestra Infieri e il Coro San Matio danno il benvenuto al nuovo anno con il Concerto di Capodanno.",
         ensembles: ["orchestrainfieri"]
     },
     {
