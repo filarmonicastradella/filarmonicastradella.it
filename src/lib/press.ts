@@ -55,6 +55,12 @@ export const press: PressItem[] = [
         ensembles: ["streetellaband"]
     },
     {
+        title: "Il Circolo Fantoni 2022 fa il bilancio di fine anno",
+        date: "2026-12-17",
+        publisher: "La Nazione",
+        excerpt: "Il bilancio dell'anno del Circolo Giovanni Fantoni di Serricciolo; tra le attività, i corsi di strumento e di canto, in collaborazione con la Filarmonica."
+    },
+    {
         title: "Concerto di Natale con l'Orchestra del liceo Palma",
         date: "2026-12-06",
         publisher: "La Nazione",
