@@ -152,21 +152,21 @@ export const press: PressItem[] = [
         title: "La biblioteca diffusa di Magliano apre con «Le libere donne» di Tobino",
         date: "2026-03-06",
         publisher: "La Nazione",
-        excerpt: "Il reading che inaugura gli incontri della biblioteca diffusa di Magliano, con la musica dal vivo di Carlo Del Nero e dei giovani Marta Viola, Elia Belloni e Leonardo Orietti Del Duca.",
+        excerpt: "Il reading che inaugura gli incontri della biblioteca diffusa di Magliano, con la musica dal vivo della Filarmonica.",
         href: "https://www.lanazione.it/massa-carrara/cronaca/la-biblioteca-diffusa-di-magliano-baa1f038"
     },
     {
         title: "Le attività della «Biblioteca diffusa» di Magliano si aprono nel segno di Mario Tobino",
         date: "2026-03-05",
         publisher: "Città della Spezia",
-        excerpt: "L'8 marzo, nel borgo di Magliano, letture da «Le libere donne di Magliano» accompagnate dagli interventi musicali dal vivo.",
+        excerpt: "L'8 marzo, nel borgo di Magliano, letture da «Le libere donne di Magliano» accompagnate dalla musica dal vivo della Filarmonica.",
         href: "https://www.cittadellaspezia.com/2026/03/05/le-attivita-della-biblioteca-diffusa-di-magliano-si-aprono-nel-segno-di-mario-tobino-643483"
     },
     {
         title: "Lunigiana, a Magliano nasce la Biblioteca Diffusa",
         date: "2026-03-04",
         publisher: "La Voce Apuana",
-        excerpt: "Il primo appuntamento della biblioteca del progetto LeggerMENTE: un reading dedicato a Mario Tobino, con musica dal vivo.",
+        excerpt: "Il primo appuntamento della biblioteca del progetto LeggerMENTE: un reading dedicato a Mario Tobino, con la musica dal vivo della Filarmonica.",
         href: "https://www.voceapuana.com/attualita/2026/03/04/lunigiana-a-magliano-nasce-la-biblioteca-diffusa/98584"
     },
     {
