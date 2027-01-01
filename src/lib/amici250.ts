@@ -2,7 +2,7 @@
 // Un nome per voce, «Nome Cognome», in ordine di adesione (il numero nell'elenco è l'ordine), solo con il consenso
 // dato nel pagamento o nel modulo di adesione. Chi non vuole il nome compare come «Anonimo», al suo posto nell'ordine.
 export const OBIETTIVO_AMICI = 250;
-export const amici: string[] = [];
+export const amici: string[] = ["Rita Barletta", "Laura Zini"];
 
 // Il numero si mostra solo da 25 amici (un decimo dell'obiettivo): «0 su 250» è prova sociale al contrario (influence-psychology,
 // riprova sociale negativa). Prima di allora le pagine parlano della campagna senza numeri.
